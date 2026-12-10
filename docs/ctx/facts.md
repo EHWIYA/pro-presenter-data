@@ -4,7 +4,7 @@
 - GitHub 저장소 주소는 `github.com/EHWIYA/pro-presenter-data`.
 - ProPresenter 화면의 재생목록은 `Libraries/*.pro` 파일 사용.
 - Git에는 `Libraries`, `Playlists`, `Presets`, `Themes`, `Fonts` 저장.
-- `Media/Assets`는 `pp-media`라는 Nextcloud 연결과 양방향 동기화.
+- `Media/Assets`는 `pp-hub` 연결(교회 서브 PC 미디어 저장소)과 양방향 동기화.
 - Git에 저장하는 경로는 `%USERPROFILE%\Documents\pro-presenter` 형식.
 - 경로 변환 전 ProPresenter 완전 종료.
 

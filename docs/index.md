@@ -10,7 +10,7 @@
 | 시스템 | [sys/pc.md](sys/pc.md) | Windows 운영 PC의 점검 정보 |
 | 저장소 | [repo/layout.md](repo/layout.md) | Show Directory 구조 |
 | 저장소 | [repo/git.md](repo/git.md) | Git과 경로 변환 |
-| 저장소 | [repo/media.md](repo/media.md) | Nextcloud 미디어 |
+| 저장소 | [repo/media.md](repo/media.md) | 미디어 저장소 |
 | 운영 | [ops/sync.md](ops/sync.md) | 자동 동기화 |
 | 운영 | [ops/themes.md](ops/themes.md) | 테마 프로필 |
 | 운영 | [ops/fonts.md](ops/fonts.md) | 글꼴 설치 |

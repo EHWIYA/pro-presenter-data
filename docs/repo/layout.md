@@ -13,7 +13,7 @@ Git으로 관리하는 폴더와 ProPresenter가 사용하는 기본 폴더가 �
 | `Playlists/` | GitHub | ProPresenter 화면의 재생목록 |
 | `Presets/`, `Themes/` | Git | 디자인 설정 |
 | `Fonts/` | GitHub 대용량 파일 저장소 | 설치용 글꼴 |
-| `Media/Assets/` | Nextcloud | 영상·음원·이미지 |
+| `Media/Assets/` | 교회 서브 PC | 영상·음원·이미지 |
 | `Configuration/` | 각 PC | 해당 PC에서만 쓰는 설정 |
 
 ProPresenter의 Library, Support Files, Media 위치는 모두 이 기본 폴더

@@ -1,7 +1,7 @@
 # Git 운영
 
 GitHub에는 `Libraries`, `Playlists`, `Presets`, `Themes`, `Fonts` 저장.
-`Media`, `Configuration`, `.env`는 각 PC나 Nextcloud에서 관리하므로 제외.
+`Media`, `Configuration`, `.env`는 각 PC나 미디어 저장소에서 관리하므로 제외.
 
 ## 새 PC
 

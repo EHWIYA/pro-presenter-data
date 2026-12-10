@@ -7,7 +7,7 @@ function Write-SyncBanner {
     Write-Host "  실행 이유  $ModeLabel"
     Write-Host "  시작 시각  $Timestamp"
     Write-Host "  저장 위치  $RepoRoot"
-    Write-Host "  GitHub 확인 후 Nextcloud 미디어를 양방향 동기화합니다."
+    Write-Host "  GitHub 확인 후 교회 서브 PC 미디어 저장소와 양방향 동기화합니다."
     Write-Host "------------------------------------------------------------" -ForegroundColor DarkGray
 }
 
@@ -16,7 +16,7 @@ function Write-SyncResult {
     Write-Host "                      실행 결과" -ForegroundColor Cyan
     Write-Host "============================================================" -ForegroundColor DarkCyan
     Write-Host "  GitHub       $GitResult"
-    Write-Host "  Nextcloud    $NextcloudResult"
+    Write-Host "  미디어       $MediaResult"
     Write-Host "  완료 시각    $(Get-Date -Format 'yyyy-MM-dd HH:mm:ss')"
     Write-Host "  상세 로그    $LogPath"
     if ($Warnings.Count) {

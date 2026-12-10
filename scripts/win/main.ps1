@@ -29,8 +29,7 @@ try {
     } catch { $script:GitResult = "실패"; Add-SyncError $_.Exception.Message }
     try {
         Invoke-MediaSync
-        $script:NextcloudResult = "정상 완료"
-    } catch { $script:NextcloudResult = "실패"; Add-SyncError $_.Exception.Message }
+    } catch { $script:MediaResult = "실패"; Add-SyncError $_.Exception.Message }
 } catch {
     Add-SyncError $_.Exception.Message
 } finally {

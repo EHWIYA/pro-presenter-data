@@ -2,7 +2,7 @@
 function Initialize-SyncState {
     param([string]$RunMode, [switch]$PauseOnFinish)
     $script:RepoRoot = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
-    $script:StateDir = Join-Path $RepoRoot ".nextcloud-sync"
+    $script:StateDir = Join-Path $RepoRoot ".media-sync"
     $script:LogDir = Join-Path $StateDir "auto-sync-logs"
     $script:Timestamp = Get-Date -Format "yyyy-MM-dd HH:mm"
     $script:Mode = $RunMode
@@ -16,7 +16,7 @@ function Initialize-SyncState {
     $script:StepNumber = 0
     $script:StepTotal = if ($Mode -eq "Startup") { 7 } else { 6 }
     $script:GitResult = "확인 전"
-    $script:NextcloudResult = "확인 전"
+    $script:MediaResult = "확인 전"
     New-Item -ItemType Directory -Force -Path $LogDir | Out-Null
     $stamp = Get-Date -Format "yyyyMMdd-HHmmss"
     $script:LogPath = Join-Path $LogDir "$stamp-$($Mode.ToLower()).log"

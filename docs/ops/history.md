@@ -12,3 +12,6 @@
 
 현재 사용법은 [미디어 운영](../repo/media.md)과
 [자동 동기화](sync.md)를 기준으로 사용.
+
+2026-12-10 NAS 디스크 장애로 Nextcloud 사용 중단. 미디어 정본을
+교회 서브 PC `D:\EHWIYA\pro-presenter-media`(연결 `pp-hub`)로 전환.

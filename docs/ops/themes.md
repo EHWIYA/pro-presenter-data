@@ -20,7 +20,7 @@ Media/Assets/* → .pro 파일에 영상·음원·이미지 경로 저장
 
 새 디자인은 ProPresenter에서 제작. 테마, `.pro` 파일, 미디어 연결이 모두
 정상인지 함께 확인.
-미디어 자체는 Nextcloud로 동기화하며 Git 추가 금지.
+미디어 자체는 교회 서브 PC 미디어 저장소로 동기화하며 Git 추가 금지.
 
 세부 판별 기준은 [profiles.md](profiles.md), 현재 예배 예시는
 [session.md](session.md)에 기록.
