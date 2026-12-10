@@ -7,32 +7,20 @@
 ## 연결 방식
 
 - 교회 서브 PC: 같은 PC의 폴더를 가리키는 `alias` 연결.
-- 다른 PC: Tailscale(사설 연결망)로 서브 PC에 접속하는 `sftp` 연결.
+- 다른 PC: Tailscale(사설 연결망) 이름 `hcc-sub-pc`로 접속하는 `sftp` 연결.
 - 서브 PC에는 미디어 폴더만 쓸 수 있는 SFTP 전용 계정 사용.
-- PC마다 전용 키 `~/.ssh/pp_hub_ed25519` 사용. 키·주소·계정은 저장소에 기록 금지.
 - 서브 PC가 꺼져 있으면 미디어 동기화는 건너뛰고 경고만 표시.
 
-## 새 PC 추가
+## 새 PC 자동 등록
 
-1. rclone 설치하기.
-2. 암호 없는 키 만들기: `ssh-keygen -t ed25519 -N "" -f ~/.ssh/pp_hub_ed25519`.
-3. 공개 키(`.pub`)를 서브 PC 관리자에게 전달해 등록 요청하기.
-4. 관리자에게 받은 서버 키를 `~/.ssh/pp_hub_known_hosts`에 저장하기.
-5. 관리자에게 받은 주소와 계정으로 `rclone.conf`에 아래 연결 추가하기.
+1. 저장소를 받고 평소처럼 자동 동기화 실행하기. 추가 설정 없음.
+2. 스크립트가 접속 키 `~/.ssh/pp_hub_ed25519`와 `pp-hub` 연결을 자동 생성.
+3. 공개 키를 `hub/keys/<PC 이름>.pub`로 올림. 비밀 키는 PC 밖으로 나가지 않음.
+4. 서브 PC의 SYSTEM 예약 작업 `PPHub-EnrollKeys`가 1분마다 등록 반영.
+5. 같은 실행에서 최대 3분 기다린 뒤 미디어 동기화 진행.
 
-```ini
-[pp-hub]
-type = sftp
-host = <서브 PC 접속 주소>
-user = <SFTP 전용 계정>
-key_file = ~/.ssh/pp_hub_ed25519
-known_hosts_file = ~/.ssh/pp_hub_known_hosts
-shell_type = none
-md5sum_command = none
-sha1sum_command = none
-```
-
-6. `rclone lsf pp-hub: --max-depth 1`로 연결 확인하기.
+`hub/keys`에서 파일을 지우면 다음 반영 때 그 PC의 접속 차단.
+Mac은 공개 키 파일만 만들어 두므로 Git으로 직접 올리기 필수.
 
 ## 첫 동기화
 

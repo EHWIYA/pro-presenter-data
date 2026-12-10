@@ -15,6 +15,7 @@ Git으로 관리하는 폴더와 ProPresenter가 사용하는 기본 폴더가 �
 | `Fonts/` | GitHub 대용량 파일 저장소 | 설치용 글꼴 |
 | `Media/Assets/` | 교회 서브 PC | 영상·음원·이미지 |
 | `Configuration/` | 각 PC | 해당 PC에서만 쓰는 설정 |
+| `hub/` | GitHub | 미디어 저장소 서버 키와 PC별 공개 키 |
 
 ProPresenter의 Library, Support Files, Media 위치는 모두 이 기본 폴더
 아래로 설정. `%APPDATA%\LocalWorkspaces`와 함께 사용 금지.

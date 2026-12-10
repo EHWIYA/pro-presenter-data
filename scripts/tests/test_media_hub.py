@@ -16,7 +16,7 @@ class MediaHubTests(unittest.TestCase):
         main = self.read("scripts/win/main.ps1")
         batch = self.read("scripts/win/sync.bat")
         self.assertIn("Test-MediaHubReady", cloud)
-        self.assertIn('"pp-hub"', cloud)
+        self.assertIn('"pp-hub:"', cloud)
         self.assertIn("Add-SyncWarning", cloud)
         self.assertIn('$script:MediaResult = "건너뜀"', cloud)
         self.assertIn("MediaResult", main)
@@ -37,7 +37,8 @@ class MediaHubTests(unittest.TestCase):
         if not bash:
             self.skipTest("bash required")
         script = (ROOT / "scripts/mac/sync.sh").read_text(encoding="utf-8")
-        prefix = 'mkdir() { :; }; rclone() { return 7; };\n'
+        prefix = ('mkdir() { :; }; rclone() { return 7; }; ssh-keygen() { :; }; '
+                  'cp() { :; }; hostname() { echo test; };\n')
         result = subprocess.run([bash, "-c", prefix + script], capture_output=True)
         self.assertEqual(result.returncode, 7, result.stderr)
 

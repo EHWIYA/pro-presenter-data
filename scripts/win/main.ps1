@@ -2,7 +2,7 @@
 param([ValidateSet("Startup", "Session")][string]$Mode = "Session", [switch]$WaitForKey)
 $ErrorActionPreference = "Stop"
 $OutputEncoding = [Console]::OutputEncoding = [Text.UTF8Encoding]::new()
-foreach ($part in @("state", "console", "ui", "run", "cloud", "git", "finish")) {
+foreach ($part in @("state", "console", "ui", "run", "cloud", "hub", "git", "finish")) {
     . (Join-Path $PSScriptRoot "$part.ps1")
 }
 Initialize-SyncState -RunMode $Mode -PauseOnFinish:$WaitForKey
@@ -27,6 +27,8 @@ try {
         Invoke-GitRemote
         $script:GitResult = "정상 완료"
     } catch { $script:GitResult = "실패"; Add-SyncError $_.Exception.Message }
+    # 방금 받은 최신 미디어 스크립트를 다시 불러와 같은 실행에서 적용
+    foreach ($part in @("cloud", "hub")) { . (Join-Path $PSScriptRoot "$part.ps1") }
     try {
         Invoke-MediaSync
     } catch { $script:MediaResult = "실패"; Add-SyncError $_.Exception.Message }
