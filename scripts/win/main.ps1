@@ -37,4 +37,6 @@ try {
 } finally {
     Complete-Sync
 }
+# 경고만 있는 실행도 마지막 외부 명령의 실패 코드 대신 성공으로 종료
 if (-not $Success) { exit 1 }
+exit 0
