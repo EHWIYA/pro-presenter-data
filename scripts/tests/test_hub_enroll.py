@@ -14,9 +14,10 @@ class HubEnrollTests(unittest.TestCase):
     def test_client_creates_key_remote_and_publishes_only_public_key(self):
         hub = self.read("scripts/win/hub.ps1")
         for phrase in ("ssh-keygen.exe", "rclone config create pp-hub sftp",
-                       "hub\\keys\\$env:COMPUTERNAME.pub", "$key.pub", "git push"):
+                       "hub/keys/$env:COMPUTERNAME.pub", "$key.pub", "git push"):
             self.assertIn(phrase, hub)
         self.assertNotIn("Get-Content -LiteralPath $key ", hub)
+        self.assertNotRegex(hub, r'git commit -m "[^"]*" --')
 
     def test_main_reloads_media_scripts_after_pull(self):
         main = self.read("scripts/win/main.ps1")

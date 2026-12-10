@@ -2,11 +2,8 @@
 $script:HubPc = "HCC-SUB-PC"; $script:HubHost = "hcc-sub-pc"; $script:HubUser = "ppmedia"
 $script:HubPath = "D:\EHWIYA\pro-presenter-media"
 
-function Test-RcloneRemote {
-    param([string]$Name)
-    $result = Invoke-RcloneQuiet -Arguments @("listremotes")
-    return @($result.Output -split "\r?\n" | ForEach-Object { $_.Trim() }) -contains "${Name}:"
-}
+function Test-RcloneRemote { param([string]$Name)
+    @((Invoke-RcloneQuiet -Arguments @("listremotes")).Output -split "\r?\n" | ForEach-Object { $_.Trim() }) -contains "${Name}:" }
 
 function Initialize-MediaHubClient {
     if ($env:COMPUTERNAME -eq $HubPc) {
@@ -34,14 +31,15 @@ function Initialize-MediaHubClient {
 }
 
 function Publish-HubKey {
+    # 경로 지정 커밋은 pre-commit 검사와 임시 색인이 겹쳐 빈 커밋이 될 수 있어 일반 커밋 사용
     param([string]$PublicKey)
-    $file = Join-Path $RepoRoot "hub\keys\$env:COMPUTERNAME.pub"
-    if ((Test-Path -LiteralPath $file) -and ((Get-Content -LiteralPath $file -Raw).Trim() -eq $PublicKey)) {
-        return $false
-    }
-    [IO.File]::WriteAllText($file, "$PublicKey`n", [Text.UTF8Encoding]::new($false))
-    git add -- $file
-    git commit -m "미디어 저장소 접속 키 등록 $env:COMPUTERNAME" -- $file | Out-Null
+    $relative = "hub/keys/$env:COMPUTERNAME.pub"
+    if ((git ls-tree --name-only HEAD -- $relative) -and
+        (((git show "HEAD:$relative") -join "").Trim() -eq $PublicKey)) { return $false }
+    [IO.File]::WriteAllText((Join-Path $RepoRoot $relative), "$PublicKey`n", [Text.UTF8Encoding]::new($false))
+    git add -- $relative
+    git commit -m "미디어 저장소 접속 키 등록 $env:COMPUTERNAME" | Out-Null
+    if (-not (git ls-tree --name-only HEAD -- $relative)) { throw "접속 키 커밋에 실패했습니다." }
     git push | Out-Null
     if ($LASTEXITCODE -ne 0) { git pull --no-rebase | Out-Null; git push | Out-Null }
     if ($LASTEXITCODE -ne 0) { throw "접속 키를 GitHub에 올리지 못했습니다." }
