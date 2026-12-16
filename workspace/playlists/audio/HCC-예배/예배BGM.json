@@ -661,7 +661,23 @@
                },
                "source": {
                 "SourceType": {
-                 "__tag": null
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성찬, 성례 오르간.mp4",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\BCC 편집\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성찬, 성례 오르간.mp4"
+                   },
+                   "platform": 2
+                  }
+                 }
                 }
                },
                "transport": {
