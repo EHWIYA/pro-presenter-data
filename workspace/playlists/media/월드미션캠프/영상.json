@@ -10448,8 +10448,8 @@
                 "is_blurred": false,
                 "native_rotation": 0,
                 "natural_size": {
-                 "height": 1080.0,
-                 "width": 1920.0
+                 "height": 0.0,
+                 "width": 0.0
                 },
                 "scale_alignment": 0,
                 "scale_behavior": 0,
@@ -10482,12 +10482,12 @@
                 }
                },
                "transport": {
-                "end_point": 30.0300292,
+                "end_point": 0.0,
                 "fade_in_duration": 0.0,
                 "fade_out_duration": 0.0,
                 "in_point": 0.0,
                 "loop_time": 0.0,
-                "out_point": 30.0300292,
+                "out_point": 0.0,
                 "play_rate": 1.0,
                 "playback_behavior": 1,
                 "retrigger": 3,
@@ -10496,7 +10496,7 @@
                "video": {
                 "end_behavior": 0,
                 "field_type": 0,
-                "frame_rate": 23.97599983215332,
+                "frame_rate": 0.0,
                 "hardware_decoding": 0,
                 "soft_loop": false,
                 "soft_loop_duration": 0.0,
@@ -10578,30 +10578,7 @@
               "__tag": "video",
               "video": {
                "audio": {
-                "audio_channels": [
-                 {
-                  "compress_limit": false,
-                  "index": 0,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 0
-                   }
-                  ],
-                  "volume": 0.0
-                 },
-                 {
-                  "compress_limit": false,
-                  "index": 1,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 1
-                   }
-                  ],
-                  "volume": 0.0
-                 }
-                ],
+                "audio_channels": [],
                 "is_custom_mapping": false,
                 "volume": 1.0
                },
@@ -10633,8 +10610,8 @@
                 "is_blurred": false,
                 "native_rotation": 0,
                 "natural_size": {
-                 "height": 1080.0,
-                 "width": 1920.0
+                 "height": 0.0,
+                 "width": 0.0
                 },
                 "scale_alignment": 0,
                 "scale_behavior": 0,
@@ -10667,12 +10644,12 @@
                 }
                },
                "transport": {
-                "end_point": 10.0100002,
+                "end_point": 0.0,
                 "fade_in_duration": 0.0,
                 "fade_out_duration": 0.0,
                 "in_point": 0.0,
                 "loop_time": 0.0,
-                "out_point": 10.0100002,
+                "out_point": 0.0,
                 "play_rate": 1.0,
                 "playback_behavior": 1,
                 "retrigger": 3,
@@ -10681,7 +10658,7 @@
                "video": {
                 "end_behavior": 0,
                 "field_type": 0,
-                "frame_rate": 29.970029830932617,
+                "frame_rate": 0.0,
                 "hardware_decoding": 0,
                 "soft_loop": false,
                 "soft_loop_duration": 0.0,
