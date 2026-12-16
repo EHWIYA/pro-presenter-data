@@ -7,7 +7,12 @@
   "bundled_theme_rollout_sequence__version_1": 1,
   "bundled_theme_rollout_sequence__version_2": 2,
   "bundled_theme_rollout_sequence__version_3": 3,
-  "cloud_audio_inputs": [],
+  "cloud_audio_inputs": [
+   {
+    "user_description": "",
+    "uuid": "5BA10DDF-6500-4E5E-82B8-1B107160519D"
+   }
+  ],
   "cloud_output_screens": [
    {
     "name": "화면",
@@ -19,7 +24,17 @@
     "uuid": "5BEE1DC2-9B6D-4370-8BC7-B31F3232EE50"
    }
   ],
-  "cloud_video_inputs": [],
+  "cloud_video_inputs": [
+   {
+    "thumbnail_path": {
+     "RelativeFilePath": null,
+     "Storage": null,
+     "platform": 0
+    },
+    "user_description": "OUTPUT",
+    "uuid": "7744BB79-9AF6-498C-BD88-D333A89A70F4"
+   }
+  ],
   "masks": [
    {
     "base_slide": {
@@ -44,7 +59,43 @@
   ],
   "media_identity_schema_version": "1",
   "record_settings": {
-   "presets": []
+   "presets": [
+    {
+     "id": "BD89C20F-C499-410A-9A83-B51B1E569F1C",
+     "name": "율동",
+     "streams": [
+      {
+       "Source": {
+        "__tag": "output_screen",
+        "output_screen": {
+         "screen_id": "5BEE1DC2-9B6D-4370-8BC7-B31F3232EE50",
+         "screen_name": "화면"
+        }
+       },
+       "destinations": [
+        {
+         "Destination": {
+          "__tag": "disk",
+          "disk": {
+           "container": 2
+          }
+         }
+        }
+       ],
+       "encoder": {
+        "audio_bitrate": 128000,
+        "codec": 1,
+        "frameRate": 4,
+        "is_interlaced": false,
+        "video_bitrate": 20000000,
+        "video_height": 1080,
+        "video_width": 1920
+       },
+       "id": "1C929353-324A-4499-BA8F-6C5E88957115"
+      }
+     ]
+    }
+   ]
   },
   "value_array_migration_version": "1"
  }
