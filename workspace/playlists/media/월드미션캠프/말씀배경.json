@@ -1,0 +1,292 @@
+{
+ "children": [
+  {
+   "children": [],
+   "fractional_index": "80",
+   "id": "28440@1",
+   "index": 0,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 1587.0,
+                 "width": 2245.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/text-bg.png",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\LEEHWI\\Documents\\pro-presenter\\Media\\Assets\\text-bg.png"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               }
+              }
+             },
+             "asset_id": "d78efc98-f3ae-5787-8351-e9c47c8312db",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "png",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "54f38b62-94a3-5232-a389-d4f87e56df4f"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "text-bg",
+          "type": 2,
+          "uuid": "0E68DFE8-3BCB-45B1-951C-676671C2966C"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "text-bg",
+        "uuid": "EFD492F1-E063-4390-B23F-23DBE0D86978"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "text-bg",
+    "uuid": "EFD492F1-E063-4390-B23F-23DBE0D86978"
+   },
+   "parent": "28432@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8180",
+   "id": "28521@1",
+   "index": 1,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 720.0,
+                 "width": 1280.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/text-bg-wide.png",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\LEEHWI\\Documents\\pro-presenter\\Media\\Assets\\text-bg-wide.png"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               }
+              }
+             },
+             "asset_id": "ba0f2530-fd7b-56b7-9b44-6859d425e6ba",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "png",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "4566bcf1-33a5-5767-8dd2-4e284de56b36"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "text-bg-wide",
+          "type": 2,
+          "uuid": "BBF0DF5A-7312-439B-AAF2-FE1104767D0C"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "text-bg-wide",
+        "uuid": "F9885DEE-70AD-4A9E-803F-EC42076AE6F4"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "text-bg-wide",
+    "uuid": "F9885DEE-70AD-4A9E-803F-EC42076AE6F4"
+   },
+   "parent": "28432@1"
+  }
+ ],
+ "fractional_index": "8480",
+ "id": "28432@1",
+ "index": 4,
+ "meta": {
+  "Kind": {
+   "__tag": "playlist",
+   "playlist": {
+    "LinkData": {
+     "__tag": null
+    }
+   }
+  },
+  "name": "말씀배경",
+  "uuid": "6720B12F-97F5-4DBF-A0E5-3E7C711D3785"
+ },
+ "parent": "20658@1"
+}

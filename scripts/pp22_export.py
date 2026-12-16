@@ -50,6 +50,46 @@ def canonical(value) -> str:
     return json.dumps(value, ensure_ascii=False, sort_keys=True, indent=1, default=str) + "\n"
 
 
+PLAYLIST_KINDS = {"PlaylistLibrary": "presentation", "PlaylistMedia": "media", "PlaylistAudio": "audio"}
+
+
+def split_playlists(kind: str, value: dict) -> tuple[dict, dict[str, dict]]:
+    """Split one playlist document into a skeleton (folders/playlists and their order)
+    plus one file per playlist holding its items, so Git shows which playlist changed."""
+    base = f"playlists/{PLAYLIST_KINDS[kind]}"
+    parts: dict[str, dict] = {}
+
+    def walk(node, folder):
+        if not isinstance(node, dict):
+            return node
+        meta = node.get("meta") or {}
+        tag = (meta.get("Kind") or {}).get("__tag")
+        name = meta.get("name") or ""
+        if tag == "playlist":
+            rel = f"{base}/{folder + '/' if folder else ''}{safe_rel(name or 'untitled')}.json"
+            if rel in parts:  # same name in the same folder
+                rel = rel[:-5] + f".{str(meta.get('uuid', ''))[:8].lower()}.json"
+            parts[rel] = node
+            out = {k: v for k, v in node.items() if k != "children"}
+            out["items_file"] = rel
+            return out
+        out = dict(node)
+        if "children" in node:
+            sub = f"{folder}/{safe_rel(name)}" if (folder or name) else ""
+            out["children"] = [walk(c, sub.strip("/")) for c in node["children"]]
+        return out
+
+    root = value.get("root", value)
+    skel_root = dict(root)
+    skel_root["playlists"] = [walk(n, "") for n in root.get("playlists", [])]
+    skeleton = dict(value)
+    if "root" in value:
+        skeleton["root"] = skel_root
+    else:
+        skeleton = skel_root
+    return skeleton, parts
+
+
 def doc_file(kind: str, core_path: str | None, doc_id: str) -> str:
     if kind == "Presentation" and core_path:
         return f"presentations/{safe_rel(core_path)}.json"
@@ -85,19 +125,31 @@ def export(workspace: Path, out: Path) -> dict:
         used[rel] = doc_id
         doc = loro.LoroDoc()
         doc.import_(snap)
-        text = canonical(doc.get_deep_value())
-        target = out / rel
-        seen_files.add(rel)
-        old = target.read_text(encoding="utf-8") if target.exists() else None
-        if old != text:
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(text, encoding="utf-8", newline="\n")
-            (out / "loro" / f"{doc_id.lower()}.loro").write_bytes(snap)
-            (stats["added"] if old is None else stats["changed"]).append(rel)
-        elif not (out / "loro" / f"{doc_id.lower()}.loro").exists():
-            (out / "loro" / f"{doc_id.lower()}.loro").write_bytes(snap)
-        index.append({"id": doc_id.lower(), "kind": kind, "path": core_path, "file": rel,
-                      "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest()})
+        value = doc.get_deep_value()
+        files = {rel: value}
+        if kind in PLAYLIST_KINDS:
+            skeleton, parts = split_playlists(kind, value)
+            files = {rel: skeleton, **parts}
+        doc_changed = False
+        for frel, fval in files.items():
+            text = canonical(fval)
+            target = out / frel
+            seen_files.add(frel)
+            old = target.read_text(encoding="utf-8") if target.exists() else None
+            if old != text:
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(text, encoding="utf-8", newline="\n")
+                (stats["added"] if old is None else stats["changed"]).append(frel)
+                doc_changed = True
+        lpath = out / "loro" / f"{doc_id.lower()}.loro"
+        if doc_changed or not lpath.exists():
+            lpath.write_bytes(snap)
+        text = canonical(value)
+        entry = {"id": doc_id.lower(), "kind": kind, "path": core_path, "file": rel,
+                 "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest()}
+        if len(files) > 1:
+            entry["parts"] = sorted(f for f in files if f != rel)
+        index.append(entry)
         stats["documents"] += 1
 
     # remove documents that no longer exist in the workspace

@@ -1,0 +1,1652 @@
+{
+ "children": [
+  {
+   "children": [],
+   "fractional_index": "80",
+   "id": "19617@1",
+   "index": 0,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "video",
+              "video": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 1080.0,
+                 "width": 1920.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/HCC_뉴스(추가)/26.08.02(HCC-Youth).mp4",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\LEEHWI\\Documents\\pro-presenter\\Media\\Assets\\HCC_뉴스(추가)\\26.08.02(HCC-Youth).mp4"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 155.2550964,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 155.2550964,
+                "play_rate": 1.0,
+                "playback_behavior": 1,
+                "retrigger": 3,
+                "times_to_loop": 1
+               },
+               "video": {
+                "end_behavior": 0,
+                "field_type": 0,
+                "frame_rate": 29.970029830932617,
+                "hardware_decoding": 0,
+                "soft_loop": false,
+                "soft_loop_duration": 0.0,
+                "thumbnail_position": -1.0
+               }
+              }
+             },
+             "asset_id": "21961102-2a6a-52be-ba43-e18e08095ef3",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "h264",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "b6a6d143-1bbf-5f66-8c3a-b8e5ffefad2b"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 155.2550964,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "26.08.02(HCC-Youth)",
+          "type": 2,
+          "uuid": "B33E857D-EE01-46B6-8891-5FA0B225C010"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "26.08.02(HCC-Youth)",
+        "uuid": "F6980A67-4CFA-4AAD-BE94-ABB267DD6A74"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "26.08.02(HCC-Youth)",
+    "uuid": "F6980A67-4CFA-4AAD-BE94-ABB267DD6A74"
+   },
+   "parent": "19609@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8180",
+   "id": "19737@1",
+   "index": 1,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "video",
+              "video": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 720.0,
+                 "width": 1280.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/HCC_뉴스(추가)/26.08.09(HCC-Teens).mp4",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\LEEHWI\\Documents\\pro-presenter\\Media\\Assets\\HCC_뉴스(추가)\\26.08.09(HCC-Teens).mp4"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 169.0833282,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 169.0833282,
+                "play_rate": 1.0,
+                "playback_behavior": 1,
+                "retrigger": 3,
+                "times_to_loop": 1
+               },
+               "video": {
+                "end_behavior": 0,
+                "field_type": 0,
+                "frame_rate": 24.0,
+                "hardware_decoding": 0,
+                "soft_loop": false,
+                "soft_loop_duration": 0.0,
+                "thumbnail_position": -1.0
+               }
+              }
+             },
+             "asset_id": "674aa3d8-e67d-5ddd-8d44-f8f8615b3b28",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "h264",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "c0a204f3-712f-54ee-a419-2da193a3b456"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 169.0833282,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "26.08.09(HCC-Teens)",
+          "type": 2,
+          "uuid": "B5E591F6-222D-41DA-8E89-45AD4F3342DD"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "26.08.09(HCC-Teens)",
+        "uuid": "BA2F95C6-1720-4882-AD57-8394D6BC529A"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "26.08.09(HCC-Teens)",
+    "uuid": "BA2F95C6-1720-4882-AD57-8394D6BC529A"
+   },
+   "parent": "19609@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8280",
+   "id": "19857@1",
+   "index": 2,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "video",
+              "video": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 1080.0,
+                 "width": 1920.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/HCC_뉴스(추가)/26.08.16(HCC-Kinder).mp4",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\LEEHWI\\Documents\\pro-presenter\\Media\\Assets\\HCC_뉴스(추가)\\26.08.16(HCC-Kinder).mp4"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 133.0666656,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 133.0666656,
+                "play_rate": 1.0,
+                "playback_behavior": 1,
+                "retrigger": 3,
+                "times_to_loop": 1
+               },
+               "video": {
+                "end_behavior": 0,
+                "field_type": 0,
+                "frame_rate": 28.143787384033203,
+                "hardware_decoding": 0,
+                "soft_loop": false,
+                "soft_loop_duration": 0.0,
+                "thumbnail_position": -1.0
+               }
+              }
+             },
+             "asset_id": "2e778896-36a1-5fc4-bca3-edbd48806145",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "hevc",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "d91a999d-ca0e-5628-aee0-248c1c8118c2"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "26.08.16(HCC-Kinder)",
+          "type": 2,
+          "uuid": "89C116BE-36F6-4D5A-8A2C-6155A5E39656"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "26.08.16(HCC-Kinder)",
+        "uuid": "76143EBB-4227-4D94-AD63-1B173BE66B1F"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "26.08.16(HCC-Kinder)",
+    "uuid": "76143EBB-4227-4D94-AD63-1B173BE66B1F"
+   },
+   "parent": "19609@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8380",
+   "id": "19977@1",
+   "index": 3,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "video",
+              "video": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 1080.0,
+                 "width": 1920.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/HCC_뉴스(추가)/26.08.16(HCC-풍덩).mp4",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\LEEHWI\\Documents\\pro-presenter\\Media\\Assets\\HCC_뉴스(추가)\\26.08.16(HCC-풍덩).mp4"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 115.1149978,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 115.1149978,
+                "play_rate": 1.0,
+                "playback_behavior": 1,
+                "retrigger": 3,
+                "times_to_loop": 1
+               },
+               "video": {
+                "end_behavior": 0,
+                "field_type": 0,
+                "frame_rate": 29.970029830932617,
+                "hardware_decoding": 0,
+                "soft_loop": false,
+                "soft_loop_duration": 0.0,
+                "thumbnail_position": -1.0
+               }
+              }
+             },
+             "asset_id": "7194094b-af9c-5011-8516-7d9faed6327c",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "hevc",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "fdcdf455-0587-51b7-a22c-6bad9c136add"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "26.08.16(HCC-풍덩)",
+          "type": 2,
+          "uuid": "94D44603-FFAE-43C7-AA2B-20BCBBF1067B"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "26.08.16(HCC-풍덩)",
+        "uuid": "83DD8FC2-0C8E-4E32-8328-1286FD2F5605"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "26.08.16(HCC-풍덩)",
+    "uuid": "83DD8FC2-0C8E-4E32-8328-1286FD2F5605"
+   },
+   "parent": "19609@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8480",
+   "id": "20097@1",
+   "index": 4,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "video",
+              "video": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 720.0,
+                 "width": 1280.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/HCC_뉴스(추가)/26.08.23(HCC-kids).mp4",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\LEEHWI\\Documents\\pro-presenter\\Media\\Assets\\HCC_뉴스(추가)\\26.08.23(HCC-kids).mp4"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 84.1666641,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 84.1666641,
+                "play_rate": 1.0,
+                "playback_behavior": 1,
+                "retrigger": 3,
+                "times_to_loop": 1
+               },
+               "video": {
+                "end_behavior": 0,
+                "field_type": 0,
+                "frame_rate": 24.0,
+                "hardware_decoding": 0,
+                "soft_loop": false,
+                "soft_loop_duration": 0.0,
+                "thumbnail_position": -1.0
+               }
+              }
+             },
+             "asset_id": "9ca38294-07da-560f-b430-a63fe8eb759f",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "h264",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "2be48d43-a87b-55bf-be99-2d2999ede648"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "26.08.23(HCC-kids)",
+          "type": 2,
+          "uuid": "CE52D249-D391-4BB2-AAA5-705D00310A06"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "26.08.23(HCC-kids)",
+        "uuid": "83A18A1D-2A85-4112-9054-FF4104775090"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "26.08.23(HCC-kids)",
+    "uuid": "83A18A1D-2A85-4112-9054-FF4104775090"
+   },
+   "parent": "19609@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8580",
+   "id": "20217@1",
+   "index": 5,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "video",
+              "video": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 720.0,
+                 "width": 1280.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/HCC_뉴스(추가)/26.08.23(HCC-Seed).mp4",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\LEEHWI\\Documents\\pro-presenter\\Media\\Assets\\HCC_뉴스(추가)\\26.08.23(HCC-Seed).mp4"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 111.4583358,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 111.4583358,
+                "play_rate": 1.0,
+                "playback_behavior": 1,
+                "retrigger": 3,
+                "times_to_loop": 1
+               },
+               "video": {
+                "end_behavior": 0,
+                "field_type": 0,
+                "frame_rate": 24.0,
+                "hardware_decoding": 0,
+                "soft_loop": false,
+                "soft_loop_duration": 0.0,
+                "thumbnail_position": -1.0
+               }
+              }
+             },
+             "asset_id": "2d654c95-289d-55ce-b3d9-d24ab5cf283e",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "h264",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "7cb012ca-a862-51a9-8f64-34fab038b805"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "26.08.23(HCC-Seed)",
+          "type": 2,
+          "uuid": "700B1EDD-96B8-45F8-949B-927E7F681288"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "26.08.23(HCC-Seed)",
+        "uuid": "5596914D-A336-4487-94D5-01368AE2F1DC"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "26.08.23(HCC-Seed)",
+    "uuid": "5596914D-A336-4487-94D5-01368AE2F1DC"
+   },
+   "parent": "19609@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8680",
+   "id": "20337@1",
+   "index": 6,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "video",
+              "video": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 1080.0,
+                 "width": 1920.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/HCC_뉴스(추가)/26.09.27(케냐-선교).mp4",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\LEEHWI\\Documents\\pro-presenter\\Media\\Assets\\HCC_뉴스(추가)\\26.09.27(케냐-선교).mp4"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 141.574768,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 141.574768,
+                "play_rate": 1.0,
+                "playback_behavior": 1,
+                "retrigger": 3,
+                "times_to_loop": 1
+               },
+               "video": {
+                "end_behavior": 0,
+                "field_type": 0,
+                "frame_rate": 29.970029830932617,
+                "hardware_decoding": 0,
+                "soft_loop": false,
+                "soft_loop_duration": 0.0,
+                "thumbnail_position": -1.0
+               }
+              }
+             },
+             "asset_id": "66d38122-feac-5d00-b214-344681346ef3",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "h264",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "23ad2af8-2feb-5771-8655-77a2a3931ac1"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "26.09.27(케냐-선교)",
+          "type": 2,
+          "uuid": "246DACAC-B04D-426C-A5E2-FE60B5E39F6E"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "26.09.27(케냐-선교)",
+        "uuid": "04430B6F-8111-4AA0-9E94-BD4D609AFF72"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "26.09.27(케냐-선교)",
+    "uuid": "04430B6F-8111-4AA0-9E94-BD4D609AFF72"
+   },
+   "parent": "19609@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8780",
+   "id": "20457@1",
+   "index": 7,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "video",
+              "video": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 1080.0,
+                 "width": 1920.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/HCC_뉴스(추가)/26.10.25(바자회).mp4",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\LEEHWI\\Documents\\pro-presenter\\Media\\Assets\\HCC_뉴스(추가)\\26.10.25(바자회).mp4"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 198.8653259,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 198.8653258,
+                "play_rate": 1.0,
+                "playback_behavior": 1,
+                "retrigger": 3,
+                "times_to_loop": 1
+               },
+               "video": {
+                "end_behavior": 0,
+                "field_type": 0,
+                "frame_rate": 29.970029830932617,
+                "hardware_decoding": 0,
+                "soft_loop": false,
+                "soft_loop_duration": 0.0,
+                "thumbnail_position": -1.0
+               }
+              }
+             },
+             "asset_id": "5e008fa0-2f8d-5900-be6b-4a310d5c4956",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "h264",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "cda57ac2-5c83-5b52-b305-4552e056b607"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "26.10.25(바자회)",
+          "type": 2,
+          "uuid": "3EF211B7-BCD2-424D-BD9A-FE2FDDC60C4D"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "26.10.25(바자회)",
+        "uuid": "BF5DA887-46DA-4E57-9900-A5DB103405E4"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "26.10.25(바자회)",
+    "uuid": "BF5DA887-46DA-4E57-9900-A5DB103405E4"
+   },
+   "parent": "19609@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8880",
+   "id": "20577@1",
+   "index": 8,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 712.0,
+                 "width": 1080.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "KakaoTalk_20261210_080745170.jpg",
+                   "root": 6
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\봉담중앙 방송실\\Pictures\\KakaoTalk_20261210_080745170.jpg"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "KakaoTalk_20261210_080745170.jpg",
+                     "root": 6
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI\\Pictures\\KakaoTalk_20261210_080745170.jpg"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               }
+              }
+             },
+             "asset_id": "0cfe1270-c7c3-530c-9fb7-efdba6912caa",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "JPG",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "b351c5c2-9f6e-5590-b261-0a662a6656b6"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "KakaoTalk_20261210_080745170",
+          "type": 2,
+          "uuid": "5B1B741B-931C-4F01-B997-E3DFDAC4FD51"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "KakaoTalk_20261210_080745170",
+        "uuid": "9F03DBFF-5A72-43CA-B529-A1B0459F7455"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "KakaoTalk_20261210_080745170",
+    "uuid": "9F03DBFF-5A72-43CA-B529-A1B0459F7455"
+   },
+   "parent": "19609@1"
+  }
+ ],
+ "fractional_index": "8580",
+ "id": "19609@1",
+ "index": 5,
+ "meta": {
+  "Kind": {
+   "__tag": "playlist",
+   "playlist": {
+    "LinkData": {
+     "__tag": null
+    }
+   }
+  },
+  "name": "HCC뉴스(추가)",
+  "uuid": "F5B03A67-8030-4579-B4E5-267C9691ADFA"
+ },
+ "parent": "8@1"
+}

@@ -1,0 +1,156 @@
+{
+ "children": [
+  {
+   "children": [],
+   "fractional_index": "80",
+   "id": "28861@1",
+   "index": 0,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": null
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_inverted": false,
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "left": 0.0,
+                 "right": 0.0,
+                 "top": 0.0
+                },
+                "custom_image_aspect_locked": false,
+                "custom_image_bounds": {
+                 "origin": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "size": {
+                  "height": 0.0,
+                  "width": 0.0
+                 }
+                },
+                "custom_image_rotation": 0.0,
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 676.0,
+                 "width": 1536.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/캠프_광고자료/하기오스_미니스트리_앨범.png",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\LEEHWI\\Documents\\pro-presenter\\Media\\Assets\\캠프_광고자료\\하기오스_미니스트리_앨범.png"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               }
+              }
+             },
+             "asset_id": "8e05447c-3053-5fe5-8415-f0fe01cef767",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "png",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "6d0c06c3-e3ab-586d-a383-f3f9ddd81cd9"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "하기오스_미니스트리_앨범",
+          "type": 2,
+          "uuid": "668B841C-4CA4-4295-992C-82D30DED469C"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "하기오스_미니스트리_앨범",
+        "uuid": "B2A8CCB0-480A-450B-96B2-3F3055662497"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "하기오스_미니스트리_앨범",
+    "uuid": "B2A8CCB0-480A-450B-96B2-3F3055662497"
+   },
+   "parent": "28853@1"
+  }
+ ],
+ "fractional_index": "8680",
+ "id": "28853@1",
+ "index": 6,
+ "meta": {
+  "Kind": {
+   "__tag": "playlist",
+   "playlist": {
+    "LinkData": {
+     "__tag": null
+    }
+   }
+  },
+  "name": "광고추가자료",
+  "uuid": "68F14C15-405F-4050-8884-B854491054CB"
+ },
+ "parent": "20658@1"
+}

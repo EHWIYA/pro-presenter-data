@@ -1,0 +1,747 @@
+{
+ "children": [
+  {
+   "children": [],
+   "fractional_index": "80",
+   "id": "22@1",
+   "index": 0,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/1. 예배 전 BGM (1부, 2부, 3부).mp3",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\봉담중앙 방송실\\Documents\\pro-presenter\\Media\\Assets\\1. 예배 전 BGM (1부, 2부, 3부).mp3"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 5840.6376953,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 5840.6376953,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "30bc3a00-f91f-54fb-9018-b7cb2f820f33",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": "unknown",
+              "color_format": 0,
+              "format": "mp3float",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "0a285865-02be-5e42-b0ab-0da62d4bcbda"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 5840.6376953,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "1. 예배 전 BGM (1부, 2부, 3부).mp3",
+          "type": 2,
+          "uuid": "6333A459-C3AE-4F8D-8A57-C68BA98B46D8"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 1,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "1. 예배 전 BGM (1부, 2부, 3부).mp3",
+        "uuid": "FF6DFC08-A48F-45E9-9E43-95AFB540BEEE"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "1. 예배 전 BGM (1부, 2부, 3부).mp3",
+    "uuid": "FF6DFC08-A48F-45E9-9E43-95AFB540BEEE"
+   },
+   "parent": "14@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8180",
+   "id": "115@1",
+   "index": 1,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/1. 예배 후 BGM (1부, 2부).mp3",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\봉담중앙 방송실\\Documents\\pro-presenter\\Media\\Assets\\1. 예배 후 BGM (1부, 2부).mp3"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 525.9755249,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 525.9755249,
+                "play_rate": 1.0,
+                "playback_behavior": 1,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "24d20b27-cc6e-5628-af0b-ab07a8e0ee49",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": "¾Ë ¼ö ¾ø´Â À½¾Ç°¡",
+              "color_format": 0,
+              "format": "mp3float",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "d8e9752d-c64b-5d23-af59-96f40884adca"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 525.9755249,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "1. 예배 후 BGM (1부, 2부).mp3",
+          "type": 2,
+          "uuid": "26EAA41A-EE10-4906-88C1-6CD1A0B45C72"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 0,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "1. 예배 후 BGM (1부, 2부).mp3",
+        "uuid": "A76C76AD-D07F-4DD6-8495-617136E4D29F"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "1. 예배 후 BGM (1부, 2부).mp3",
+    "uuid": "A76C76AD-D07F-4DD6-8495-617136E4D29F"
+   },
+   "parent": "14@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8280",
+   "id": "208@1",
+   "index": 2,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/2. 예배 전 BGM (새벽, 헤브론).mp3",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\봉담중앙 방송실\\Documents\\pro-presenter\\Media\\Assets\\2. 예배 전 BGM (새벽, 헤브론).mp3"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 12464.8798828,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 12464.8798828,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "64e4313a-2ee4-5184-bcab-c483f9d88b69",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": "unknown",
+              "color_format": 0,
+              "format": "mp3float",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "99d3d68e-12d2-5e83-99ea-a2f38e142a56"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 12464.8798828,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "2. 예배 전 BGM (새벽, 헤브론).mp3",
+          "type": 2,
+          "uuid": "A0FE1BD7-9841-41CC-8ACE-7A997E6B90B2"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 1,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "2. 예배 전 BGM (새벽, 헤브론).mp3",
+        "uuid": "15EB95EC-D748-4874-A4AB-8A05C3B86C8C"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "2. 예배 전 BGM (새벽, 헤브론).mp3",
+    "uuid": "15EB95EC-D748-4874-A4AB-8A05C3B86C8C"
+   },
+   "parent": "14@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8380",
+   "id": "301@1",
+   "index": 3,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "local",
+                  "local": {
+                   "path": "Media/Assets/2. 예배 후 BMG (새벽, 헤브론, 3부).mp3",
+                   "root": 10
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "C:\\Users\\봉담중앙 방송실\\Documents\\pro-presenter\\Media\\Assets\\2. 예배 후 BMG (새벽, 헤브론, 3부).mp3"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 7402.0561523,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 7402.0561523,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "746116b9-7f84-58f2-8367-4a369047253a",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": "unknown",
+              "color_format": 0,
+              "format": "mp3float",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "dc251b11-ce9a-5a6f-b970-cd8fa6de782b"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 7402.0561523,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "2. 예배 후 BMG (새벽, 헤브론, 3부).mp3",
+          "type": 2,
+          "uuid": "FF0455FB-72B4-489B-B440-F2910151A8CC"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 1,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "2. 예배 후 BMG (새벽, 헤브론, 3부).mp3",
+        "uuid": "4E9FA630-8638-4905-A724-712EC162AA14"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "2. 예배 후 BMG (새벽, 헤브론, 3부).mp3",
+    "uuid": "4E9FA630-8638-4905-A724-712EC162AA14"
+   },
+   "parent": "14@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8480",
+   "id": "394@1",
+   "index": 4,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "compress_limit": false,
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "compress_limit": false,
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "is_custom_mapping": false,
+                "volume": 1.0
+               },
+               "file": {
+                "local_url": {
+                 "RelativeFilePath": {
+                  "__tag": "external",
+                  "external": {
+                   "macos": {
+                    "volume_name": ""
+                   },
+                   "path": "교회 행정/세례 성찬/성찬, 성례 오르간.mp4",
+                   "win32": {
+                    "drive_letter": "",
+                    "network_share": true,
+                    "volume_name": "192.168.100.9"
+                   }
+                  }
+                 },
+                 "Storage": {
+                  "__tag": "absolute_string",
+                  "absolute_string": "\\\\192.168.100.9\\교회 행정\\세례 성찬\\성찬, 성례 오르간.mp4"
+                 },
+                 "platform": 2
+                },
+                "remote_properties": {
+                 "procontent": {
+                  "download_identifier": null
+                 }
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": null
+                }
+               },
+               "transport": {
+                "end_point": 2396.8278808,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 2396.8278808,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "35d42de6-92d3-5764-85e2-c711a022910b",
+             "identity_schema_version": "1",
+             "metadata": {
+              "artist": null,
+              "color_format": 0,
+              "format": "h264",
+              "information": null,
+              "manufacture_name": null,
+              "manufacture_url": null
+             },
+             "uuid": "1a294f02-d43b-590c-add6-f250d19f02d2"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": null
+          },
+          "name": "성찬, 성례 오르간.mp4",
+          "type": 2,
+          "uuid": "430ED46B-B75B-4561-A316-46B3AA5F7204"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_target_type": 1,
+        "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "성찬, 성례 오르간.mp4",
+        "uuid": "89B35EC8-5D93-4238-85B4-396069BFEA07"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "성찬, 성례 오르간.mp4",
+    "uuid": "89B35EC8-5D93-4238-85B4-396069BFEA07"
+   },
+   "parent": "14@1"
+  }
+ ],
+ "fractional_index": "80",
+ "id": "14@1",
+ "index": 0,
+ "meta": {
+  "Kind": {
+   "__tag": "playlist",
+   "playlist": {
+    "LinkData": {
+     "__tag": null
+    }
+   }
+  },
+  "name": "예배BGM",
+  "uuid": "6DFE93B2-D63A-4F35-9A77-B965B410A0BA"
+ },
+ "parent": "8@1"
+}

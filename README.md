@@ -16,7 +16,10 @@ ProPresenter 22 종료
 | 위치 | 내용 |
 |---|---|
 | `workspace/presentations/<라이브러리>/<이름>.json` | 발표 하나당 파일 하나 (읽을 수 있는 내용) |
-| `workspace/settings/*.json` | 재생목록·그룹·매크로 등 작업공간 전체 설정 |
+| `workspace/playlists/presentation/<폴더>/<재생목록>.json` | 발표 재생목록 하나당 파일 하나 (곡 목록) |
+| `workspace/playlists/media/…`, `workspace/playlists/audio/…` | 미디어·오디오 재생목록 하나당 파일 하나 |
+| `workspace/settings/PlaylistLibrary.json` 등 | 재생목록 폴더 구조와 순서만 (곡 목록은 위 파일에) |
+| `workspace/settings/*.json` | 그룹·매크로 등 작업공간 전체 설정 |
 | `workspace/theme/`, `workspace/transition/` | 테마, 전환 효과 |
 | `workspace/loro/<문서번호>.loro` | 다른 PC에 합쳐 넣을 때 쓰는 원본 형식 |
 | `workspace/index.json` | 문서 번호 ↔ 파일 대응표 |
