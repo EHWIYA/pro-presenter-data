@@ -1,7 +1,7 @@
 ﻿# Keeps this PC in sync with GitHub while ProPresenter is closed:
 #   - once at logon
 #   - right after ProPresenter closes (send this PC's edits; the sync waits until the database is quiet)
-#   - every 5 minutes while it stays closed (receive other PCs' edits)
+#   - every minute while it stays closed (receive other PCs' edits)
 $ErrorActionPreference = 'Continue'
 $sync = Join-Path $PSScriptRoot 'pp22-sync.ps1'
 $mutex = New-Object Threading.Mutex($false, 'Local\pp22-watch')
@@ -16,6 +16,6 @@ while ($true) {
         RunSync -JustClosed; $last = Get-Date
     } else {
         Start-Sleep -Seconds 15
-        if (((Get-Date) - $last).TotalMinutes -ge 5) { RunSync; $last = Get-Date }
+        if (((Get-Date) - $last).TotalMinutes -ge 1) { RunSync; $last = Get-Date }
     }
 }

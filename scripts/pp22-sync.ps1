@@ -67,10 +67,13 @@ try {
         if ($LASTEXITCODE -ne 0 -or -not $ws -or -not (Test-Path -LiteralPath $ws)) { Log '미디어: 작업공간을 못 찾아 건너뜀'; $ws = $null }
     }
     if ($ws) {
-        if ($doPush) { [void](Sync-Media 'up' $ws) }      # files first, so other PCs never get a slide before its media
-        if ($doPull) { [void](Sync-Media 'down' $ws) }
-        $mark = Join-Path $state ('media-check-{0:yyyyMMdd}' -f (Get-Date))
-        if ($script:hubOk -and -not (Test-Path $mark)) { Report-MediaConflicts $ws; New-Item -ItemType File -Force $mark | Out-Null }
+        # files first, so other PCs never get a slide before its media. The hub is only contacted when needed:
+        # upload when this PC's media changed; full download check at logon / every 30 minutes (new media that comes
+        # with other PCs' commits is fetched right after merging them, below).
+        $fullFile = Join-Path $state 'media-full-check'
+        $fullDue = -not (Test-Path $fullFile) -or ((Get-Date) - (Get-Item $fullFile).LastWriteTime).TotalMinutes -ge 30
+        $mediaOk = Sync-Media $ws $doPush ($doPull -and $fullDue) (Join-Path $state ('media-check-{0:yyyyMMdd}' -f (Get-Date))) $state (-not $fullDue)
+        if ($fullDue -and $mediaOk -and $script:hubOk) { New-Item -ItemType File -Force $fullFile | Out-Null; (Get-Item $fullFile).LastWriteTime = Get-Date }
     }
 
     function Export-Commit([string]$kind) {
@@ -108,7 +111,7 @@ try {
             $imp = & $py (Join-Path $PSScriptRoot 'pp22_import.py') --repo $repo --remote "origin/$branch" --backup-dir (Join-Path $state 'db-backup')
             if ($LASTEXITCODE -ne 0) { Log "받아 넣기 실패 (code $LASTEXITCODE) - ProPresenter 자료는 바뀌지 않음"; exit 1 }
             Log "받아 넣기 결과 $imp"
-            if ($ws) { [void](Sync-Media 'down' $ws) }   # media the other PC uploaded just before pushing
+            if ($ws) { [void](Sync-Media $ws $false $true '' $state) }   # media the other PC uploaded just before pushing
             $r = $imp | ConvertFrom-Json
             $got = @(@($r.merged.items) + @($r.inserted.items) + @($r.deleted.items) | Where-Object { $_ })
             $ahead = [int](& git -C $repo rev-list --count "origin/$branch..HEAD")
