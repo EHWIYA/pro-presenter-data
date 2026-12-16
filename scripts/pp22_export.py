@@ -1,0 +1,158 @@
+"""ProPresenter 22 workspace -> Git-friendly files.
+
+Reads the workspace database (a copy, never the live file), keeps only
+shared content (scope 0), and writes one readable JSON file per document
+plus the binary Loro snapshot needed for future merging.
+
+A document file is rewritten only when its content actually changed, so
+merely viewing playlists/presentations produces no Git changes.
+"""
+from __future__ import annotations
+
+import argparse
+import hashlib
+import json
+import os
+import re
+import shutil
+import sqlite3
+import sys
+import tempfile
+from pathlib import Path
+
+import loro
+
+DB_FILES = ("workspace-v1.sqlite3", "workspace-v1.sqlite3-wal", "workspace-v1.sqlite3-shm")
+BAD = re.compile(r'[<>:"|?*\x00-\x1f]')
+
+
+def safe_rel(path: str) -> str:
+    parts = []
+    for part in path.replace("\\", "/").split("/"):
+        part = BAD.sub("_", part).rstrip(" .")
+        if part in ("", ".", ".."):
+            part = "_"
+        parts.append(part)
+    return "/".join(parts)
+
+
+def copy_db(store: Path, tmp: Path) -> Path:
+    for name in DB_FILES:
+        src = store / name
+        if src.exists():
+            # open with shared read so a running ProPresenter is not disturbed
+            with open(src, "rb") as fi, open(tmp / name, "wb") as fo:
+                shutil.copyfileobj(fi, fo, 1024 * 1024)
+    return tmp / DB_FILES[0]
+
+
+def canonical(value) -> str:
+    return json.dumps(value, ensure_ascii=False, sort_keys=True, indent=1, default=str) + "\n"
+
+
+def doc_file(kind: str, core_path: str | None, doc_id: str) -> str:
+    if kind == "Presentation" and core_path:
+        return f"presentations/{safe_rel(core_path)}.json"
+    if core_path:
+        return f"{safe_rel(kind.lower())}/{safe_rel(core_path)}.json"
+    return f"settings/{safe_rel(kind)}.json"
+
+
+def export(workspace: Path, out: Path) -> dict:
+    store = workspace / "DocumentStore"
+    if not (store / DB_FILES[0]).exists():
+        raise SystemExit(f"workspace database not found: {store}")
+    out.mkdir(parents=True, exist_ok=True)
+    (out / "loro").mkdir(exist_ok=True)
+
+    with tempfile.TemporaryDirectory(prefix="pp22-") as td:
+        db = copy_db(store, Path(td))
+        con = sqlite3.connect(db)
+        rows = con.execute(
+            "select hex(document_id), kind, core_path, snapshot from workspace_streams "
+            "where scope = 0 and availability = 0 order by kind, core_path"
+        ).fetchall()
+        con.close()
+
+    seen_files: set[str] = set()
+    index = []
+    stats = {"documents": 0, "changed": [], "added": [], "removed": []}
+    used: dict[str, str] = {}
+    for doc_id, kind, core_path, snap in rows:
+        rel = doc_file(kind, core_path, doc_id)
+        if rel in used and used[rel] != doc_id:  # name clash -> disambiguate by id
+            rel = rel[:-5] + f".{doc_id[:8].lower()}.json"
+        used[rel] = doc_id
+        doc = loro.LoroDoc()
+        doc.import_(snap)
+        text = canonical(doc.get_deep_value())
+        target = out / rel
+        seen_files.add(rel)
+        old = target.read_text(encoding="utf-8") if target.exists() else None
+        if old != text:
+            target.parent.mkdir(parents=True, exist_ok=True)
+            target.write_text(text, encoding="utf-8", newline="\n")
+            (out / "loro" / f"{doc_id.lower()}.loro").write_bytes(snap)
+            (stats["added"] if old is None else stats["changed"]).append(rel)
+        elif not (out / "loro" / f"{doc_id.lower()}.loro").exists():
+            (out / "loro" / f"{doc_id.lower()}.loro").write_bytes(snap)
+        index.append({"id": doc_id.lower(), "kind": kind, "path": core_path, "file": rel,
+                      "sha256": hashlib.sha256(text.encode("utf-8")).hexdigest()})
+        stats["documents"] += 1
+
+    # remove documents that no longer exist in the workspace
+    keep_ids = {e["id"] for e in index}
+    for f in sorted(out.rglob("*.json")):
+        rel = f.relative_to(out).as_posix()
+        if rel == "index.json" or rel.startswith("loro/"):
+            continue
+        if rel not in seen_files:
+            f.unlink()
+            stats["removed"].append(rel)
+    for f in (out / "loro").glob("*.loro"):
+        if f.stem not in keep_ids:
+            f.unlink()
+    for d in sorted((p for p in out.rglob("*") if p.is_dir()), key=lambda p: len(p.parts), reverse=True):
+        if not any(d.iterdir()):
+            d.rmdir()
+
+    idx_text = canonical(sorted(index, key=lambda e: e["file"]))
+    idx = out / "index.json"
+    if not idx.exists() or idx.read_text(encoding="utf-8") != idx_text:
+        idx.write_text(idx_text, encoding="utf-8", newline="\n")
+    return stats
+
+
+def active_workspace() -> Path:
+    """Find ProPresenter 22's active workspace from its registry (read from a copy)."""
+    reg_dir = Path(os.environ["APPDATA"]) / "RenewedVision" / "ProPresenter" / "Workspaces"
+    with tempfile.TemporaryDirectory(prefix="pp22reg-") as td:
+        for name in ("registry-v1.sqlite3", "registry-v1.sqlite3-wal", "registry-v1.sqlite3-shm"):
+            if (reg_dir / name).exists():
+                with open(reg_dir / name, "rb") as fi, open(Path(td) / name, "wb") as fo:
+                    shutil.copyfileobj(fi, fo)
+        con = sqlite3.connect(Path(td) / "registry-v1.sqlite3")
+        row = con.execute(
+            "select w.root_path from meta m join workspaces w on w.local_uuid = m.value "
+            "where m.key = 'active_local_uuid'").fetchone()
+        con.close()
+    if not row:
+        raise SystemExit("active ProPresenter workspace not found in registry")
+    return Path(row[0])
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--workspace", help="ProPresenter 22 workspace folder (default: active one)")
+    ap.add_argument("--out", required=True, help="output folder inside the Git repo")
+    a = ap.parse_args()
+    ws = Path(a.workspace) if a.workspace else active_workspace()
+    stats = export(ws, Path(a.out))
+    stats["workspace"] = ws.name
+    print(json.dumps({k: (v if isinstance(v, (int, str)) else {"count": len(v), "files": v[:20]})
+                      for k, v in stats.items()}, ensure_ascii=False))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
