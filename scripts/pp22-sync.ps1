@@ -49,8 +49,8 @@ try {
     $ahead = if ($LASTEXITCODE -eq 0) { [int](& git -C $repo rev-list --count "origin/$branch..HEAD") } else { 1 }
     if ($ahead -eq 0) { Log 'GitHub와 같음 - 올릴 것 없음'; exit 0 }
     & git -C $repo push -q -u origin $branch
-    if ($LASTEXITCODE -ne 0) { Log "GitHub 올리기 실패 - 다음 실행 때 다시 시도 (밀린 커밋 $ahead개)"; exit 1 }
-    Log "GitHub 올리기 완료 (커밋 $ahead개)"
+    if ($LASTEXITCODE -ne 0) { Log "GitHub 올리기 실패 - 다음 실행 때 다시 시도 (밀린 커밋 $($ahead)개)"; exit 1 }
+    Log "GitHub 올리기 완료 (커밋 $($ahead)개)"
     exit 0
 } finally {
     $mutex.ReleaseMutex()
