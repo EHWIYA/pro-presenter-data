@@ -1,0 +1,1236 @@
+{
+ "root": {
+  "SlideShow": {
+   "__tag": null
+  },
+  "arrangements": [],
+  "background": {
+   "Fill": {
+    "__tag": "color",
+    "color": {
+     "alpha": 1.0,
+     "blue": 0.0,
+     "green": 0.0,
+     "red": 0.0
+    }
+   },
+   "is_enabled": false
+  },
+  "ccli": {
+   "album": null,
+   "artist_credits": null,
+   "artwork": null,
+   "author": null,
+   "copyright_year": 0,
+   "display": false,
+   "publisher": null,
+   "song_number": 0,
+   "song_title": null
+  },
+  "chord_chart": null,
+  "content_destination": 0,
+  "cue_group_placements": [
+   {
+    "children": [
+     {
+      "children": [],
+      "fractional_index": "80",
+      "id": "678@1",
+      "index": 0,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "C1016EC1-9436-4D3B-8FFA-B72094C19233"
+      },
+      "parent": "668@1"
+     }
+    ],
+    "fractional_index": "80",
+    "id": "668@1",
+    "index": 0,
+    "meta": {
+     "Kind": {
+      "__tag": "group",
+      "group": {
+       "application_group_identifier": null,
+       "color": null,
+       "hot_key": {
+        "code": 0
+       },
+       "name": "그룹"
+      }
+     },
+     "uuid": "B1E66E94-9346-4810-B5D2-D8B5AAAA7B9A"
+    },
+    "parent": null
+   },
+   {
+    "children": [
+     {
+      "children": [],
+      "fractional_index": "80",
+      "id": "693@1",
+      "index": 0,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "B0BEFE7B-CB8E-44DF-AD52-3A13795E8CF3"
+      },
+      "parent": "683@1"
+     }
+    ],
+    "fractional_index": "8180",
+    "id": "683@1",
+    "index": 1,
+    "meta": {
+     "Kind": {
+      "__tag": "group",
+      "group": {
+       "application_group_identifier": null,
+       "color": null,
+       "hot_key": {
+        "code": 0
+       },
+       "name": "그룹"
+      }
+     },
+     "uuid": "8B366F1A-64EC-41C0-A090-56B6A8008326"
+    },
+    "parent": null
+   },
+   {
+    "children": [
+     {
+      "children": [],
+      "fractional_index": "80",
+      "id": "708@1",
+      "index": 0,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "4D808B9E-18BD-41E0-AEF7-2867293D8E44"
+      },
+      "parent": "698@1"
+     }
+    ],
+    "fractional_index": "8280",
+    "id": "698@1",
+    "index": 2,
+    "meta": {
+     "Kind": {
+      "__tag": "group",
+      "group": {
+       "application_group_identifier": null,
+       "color": null,
+       "hot_key": {
+        "code": 0
+       },
+       "name": "그룹"
+      }
+     },
+     "uuid": "ECAA09A6-29A5-40B9-9244-2DED6C03B812"
+    },
+    "parent": null
+   }
+  ],
+  "cues": {
+   "4D808B9E-18BD-41E0-AEF7-2867293D8E44": {
+    "actions": [
+     {
+      "ActionTypeData": {
+       "__tag": "slide",
+       "slide": {
+        "Slide": {
+         "__tag": "presentation",
+         "presentation": {
+          "base_slide": {
+           "background_color": {
+            "alpha": 1.0,
+            "blue": 0.0,
+            "green": 0.501960813999176,
+            "red": 0.0
+           },
+           "draws_background_color": true,
+           "element_build_order_v2": [],
+           "elements": [
+            {
+             "childBuilds": [],
+             "data_links": [],
+             "element": {
+              "Mask": {
+               "__tag": "text_line_mask",
+               "text_line_mask": {
+                "enabled": false,
+                "height_offset": 0.0,
+                "horizontal_offset": 0.0,
+                "mask_style": 0,
+                "vertical_offset": 0.0,
+                "width_offset": 0.0
+               }
+              },
+              "aspect_ratio_locked": false,
+              "bounds": {
+               "origin": {
+                "x": 0.0,
+                "y": 0.0
+               },
+               "size": {
+                "height": 1080.0,
+                "width": 1920.0
+               }
+              },
+              "feather": {
+               "enable": false,
+               "radius": 0.05,
+               "style": 0
+              },
+              "fill": {
+               "FillType": {
+                "__tag": "media",
+                "media": {
+                 "TypeProperties": {
+                  "__tag": "image",
+                  "image": {
+                   "drawing": {
+                    "alpha_inverted": false,
+                    "alpha_type": 1,
+                    "crop_enable": false,
+                    "crop_insets": {
+                     "bottom": 0.0,
+                     "left": 0.0,
+                     "right": 0.0,
+                     "top": 0.0
+                    },
+                    "custom_image_aspect_locked": false,
+                    "custom_image_bounds": {
+                     "origin": {
+                      "x": 0.0,
+                      "y": 0.0
+                     },
+                     "size": {
+                      "height": 1080.0,
+                      "width": 1920.0
+                     }
+                    },
+                    "custom_image_rotation": 0.0,
+                    "effects": [],
+                    "flipped_horizontally": false,
+                    "flipped_vertically": false,
+                    "is_blurred": false,
+                    "native_rotation": 0,
+                    "natural_size": {
+                     "height": 720.0,
+                     "width": 1280.0
+                    },
+                    "scale_alignment": 0,
+                    "scale_behavior": 0,
+                    "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+                   },
+                   "file": {
+                    "local_url": {
+                     "RelativeFilePath": {
+                      "__tag": "local",
+                      "local": {
+                       "path": "Media/Assets/sunday-worship.png",
+                       "root": 10
+                      }
+                     },
+                     "Storage": {
+                      "__tag": "absolute_string",
+                      "absolute_string": "file:///Users/hwi/Documents/pro-presenter/Media/Assets/sunday-worship.png"
+                     },
+                     "platform": 1
+                    },
+                    "remote_properties": {
+                     "procontent": {
+                      "download_identifier": null
+                     }
+                    }
+                   },
+                   "source": {
+                    "SourceType": {
+                     "__tag": null
+                    }
+                   }
+                  }
+                 },
+                 "asset_id": "9d176bfd-16a6-5206-b7b3-e13e7f5c1b72",
+                 "identity_schema_version": "1",
+                 "metadata": {
+                  "artist": null,
+                  "color_format": 0,
+                  "format": "png",
+                  "information": null,
+                  "manufacture_name": null,
+                  "manufacture_url": null
+                 },
+                 "uuid": "92074daf-3a0c-5229-8751-77c1929a0602"
+                }
+               },
+               "enable": true
+              },
+              "flipMode": 0,
+              "hidden": false,
+              "locked": false,
+              "name": "",
+              "opacity": 1.0,
+              "path": {
+               "closed": true,
+               "points": [
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 1.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 1.0
+                 }
+                }
+               ],
+               "shape": {
+                "AdditionalData": null,
+                "type": 1
+               }
+              },
+              "rotation": 0.0,
+              "shadow": {
+               "angle": 315.0,
+               "color": {
+                "alpha": 1.0,
+                "blue": 0.0,
+                "green": 0.0,
+                "red": 0.0
+               },
+               "enable": false,
+               "offset": 5.0,
+               "opacity": 0.75,
+               "radius": 5.0,
+               "style": 0
+              },
+              "stroke": {
+               "color": {
+                "alpha": 1.0,
+                "blue": 1.0,
+                "green": 1.0,
+                "red": 1.0
+               },
+               "enable": false,
+               "style": 0,
+               "width": 3.0
+              },
+              "text": {
+               "alternate_texts": {},
+               "attributes": {
+                "background_color": null,
+                "capitalization": 0,
+                "custom_attributes": [
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": false,
+                    "face": "Regular",
+                    "family": "Arial",
+                    "italic": false,
+                    "name": "ArialMT",
+                    "size": 50.0
+                   }
+                  },
+                  "range": {
+                   "end": 0,
+                   "start": 0
+                  }
+                 }
+                ],
+                "fill": {
+                 "__tag": "text_solid_fill",
+                 "text_solid_fill": {
+                  "alpha": 1.0,
+                  "blue": 0.0,
+                  "green": 0.0,
+                  "red": 0.0
+                 }
+                },
+                "font": {
+                 "bold": false,
+                 "face": "Regular",
+                 "family": "Arial",
+                 "italic": false,
+                 "name": "ArialMT",
+                 "size": 50.0
+                },
+                "kerning": 0.0,
+                "ligature_style": 0,
+                "paragraph_style": {
+                 "alignment": 2,
+                 "default_tab_interval": 0.0,
+                 "first_line_head_indent": 0.0,
+                 "head_indent": 0.0,
+                 "line_height_multiple": 1.0,
+                 "line_spacing": 0.0,
+                 "maximum_line_height": 0.0,
+                 "minimum_line_height": 0.0,
+                 "paragraph_spacing": 0.0,
+                 "paragraph_spacing_before": 0.0,
+                 "tab_stops": [],
+                 "tail_indent": 0.0,
+                 "text_list": {
+                  "is_enabled": false,
+                  "number_type": 0,
+                  "postfix": "",
+                  "prefix": "",
+                  "starting_number": 0
+                 },
+                 "text_lists": []
+                },
+                "strikethrough_color": null,
+                "stroke_color": {
+                 "alpha": 1.0,
+                 "blue": 1.0,
+                 "green": 1.0,
+                 "red": 1.0
+                },
+                "stroke_width": 0.0,
+                "superscript": 0,
+                "underline_color": null
+               },
+               "chord_pro": {
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.0,
+                 "green": 0.0,
+                 "red": 0.0
+                },
+                "enabled": false,
+                "notation": 0
+               },
+               "margins": {
+                "bottom": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0
+               },
+               "rtf_data": "b'{\\\\rtf0\\\\ansi\\\\ansicpg1252{\\\\fonttbl\\\\f0\\\\fnil ArialMT;}{\\\\colortbl;\\\\red0\\\\green0\\\\blue0;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}{\\\\*\\\\expandedcolortbl;\\\\csgenericrgb\\\\c0\\\\c0\\\\c0\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c0;}{\\\\*\\\\listtable}{\\\\*\\\\listoverridetable}\\\\uc1\\\\paperw12240\\\\margl0\\\\margr0\\\\margt0\\\\margb0\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\qc\\\\sb0\\\\sa0\\\\sl240\\\\slmult1\\\\slleading0\\\\f0\\\\b0\\\\i0\\\\ul0\\\\strike0\\\\fs100\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec2\\\\nosupersub\\\\ulc0\\\\highlight3\\\\cb3}'",
+               "scale_behavior": 0,
+               "shadow": {
+                "angle": 315.0,
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.0,
+                 "green": 0.0,
+                 "red": 0.0
+                },
+                "enable": false,
+                "offset": 5.0,
+                "opacity": 0.75,
+                "radius": 5.0,
+                "style": 0
+               },
+               "transform": 0,
+               "transformDelimiter": "  •  ",
+               "vertical_alignment": 1
+              },
+              "uuid": "EB92F06E-69BE-4DBA-B8CC-45415EF8D13B"
+             },
+             "info": 0,
+             "reveal_from_index": 0,
+             "reveal_type": 0,
+             "text_scroller": {
+              "fade_left": 0.0,
+              "fade_right": 0.0,
+              "repeat_distance": 100.0,
+              "scroll_rate": 0.5,
+              "scrolling_direction": 0,
+              "should_repeat": true,
+              "should_scroll": false,
+              "starts_off_screen": false
+             }
+            }
+           ],
+           "guidelines": [],
+           "size": {
+            "height": 1080.0,
+            "width": 1920.0
+           },
+           "uuid": "08C05BD1-CA6B-4ADB-A767-EC303F9E0577"
+          },
+          "chord_chart": {
+           "RelativeFilePath": null,
+           "Storage": null,
+           "platform": 0
+          },
+          "notes": {
+           "attributes": {
+            "background_color": null,
+            "capitalization": 0,
+            "custom_attributes": [
+             {
+              "Attribute": {
+               "__tag": "original_font",
+               "original_font": {
+                "bold": false,
+                "face": "Regular",
+                "family": "Arial",
+                "italic": false,
+                "name": "ArialMT",
+                "size": 50.0
+               }
+              },
+              "range": {
+               "end": 0,
+               "start": 0
+              }
+             }
+            ],
+            "fill": {
+             "__tag": "text_solid_fill",
+             "text_solid_fill": {
+              "alpha": 1.0,
+              "blue": 0.0,
+              "green": 0.0,
+              "red": 0.0
+             }
+            },
+            "font": {
+             "bold": false,
+             "face": "Regular",
+             "family": "Arial",
+             "italic": false,
+             "name": "ArialMT",
+             "size": 50.0
+            },
+            "kerning": 0.0,
+            "ligature_style": 0,
+            "paragraph_style": {
+             "alignment": 0,
+             "default_tab_interval": 0.0,
+             "first_line_head_indent": 0.0,
+             "head_indent": 0.0,
+             "line_height_multiple": 1.0,
+             "line_spacing": 0.0,
+             "maximum_line_height": 0.0,
+             "minimum_line_height": 0.0,
+             "paragraph_spacing": 0.0,
+             "paragraph_spacing_before": 0.0,
+             "tab_stops": [],
+             "tail_indent": 0.0,
+             "text_list": {
+              "is_enabled": false,
+              "number_type": 0,
+              "postfix": "",
+              "prefix": "",
+              "starting_number": 0
+             },
+             "text_lists": []
+            },
+            "strikethrough_color": null,
+            "stroke_color": {
+             "alpha": 1.0,
+             "blue": 1.0,
+             "green": 1.0,
+             "red": 1.0
+            },
+            "stroke_width": 0.0,
+            "superscript": 0,
+            "underline_color": null
+           },
+           "rtf_data": "b'{\\\\rtf0\\\\ansi\\\\ansicpg1252{\\\\fonttbl\\\\f0\\\\fnil ArialMT;}{\\\\colortbl;\\\\red0\\\\green0\\\\blue0;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}{\\\\*\\\\expandedcolortbl;\\\\csgenericrgb\\\\c0\\\\c0\\\\c0\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c0;}{\\\\*\\\\listtable}{\\\\*\\\\listoverridetable}\\\\uc1\\\\paperw12240\\\\margl0\\\\margr0\\\\margt0\\\\margb0\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl240\\\\slmult1\\\\slleading0\\\\f0\\\\b0\\\\i0\\\\ul0\\\\strike0\\\\fs100\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec2\\\\nosupersub\\\\ulc0\\\\highlight3\\\\cb3}'"
+          },
+          "template_guidelines": [],
+          "transition": {
+           "duration": 0.3,
+           "effect": {
+            "behavior_description": "Dissolve",
+            "category": "Dissolves",
+            "enabled": true,
+            "name": "Dissolve",
+            "render_id": "EC52A828-AD85-4602-B70C-1DEE7C904DB6",
+            "uuid": "4B42DFE6-6120-444B-AE3E-E757AC8D9BD0",
+            "variables": []
+           },
+           "favorite_uuid": null
+          }
+         }
+        }
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": null,
+       "text": null
+      },
+      "name": "",
+      "type": 11,
+      "uuid": "0C0AD3DC-4230-4D92-89A8-C1D2114D547D"
+     }
+    ],
+    "completion_action_type": 1,
+    "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_target_type": 0,
+    "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_time": 0.0,
+    "hot_key": {
+     "code": 0
+    },
+    "isEnabled": true,
+    "name": " 1",
+    "uuid": "4D808B9E-18BD-41E0-AEF7-2867293D8E44"
+   },
+   "B0BEFE7B-CB8E-44DF-AD52-3A13795E8CF3": {
+    "actions": [
+     {
+      "ActionTypeData": {
+       "__tag": "slide",
+       "slide": {
+        "Slide": {
+         "__tag": "presentation",
+         "presentation": {
+          "base_slide": {
+           "background_color": {
+            "alpha": 1.0,
+            "blue": 0.0,
+            "green": 0.0,
+            "red": 0.0
+           },
+           "draws_background_color": false,
+           "element_build_order_v2": [],
+           "elements": [],
+           "guidelines": [],
+           "size": {
+            "height": 1080.0,
+            "width": 1920.0
+           },
+           "uuid": "137C7FAF-1FEC-4505-B8F0-B1615D35D3AD"
+          },
+          "chord_chart": {
+           "RelativeFilePath": null,
+           "Storage": null,
+           "platform": 0
+          },
+          "notes": {
+           "attributes": {
+            "background_color": null,
+            "capitalization": 0,
+            "custom_attributes": [
+             {
+              "Attribute": {
+               "__tag": "original_font",
+               "original_font": {
+                "bold": false,
+                "face": "Regular",
+                "family": "Arial",
+                "italic": false,
+                "name": "ArialMT",
+                "size": 50.0
+               }
+              },
+              "range": {
+               "end": 0,
+               "start": 0
+              }
+             }
+            ],
+            "fill": {
+             "__tag": "text_solid_fill",
+             "text_solid_fill": {
+              "alpha": 1.0,
+              "blue": 0.0,
+              "green": 0.0,
+              "red": 0.0
+             }
+            },
+            "font": {
+             "bold": false,
+             "face": "Regular",
+             "family": "Arial",
+             "italic": false,
+             "name": "ArialMT",
+             "size": 50.0
+            },
+            "kerning": 0.0,
+            "ligature_style": 0,
+            "paragraph_style": {
+             "alignment": 0,
+             "default_tab_interval": 0.0,
+             "first_line_head_indent": 0.0,
+             "head_indent": 0.0,
+             "line_height_multiple": 1.0,
+             "line_spacing": 0.0,
+             "maximum_line_height": 0.0,
+             "minimum_line_height": 0.0,
+             "paragraph_spacing": 0.0,
+             "paragraph_spacing_before": 0.0,
+             "tab_stops": [],
+             "tail_indent": 0.0,
+             "text_list": {
+              "is_enabled": false,
+              "number_type": 0,
+              "postfix": "",
+              "prefix": "",
+              "starting_number": 0
+             },
+             "text_lists": []
+            },
+            "strikethrough_color": null,
+            "stroke_color": {
+             "alpha": 1.0,
+             "blue": 1.0,
+             "green": 1.0,
+             "red": 1.0
+            },
+            "stroke_width": 0.0,
+            "superscript": 0,
+            "underline_color": null
+           },
+           "rtf_data": "b'{\\\\rtf0\\\\ansi\\\\ansicpg1252{\\\\fonttbl\\\\f0\\\\fnil ArialMT;}{\\\\colortbl;\\\\red0\\\\green0\\\\blue0;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}{\\\\*\\\\expandedcolortbl;\\\\csgenericrgb\\\\c0\\\\c0\\\\c0\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c0;}{\\\\*\\\\listtable}{\\\\*\\\\listoverridetable}\\\\uc1\\\\paperw12240\\\\margl0\\\\margr0\\\\margt0\\\\margb0\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl240\\\\slmult1\\\\slleading0\\\\f0\\\\b0\\\\i0\\\\ul0\\\\strike0\\\\fs100\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec2\\\\nosupersub\\\\ulc0\\\\highlight3\\\\cb3}'"
+          },
+          "template_guidelines": []
+         }
+        }
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": {
+        "alpha": 0.0,
+        "blue": 1.0,
+        "green": 1.0,
+        "red": 1.0
+       },
+       "text": "26.09.27(케냐-선교)"
+      },
+      "name": "",
+      "type": 11,
+      "uuid": "95230EFB-1434-4DAA-AA70-6CBF4D9FDB26"
+     },
+     {
+      "ActionTypeData": {
+       "__tag": "media",
+       "media": {
+        "MediaType": {
+         "__tag": null
+        },
+        "element": {
+         "TypeProperties": {
+          "__tag": "video",
+          "video": {
+           "audio": {
+            "audio_channels": [
+             {
+              "compress_limit": false,
+              "index": 0,
+              "muted": false,
+              "outputs": [
+               {
+                "channel_index": 0
+               }
+              ],
+              "volume": 0.0
+             },
+             {
+              "compress_limit": false,
+              "index": 1,
+              "muted": false,
+              "outputs": [
+               {
+                "channel_index": 1
+               }
+              ],
+              "volume": 0.0
+             }
+            ],
+            "is_custom_mapping": false,
+            "volume": 1.0
+           },
+           "drawing": {
+            "alpha_inverted": false,
+            "alpha_type": 1,
+            "crop_enable": false,
+            "crop_insets": {
+             "bottom": 0.0,
+             "left": 0.0,
+             "right": 0.0,
+             "top": 0.0
+            },
+            "custom_image_aspect_locked": false,
+            "custom_image_bounds": {
+             "origin": {
+              "x": 0.0,
+              "y": 0.0
+             },
+             "size": {
+              "height": 0.0,
+              "width": 0.0
+             }
+            },
+            "custom_image_rotation": 0.0,
+            "effects": [],
+            "flipped_horizontally": false,
+            "flipped_vertically": false,
+            "is_blurred": false,
+            "native_rotation": 0,
+            "natural_size": {
+             "height": 1080.0,
+             "width": 1920.0
+            },
+            "scale_alignment": 0,
+            "scale_behavior": 0,
+            "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+           },
+           "file": {
+            "local_url": {
+             "RelativeFilePath": {
+              "__tag": "local",
+              "local": {
+               "path": "Media/Assets/HCC_뉴스(추가)/26.09.27(케냐-선교).mp4",
+               "root": 10
+              }
+             },
+             "Storage": {
+              "__tag": "absolute_string",
+              "absolute_string": "C:\\Users\\봉담중앙 방송실\\Documents\\pro-presenter\\Media\\Assets\\HCC_뉴스(추가)\\26.09.27(케냐-선교).mp4"
+             },
+             "platform": 2
+            },
+            "remote_properties": {
+             "procontent": {
+              "download_identifier": null
+             }
+            }
+           },
+           "source": {
+            "SourceType": {
+             "__tag": null
+            }
+           },
+           "transport": {
+            "end_point": 141.574768,
+            "fade_in_duration": 0.0,
+            "fade_out_duration": 0.0,
+            "in_point": 0.0,
+            "loop_time": 0.0,
+            "out_point": 141.574768,
+            "play_rate": 1.0,
+            "playback_behavior": 1,
+            "retrigger": 3,
+            "times_to_loop": 1
+           },
+           "video": {
+            "end_behavior": 0,
+            "field_type": 0,
+            "frame_rate": 29.970029830932617,
+            "hardware_decoding": 0,
+            "soft_loop": false,
+            "soft_loop_duration": 0.0,
+            "thumbnail_position": -1.0
+           }
+          }
+         },
+         "asset_id": "66d38122-feac-5d00-b214-344681346ef3",
+         "identity_schema_version": "1",
+         "metadata": {
+          "artist": null,
+          "color_format": 0,
+          "format": "h264",
+          "information": null,
+          "manufacture_name": null,
+          "manufacture_url": null
+         },
+         "uuid": "6a8cb878-01f0-5b69-9320-f0d2804169fd"
+        },
+        "layer_type": 0,
+        "markers": []
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": null,
+       "text": null
+      },
+      "name": "26.09.27(케냐-선교)",
+      "type": 2,
+      "uuid": "31D0F4B6-18E5-4B67-B665-FF544464A050"
+     }
+    ],
+    "completion_action_type": 1,
+    "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_target_type": 0,
+    "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_time": 0.0,
+    "hot_key": {
+     "code": 0
+    },
+    "isEnabled": true,
+    "name": " 2",
+    "uuid": "B0BEFE7B-CB8E-44DF-AD52-3A13795E8CF3"
+   },
+   "C1016EC1-9436-4D3B-8FFA-B72094C19233": {
+    "actions": [
+     {
+      "ActionTypeData": {
+       "__tag": "slide",
+       "slide": {
+        "Slide": {
+         "__tag": "presentation",
+         "presentation": {
+          "base_slide": {
+           "background_color": {
+            "alpha": 1.0,
+            "blue": 0.0,
+            "green": 0.0,
+            "red": 0.0
+           },
+           "draws_background_color": false,
+           "element_build_order_v2": [],
+           "elements": [],
+           "guidelines": [],
+           "size": {
+            "height": 1080.0,
+            "width": 1920.0
+           },
+           "uuid": "6C23983E-94F6-49A3-A2B6-3B57EEB95ABF"
+          },
+          "chord_chart": {
+           "RelativeFilePath": null,
+           "Storage": null,
+           "platform": 0
+          },
+          "notes": {
+           "attributes": {
+            "background_color": null,
+            "capitalization": 0,
+            "custom_attributes": [
+             {
+              "Attribute": {
+               "__tag": "original_font",
+               "original_font": {
+                "bold": false,
+                "face": "Regular",
+                "family": "Arial",
+                "italic": false,
+                "name": "ArialMT",
+                "size": 50.0
+               }
+              },
+              "range": {
+               "end": 0,
+               "start": 0
+              }
+             }
+            ],
+            "fill": {
+             "__tag": "text_solid_fill",
+             "text_solid_fill": {
+              "alpha": 1.0,
+              "blue": 0.0,
+              "green": 0.0,
+              "red": 0.0
+             }
+            },
+            "font": {
+             "bold": false,
+             "face": "Regular",
+             "family": "Arial",
+             "italic": false,
+             "name": "ArialMT",
+             "size": 50.0
+            },
+            "kerning": 0.0,
+            "ligature_style": 0,
+            "paragraph_style": {
+             "alignment": 0,
+             "default_tab_interval": 0.0,
+             "first_line_head_indent": 0.0,
+             "head_indent": 0.0,
+             "line_height_multiple": 1.0,
+             "line_spacing": 0.0,
+             "maximum_line_height": 0.0,
+             "minimum_line_height": 0.0,
+             "paragraph_spacing": 0.0,
+             "paragraph_spacing_before": 0.0,
+             "tab_stops": [],
+             "tail_indent": 0.0,
+             "text_list": {
+              "is_enabled": false,
+              "number_type": 0,
+              "postfix": "",
+              "prefix": "",
+              "starting_number": 0
+             },
+             "text_lists": []
+            },
+            "strikethrough_color": null,
+            "stroke_color": {
+             "alpha": 1.0,
+             "blue": 1.0,
+             "green": 1.0,
+             "red": 1.0
+            },
+            "stroke_width": 0.0,
+            "superscript": 0,
+            "underline_color": null
+           },
+           "rtf_data": "b'{\\\\rtf0\\\\ansi\\\\ansicpg1252{\\\\fonttbl\\\\f0\\\\fnil ArialMT;}{\\\\colortbl;\\\\red0\\\\green0\\\\blue0;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}{\\\\*\\\\expandedcolortbl;\\\\csgenericrgb\\\\c0\\\\c0\\\\c0\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c0;}{\\\\*\\\\listtable}{\\\\*\\\\listoverridetable}\\\\uc1\\\\paperw12240\\\\margl0\\\\margr0\\\\margt0\\\\margb0\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl240\\\\slmult1\\\\slleading0\\\\f0\\\\b0\\\\i0\\\\ul0\\\\strike0\\\\fs100\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec2\\\\nosupersub\\\\ulc0\\\\highlight3\\\\cb3}'"
+          },
+          "template_guidelines": []
+         }
+        }
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": {
+        "alpha": 0.0,
+        "blue": 1.0,
+        "green": 1.0,
+        "red": 1.0
+       },
+       "text": "26.09.27(HCC)"
+      },
+      "name": "",
+      "type": 11,
+      "uuid": "2586E447-17D4-4102-838E-B566CC596CF3"
+     },
+     {
+      "ActionTypeData": {
+       "__tag": "media",
+       "media": {
+        "MediaType": {
+         "__tag": null
+        },
+        "element": {
+         "TypeProperties": {
+          "__tag": "video",
+          "video": {
+           "audio": {
+            "audio_channels": [
+             {
+              "compress_limit": false,
+              "index": 0,
+              "muted": false,
+              "outputs": [
+               {
+                "channel_index": 0
+               }
+              ],
+              "volume": 0.0
+             },
+             {
+              "compress_limit": false,
+              "index": 1,
+              "muted": false,
+              "outputs": [
+               {
+                "channel_index": 1
+               }
+              ],
+              "volume": 0.0
+             }
+            ],
+            "is_custom_mapping": false,
+            "volume": 1.0
+           },
+           "drawing": {
+            "alpha_inverted": false,
+            "alpha_type": 1,
+            "crop_enable": false,
+            "crop_insets": {
+             "bottom": 0.0,
+             "left": 0.0,
+             "right": 0.0,
+             "top": 0.0
+            },
+            "custom_image_aspect_locked": false,
+            "custom_image_bounds": {
+             "origin": {
+              "x": 0.0,
+              "y": 0.0
+             },
+             "size": {
+              "height": 0.0,
+              "width": 0.0
+             }
+            },
+            "custom_image_rotation": 0.0,
+            "effects": [],
+            "flipped_horizontally": false,
+            "flipped_vertically": false,
+            "is_blurred": false,
+            "native_rotation": 0,
+            "natural_size": {
+             "height": 720.0,
+             "width": 1280.0
+            },
+            "scale_alignment": 0,
+            "scale_behavior": 0,
+            "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+           },
+           "file": {
+            "local_url": {
+             "RelativeFilePath": {
+              "__tag": "local",
+              "local": {
+               "path": "Media/Assets/HCC_뉴스/26.09.27(HCC).mp4",
+               "root": 10
+              }
+             },
+             "Storage": {
+              "__tag": "absolute_string",
+              "absolute_string": "C:\\Users\\LEEHWI-DSEK\\Documents\\pro-presenter\\Media\\Assets\\HCC_뉴스\\26.09.27(HCC).mp4"
+             },
+             "platform": 2
+            },
+            "remote_properties": {
+             "procontent": {
+              "download_identifier": null
+             }
+            }
+           },
+           "source": {
+            "SourceType": {
+             "__tag": null
+            }
+           },
+           "transport": {
+            "end_point": 177.125,
+            "fade_in_duration": 0.0,
+            "fade_out_duration": 0.0,
+            "in_point": 0.0,
+            "loop_time": 0.0,
+            "out_point": 177.125,
+            "play_rate": 1.0,
+            "playback_behavior": 1,
+            "retrigger": 3,
+            "times_to_loop": 1
+           },
+           "video": {
+            "end_behavior": 0,
+            "field_type": 0,
+            "frame_rate": 24.0,
+            "hardware_decoding": 0,
+            "soft_loop": false,
+            "soft_loop_duration": 0.0,
+            "thumbnail_position": -1.0
+           }
+          }
+         },
+         "asset_id": "64194304-bcf0-5ba6-8baa-9194a21458fb",
+         "identity_schema_version": "1",
+         "metadata": {
+          "artist": null,
+          "color_format": 0,
+          "format": "h264",
+          "information": null,
+          "manufacture_name": null,
+          "manufacture_url": null
+         },
+         "uuid": "8f8e5184-088b-5d25-8c86-5f074fc0f628"
+        },
+        "layer_type": 0,
+        "markers": []
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": null,
+       "text": null
+      },
+      "name": "26.09.27(HCC)",
+      "type": 2,
+      "uuid": "FA8D3AB5-375A-4894-B116-B2FCD2F98BCA"
+     }
+    ],
+    "completion_action_type": 1,
+    "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_target_type": 0,
+    "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_time": 0.0,
+    "hot_key": {
+     "code": 0
+    },
+    "isEnabled": true,
+    "name": null,
+    "uuid": "C1016EC1-9436-4D3B-8FFA-B72094C19233"
+   }
+  },
+  "name": "26.09.27(hcc-news)",
+  "notes": "",
+  "selected_arrangement": "1ACCA78A-2737-4E70-8BE9-0EBCBC5737F5",
+  "timeline": {
+   "cues_v2": [],
+   "duration": 300.0,
+   "loop": false,
+   "timecode_enable": false,
+   "timecode_offset": 0.0
+  },
+  "uuid": "543EDCB5-897D-4D92-80EF-75C5829E2F60",
+  "value_array_migration_version": "1"
+ }
+}

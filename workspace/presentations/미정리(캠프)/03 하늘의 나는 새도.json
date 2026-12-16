@@ -1,0 +1,3289 @@
+{
+ "root": {
+  "SlideShow": {
+   "__tag": null
+  },
+  "arrangements": [],
+  "background": {
+   "Fill": {
+    "__tag": "color",
+    "color": {
+     "alpha": 1.0,
+     "blue": 0.0,
+     "green": 0.0,
+     "red": 0.0
+    }
+   },
+   "is_enabled": false
+  },
+  "ccli": {
+   "album": null,
+   "artist_credits": null,
+   "artwork": null,
+   "author": null,
+   "copyright_year": 0,
+   "display": false,
+   "publisher": null,
+   "song_number": 0,
+   "song_title": "03 하늘의 나는 새도"
+  },
+  "chord_chart": {
+   "RelativeFilePath": null,
+   "Storage": null,
+   "platform": 0
+  },
+  "content_destination": 0,
+  "cue_group_placements": [
+   {
+    "children": [
+     {
+      "children": [],
+      "fractional_index": "80",
+      "id": "1523@1",
+      "index": 0,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "046FD645-D4F2-4836-B39C-F0BCAB14B064"
+      },
+      "parent": "1513@1"
+     },
+     {
+      "children": [],
+      "fractional_index": "8180",
+      "id": "1528@1",
+      "index": 1,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "8C711E2C-0195-4AC5-8816-250BB3EDA95F"
+      },
+      "parent": "1513@1"
+     },
+     {
+      "children": [],
+      "fractional_index": "8280",
+      "id": "1533@1",
+      "index": 2,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "AC3BAD1A-F392-49B1-8F92-EA89CE017260"
+      },
+      "parent": "1513@1"
+     },
+     {
+      "children": [],
+      "fractional_index": "8380",
+      "id": "1538@1",
+      "index": 3,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "7AB440E1-C7C9-427B-996A-C36060006AA0"
+      },
+      "parent": "1513@1"
+     }
+    ],
+    "fractional_index": "80",
+    "id": "1513@1",
+    "index": 0,
+    "meta": {
+     "Kind": {
+      "__tag": "group",
+      "group": {
+       "application_group_identifier": null,
+       "color": {
+        "alpha": 1.0,
+        "blue": 0.800000011920929,
+        "green": 0.46666666865348816,
+        "red": 0.0
+       },
+       "hot_key": {
+        "code": 0
+       },
+       "name": "Verse1"
+      }
+     },
+     "uuid": "C6DC094F-7F62-4325-9C3E-5C65059CDFBF"
+    },
+    "parent": null
+   },
+   {
+    "children": [
+     {
+      "children": [],
+      "fractional_index": "80",
+      "id": "1553@1",
+      "index": 0,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "A8C4D31C-1375-46FA-9307-D22D2F1B7159"
+      },
+      "parent": "1543@1"
+     },
+     {
+      "children": [],
+      "fractional_index": "8180",
+      "id": "1558@1",
+      "index": 1,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "D6ADE9C9-B716-483F-AEE9-B3F90C2E620C"
+      },
+      "parent": "1543@1"
+     }
+    ],
+    "fractional_index": "8180",
+    "id": "1543@1",
+    "index": 1,
+    "meta": {
+     "Kind": {
+      "__tag": "group",
+      "group": {
+       "application_group_identifier": null,
+       "color": {
+        "alpha": 1.0,
+        "blue": 0.30588236451148987,
+        "green": 0.0,
+        "red": 0.800000011920929
+       },
+       "hot_key": {
+        "code": 0
+       },
+       "name": "Chorus1"
+      }
+     },
+     "uuid": "13CF7857-5143-4F1F-A9C4-DEF858980FA7"
+    },
+    "parent": null
+   }
+  ],
+  "cues": {
+   "046FD645-D4F2-4836-B39C-F0BCAB14B064": {
+    "actions": [
+     {
+      "ActionTypeData": {
+       "__tag": "slide",
+       "slide": {
+        "Slide": {
+         "__tag": "presentation",
+         "presentation": {
+          "base_slide": {
+           "background_color": {
+            "alpha": 1.0,
+            "blue": 0.0,
+            "green": 0.0,
+            "red": 0.0
+           },
+           "draws_background_color": false,
+           "element_build_order_v2": [],
+           "elements": [
+            {
+             "childBuilds": [],
+             "data_links": [],
+             "element": {
+              "Mask": {
+               "__tag": "text_line_mask",
+               "text_line_mask": {
+                "enabled": false,
+                "height_offset": 0.0,
+                "horizontal_offset": 0.0,
+                "mask_style": 0,
+                "vertical_offset": 0.0,
+                "width_offset": 0.0
+               }
+              },
+              "aspect_ratio_locked": false,
+              "bounds": {
+               "origin": {
+                "x": 150.0,
+                "y": 100.0
+               },
+               "size": {
+                "height": 880.0,
+                "width": 1620.0
+               }
+              },
+              "feather": {
+               "enable": false,
+               "radius": 0.05,
+               "style": 0
+              },
+              "fill": {
+               "FillType": {
+                "__tag": "color",
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.949999988079071,
+                 "green": 0.5899999737739563,
+                 "red": 0.12999999523162842
+                }
+               },
+               "enable": false
+              },
+              "flipMode": 0,
+              "hidden": false,
+              "locked": false,
+              "name": "안녕",
+              "opacity": 1.0,
+              "path": {
+               "closed": true,
+               "points": [
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 1.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 1.0
+                 }
+                }
+               ],
+               "shape": {
+                "AdditionalData": null,
+                "type": 1
+               }
+              },
+              "rotation": 0.0,
+              "shadow": {
+               "angle": 315.0,
+               "color": {
+                "alpha": 1.0,
+                "blue": 0.0,
+                "green": 0.0,
+                "red": 0.0
+               },
+               "enable": false,
+               "offset": 5.0,
+               "opacity": 0.75,
+               "radius": 5.0,
+               "style": 0
+              },
+              "stroke": {
+               "color": {
+                "alpha": 1.0,
+                "blue": 1.0,
+                "green": 1.0,
+                "red": 1.0
+               },
+               "enable": false,
+               "style": 0,
+               "width": 3.0
+              },
+              "text": {
+               "alternate_texts": {},
+               "attributes": {
+                "background_color": null,
+                "capitalization": 0,
+                "custom_attributes": [
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 19,
+                   "start": 0
+                  }
+                 }
+                ],
+                "fill": {
+                 "__tag": "text_solid_fill",
+                 "text_solid_fill": {
+                  "alpha": 1.0,
+                  "blue": 1.0,
+                  "green": 1.0,
+                  "red": 1.0
+                 }
+                },
+                "font": {
+                 "bold": true,
+                 "family": "Nanum Gothic",
+                 "italic": false,
+                 "name": "NanumGothicExtraBold",
+                 "size": 90.0
+                },
+                "kerning": 0.0,
+                "ligature_style": 1,
+                "paragraph_style": {
+                 "alignment": 2,
+                 "default_tab_interval": 84.0,
+                 "first_line_head_indent": 0.0,
+                 "head_indent": 0.0,
+                 "line_height_multiple": 1.0,
+                 "line_spacing": 0.0,
+                 "maximum_line_height": 0.0,
+                 "minimum_line_height": 0.0,
+                 "paragraph_spacing": 0.0,
+                 "paragraph_spacing_before": 0.0,
+                 "tab_stops": [],
+                 "tail_indent": 0.0,
+                 "text_list": {
+                  "is_enabled": false,
+                  "number_type": 0,
+                  "postfix": "",
+                  "prefix": "",
+                  "starting_number": 0
+                 },
+                 "text_lists": []
+                },
+                "strikethrough_color": null,
+                "strikethrough_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                },
+                "stroke_color": null,
+                "stroke_width": 0.0,
+                "superscript": 0,
+                "underline_color": null,
+                "underline_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                }
+               },
+               "chord_pro": {
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.03200000151991844,
+                 "green": 0.7599999904632568,
+                 "red": 0.9929999709129333
+                },
+                "enabled": false,
+                "notation": 0
+               },
+               "margins": {
+                "bottom": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0
+               },
+               "rtf_data": "b\"{\\\\rtf1\\\\ansi\\\\ansicpg949\\\\cocoartf2822\\n\\\\cocoatextscaling0\\\\cocoaplatform0{\\\\fonttbl\\\\f0\\\\fnil\\\\fcharset129 NanumGothicExtraBold;}\\n{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}\\n{\\\\*\\\\expandedcolortbl;;\\\\cssrgb\\\\c100000\\\\c100000\\\\c100000;}\\n\\\\deftab1680\\n\\\\pard\\\\pardeftab1680\\\\pardirnatural\\\\qc\\\\partightenfactor0\\n\\n\\\\f0\\\\b\\\\fs180 \\\\cf2 \\\\CocoaLigature0 \\\\'c7\\\\'cf\\\\'b4\\\\'c3\\\\'c0\\\\'c7 \\\\'b3\\\\'aa\\\\'b4\\\\'c2 \\\\'bb\\\\'f5\\\\'b5\\\\'b5\\\\\\n\\\\'c1\\\\'d6 \\\\'bc\\\\'d5\\\\'b1\\\\'e6 \\\\'b5\\\\'b9\\\\'ba\\\\'b8\\\\'bd\\\\'c3\\\\'b3\\\\'d7}\"",
+               "scale_behavior": 0,
+               "shadow": {
+                "angle": 315.0,
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.0,
+                 "green": 0.0,
+                 "red": 0.0
+                },
+                "enable": false,
+                "offset": 5.0,
+                "opacity": 0.75,
+                "radius": 5.0,
+                "style": 0
+               },
+               "transform": 0,
+               "transformDelimiter": "  •  ",
+               "vertical_alignment": 1
+              },
+              "uuid": "4E141DF9-4BB3-440C-8228-EF430B5F54DC"
+             },
+             "info": 3,
+             "reveal_from_index": 0,
+             "reveal_type": 0,
+             "text_scroller": {
+              "fade_left": 0.0,
+              "fade_right": 0.0,
+              "repeat_distance": 100.0,
+              "scroll_rate": 0.5,
+              "scrolling_direction": 0,
+              "should_repeat": true,
+              "should_scroll": false,
+              "starts_off_screen": false
+             }
+            }
+           ],
+           "guidelines": [],
+           "size": {
+            "height": 1080.0,
+            "width": 1920.0
+           },
+           "uuid": "73E051B3-1FCC-4D9A-9FEB-FCF8B7430582"
+          },
+          "chord_chart": {
+           "RelativeFilePath": null,
+           "Storage": null,
+           "platform": 0
+          },
+          "template_guidelines": []
+         }
+        }
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": null,
+       "text": null
+      },
+      "name": "",
+      "type": 11,
+      "uuid": "F6360E59-9504-45C0-B5CB-AF101257785E"
+     }
+    ],
+    "completion_action_type": 1,
+    "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_target_type": 0,
+    "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_time": 0.0,
+    "hot_key": {
+     "code": 0
+    },
+    "isEnabled": true,
+    "name": null,
+    "uuid": "046FD645-D4F2-4836-B39C-F0BCAB14B064"
+   },
+   "7AB440E1-C7C9-427B-996A-C36060006AA0": {
+    "actions": [
+     {
+      "ActionTypeData": {
+       "__tag": "slide",
+       "slide": {
+        "Slide": {
+         "__tag": "presentation",
+         "presentation": {
+          "base_slide": {
+           "background_color": {
+            "alpha": 1.0,
+            "blue": 0.0,
+            "green": 0.0,
+            "red": 0.0
+           },
+           "draws_background_color": false,
+           "element_build_order_v2": [],
+           "elements": [
+            {
+             "childBuilds": [],
+             "data_links": [],
+             "element": {
+              "Mask": {
+               "__tag": "text_line_mask",
+               "text_line_mask": {
+                "enabled": false,
+                "height_offset": 0.0,
+                "horizontal_offset": 0.0,
+                "mask_style": 0,
+                "vertical_offset": 0.0,
+                "width_offset": 0.0
+               }
+              },
+              "aspect_ratio_locked": false,
+              "bounds": {
+               "origin": {
+                "x": 150.0,
+                "y": 100.0
+               },
+               "size": {
+                "height": 880.0,
+                "width": 1620.0
+               }
+              },
+              "feather": {
+               "enable": false,
+               "radius": 0.05,
+               "style": 0
+              },
+              "fill": {
+               "FillType": {
+                "__tag": "color",
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.949999988079071,
+                 "green": 0.5899999737739563,
+                 "red": 0.12999999523162842
+                }
+               },
+               "enable": false
+              },
+              "flipMode": 0,
+              "hidden": false,
+              "locked": false,
+              "name": "안녕",
+              "opacity": 1.0,
+              "path": {
+               "closed": true,
+               "points": [
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 1.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 1.0
+                 }
+                }
+               ],
+               "shape": {
+                "AdditionalData": null,
+                "type": 1
+               }
+              },
+              "rotation": 0.0,
+              "shadow": {
+               "angle": 315.0,
+               "color": {
+                "alpha": 1.0,
+                "blue": 0.0,
+                "green": 0.0,
+                "red": 0.0
+               },
+               "enable": false,
+               "offset": 5.0,
+               "opacity": 0.75,
+               "radius": 5.0,
+               "style": 0
+              },
+              "stroke": {
+               "color": {
+                "alpha": 1.0,
+                "blue": 1.0,
+                "green": 1.0,
+                "red": 1.0
+               },
+               "enable": false,
+               "style": 0,
+               "width": 3.0
+              },
+              "text": {
+               "alternate_texts": {},
+               "attributes": {
+                "background_color": null,
+                "capitalization": 0,
+                "custom_attributes": [
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 2,
+                   "start": 0
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 3,
+                   "start": 2
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 5,
+                   "start": 3
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 6,
+                   "start": 5
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 10,
+                   "start": 6
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 11,
+                   "start": 10
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 13,
+                   "start": 11
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 14,
+                   "start": 13
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 18,
+                   "start": 14
+                  }
+                 }
+                ],
+                "fill": {
+                 "__tag": "text_solid_fill",
+                 "text_solid_fill": {
+                  "alpha": 1.0,
+                  "blue": 1.0,
+                  "green": 1.0,
+                  "red": 1.0
+                 }
+                },
+                "font": {
+                 "bold": true,
+                 "family": "Nanum Gothic",
+                 "italic": false,
+                 "name": "NanumGothicExtraBold",
+                 "size": 90.0
+                },
+                "kerning": 0.0,
+                "ligature_style": 1,
+                "paragraph_style": {
+                 "alignment": 2,
+                 "default_tab_interval": 84.0,
+                 "first_line_head_indent": 0.0,
+                 "head_indent": 0.0,
+                 "line_height_multiple": 1.0,
+                 "line_spacing": 0.0,
+                 "maximum_line_height": 0.0,
+                 "minimum_line_height": 0.0,
+                 "paragraph_spacing": 0.0,
+                 "paragraph_spacing_before": 0.0,
+                 "tab_stops": [],
+                 "tail_indent": 0.0,
+                 "text_list": {
+                  "is_enabled": false,
+                  "number_type": 0,
+                  "postfix": "",
+                  "prefix": "",
+                  "starting_number": 0
+                 },
+                 "text_lists": []
+                },
+                "strikethrough_color": null,
+                "strikethrough_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                },
+                "stroke_color": null,
+                "stroke_width": 0.0,
+                "superscript": 0,
+                "underline_color": null,
+                "underline_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                }
+               },
+               "chord_pro": {
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.03200000151991844,
+                 "green": 0.7599999904632568,
+                 "red": 0.9929999709129333
+                },
+                "enabled": false,
+                "notation": 0
+               },
+               "margins": {
+                "bottom": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0
+               },
+               "rtf_data": "b\"{\\\\rtf1\\\\ansi\\\\ansicpg949\\\\cocoartf2822\\n\\\\cocoatextscaling0\\\\cocoaplatform0{\\\\fonttbl\\\\f0\\\\fnil\\\\fcharset129 NanumGothicExtraBold;\\\\f1\\\\fswiss\\\\fcharset0 Helvetica-Bold;}\\n{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}\\n{\\\\*\\\\expandedcolortbl;;\\\\cssrgb\\\\c100000\\\\c100000\\\\c100000;}\\n\\\\deftab1680\\n\\\\pard\\\\pardeftab1680\\\\pardirnatural\\\\qc\\\\partightenfactor0\\n\\n\\\\f0\\\\b\\\\fs180 \\\\cf2 \\\\CocoaLigature0 \\\\'b8\\\\'f0\\\\'b5\\\\'e7\\n\\\\f1  \\n\\\\f0 \\\\'bb\\\\'e7\\\\'b6\\\\'f7\\n\\\\f1  \\n\\\\f0 \\\\'c0\\\\'cc\\\\'b2\\\\'f4\\\\'bc\\\\'d2\\\\'bc\\\\'ad\\n\\\\f1 \\\\\\n\\n\\\\f0 \\\\'c1\\\\'d6\\\\'c0\\\\'c7\\n\\\\f1  \\n\\\\f0 \\\\'bf\\\\'b5\\\\'b1\\\\'a4\\\\'c0\\\\'b8\\\\'b7\\\\'ce}\"",
+               "scale_behavior": 0,
+               "shadow": {
+                "angle": 315.0,
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.0,
+                 "green": 0.0,
+                 "red": 0.0
+                },
+                "enable": false,
+                "offset": 5.0,
+                "opacity": 0.75,
+                "radius": 5.0,
+                "style": 0
+               },
+               "transform": 0,
+               "transformDelimiter": "  •  ",
+               "vertical_alignment": 1
+              },
+              "uuid": "EDD444FF-3D2B-4C1F-AA8E-C1C9F2D342D0"
+             },
+             "info": 3,
+             "reveal_from_index": 0,
+             "reveal_type": 0,
+             "text_scroller": {
+              "fade_left": 0.0,
+              "fade_right": 0.0,
+              "repeat_distance": 100.0,
+              "scroll_rate": 0.5,
+              "scrolling_direction": 0,
+              "should_repeat": true,
+              "should_scroll": false,
+              "starts_off_screen": false
+             }
+            }
+           ],
+           "guidelines": [],
+           "size": {
+            "height": 1080.0,
+            "width": 1920.0
+           },
+           "uuid": "ADC9D149-F0BB-4F43-805A-14E7C9D3E00E"
+          },
+          "chord_chart": {
+           "RelativeFilePath": null,
+           "Storage": null,
+           "platform": 0
+          },
+          "template_guidelines": []
+         }
+        }
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": null,
+       "text": null
+      },
+      "name": "",
+      "type": 11,
+      "uuid": "55CA4031-6717-457D-9AAB-CAAEBBC8D263"
+     }
+    ],
+    "completion_action_type": 1,
+    "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_target_type": 0,
+    "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_time": 0.0,
+    "hot_key": {
+     "code": 0
+    },
+    "isEnabled": true,
+    "name": " 2",
+    "uuid": "7AB440E1-C7C9-427B-996A-C36060006AA0"
+   },
+   "8C711E2C-0195-4AC5-8816-250BB3EDA95F": {
+    "actions": [
+     {
+      "ActionTypeData": {
+       "__tag": "slide",
+       "slide": {
+        "Slide": {
+         "__tag": "presentation",
+         "presentation": {
+          "base_slide": {
+           "background_color": {
+            "alpha": 1.0,
+            "blue": 0.0,
+            "green": 0.0,
+            "red": 0.0
+           },
+           "draws_background_color": false,
+           "element_build_order_v2": [],
+           "elements": [
+            {
+             "childBuilds": [],
+             "data_links": [],
+             "element": {
+              "Mask": {
+               "__tag": "text_line_mask",
+               "text_line_mask": {
+                "enabled": false,
+                "height_offset": 0.0,
+                "horizontal_offset": 0.0,
+                "mask_style": 0,
+                "vertical_offset": 0.0,
+                "width_offset": 0.0
+               }
+              },
+              "aspect_ratio_locked": false,
+              "bounds": {
+               "origin": {
+                "x": 150.0,
+                "y": 100.0
+               },
+               "size": {
+                "height": 880.0,
+                "width": 1620.0
+               }
+              },
+              "feather": {
+               "enable": false,
+               "radius": 0.05,
+               "style": 0
+              },
+              "fill": {
+               "FillType": {
+                "__tag": "color",
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.949999988079071,
+                 "green": 0.5899999737739563,
+                 "red": 0.12999999523162842
+                }
+               },
+               "enable": false
+              },
+              "flipMode": 0,
+              "hidden": false,
+              "locked": false,
+              "name": "안녕",
+              "opacity": 1.0,
+              "path": {
+               "closed": true,
+               "points": [
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 1.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 1.0
+                 }
+                }
+               ],
+               "shape": {
+                "AdditionalData": null,
+                "type": 1
+               }
+              },
+              "rotation": 0.0,
+              "shadow": {
+               "angle": 315.0,
+               "color": {
+                "alpha": 1.0,
+                "blue": 0.0,
+                "green": 0.0,
+                "red": 0.0
+               },
+               "enable": false,
+               "offset": 5.0,
+               "opacity": 0.75,
+               "radius": 5.0,
+               "style": 0
+              },
+              "stroke": {
+               "color": {
+                "alpha": 1.0,
+                "blue": 1.0,
+                "green": 1.0,
+                "red": 1.0
+               },
+               "enable": false,
+               "style": 0,
+               "width": 3.0
+              },
+              "text": {
+               "alternate_texts": {},
+               "attributes": {
+                "background_color": null,
+                "capitalization": 0,
+                "custom_attributes": [
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 1,
+                   "start": 0
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 2,
+                   "start": 1
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 4,
+                   "start": 2
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 5,
+                   "start": 4
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 8,
+                   "start": 5
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 9,
+                   "start": 8
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 10,
+                   "start": 9
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 11,
+                   "start": 10
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 15,
+                   "start": 11
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 16,
+                   "start": 15
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 17,
+                   "start": 16
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 18,
+                   "start": 17
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 21,
+                   "start": 18
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 22,
+                   "start": 21
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 26,
+                   "start": 22
+                  }
+                 }
+                ],
+                "fill": {
+                 "__tag": "text_solid_fill",
+                 "text_solid_fill": {
+                  "alpha": 1.0,
+                  "blue": 1.0,
+                  "green": 1.0,
+                  "red": 1.0
+                 }
+                },
+                "font": {
+                 "bold": true,
+                 "family": "Nanum Gothic",
+                 "italic": false,
+                 "name": "NanumGothicExtraBold",
+                 "size": 90.0
+                },
+                "kerning": 0.0,
+                "ligature_style": 1,
+                "paragraph_style": {
+                 "alignment": 2,
+                 "default_tab_interval": 84.0,
+                 "first_line_head_indent": 0.0,
+                 "head_indent": 0.0,
+                 "line_height_multiple": 1.0,
+                 "line_spacing": 0.0,
+                 "maximum_line_height": 0.0,
+                 "minimum_line_height": 0.0,
+                 "paragraph_spacing": 0.0,
+                 "paragraph_spacing_before": 0.0,
+                 "tab_stops": [],
+                 "tail_indent": 0.0,
+                 "text_list": {
+                  "is_enabled": false,
+                  "number_type": 0,
+                  "postfix": "",
+                  "prefix": "",
+                  "starting_number": 0
+                 },
+                 "text_lists": []
+                },
+                "strikethrough_color": null,
+                "strikethrough_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                },
+                "stroke_color": null,
+                "stroke_width": 0.0,
+                "superscript": 0,
+                "underline_color": null,
+                "underline_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                }
+               },
+               "chord_pro": {
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.03200000151991844,
+                 "green": 0.7599999904632568,
+                 "red": 0.9929999709129333
+                },
+                "enabled": false,
+                "notation": 0
+               },
+               "margins": {
+                "bottom": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0
+               },
+               "rtf_data": "b\"{\\\\rtf1\\\\ansi\\\\ansicpg949\\\\cocoartf2822\\n\\\\cocoatextscaling0\\\\cocoaplatform0{\\\\fonttbl\\\\f0\\\\fnil\\\\fcharset129 NanumGothicExtraBold;\\\\f1\\\\fswiss\\\\fcharset0 Helvetica-Bold;}\\n{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}\\n{\\\\*\\\\expandedcolortbl;;\\\\cssrgb\\\\c100000\\\\c100000\\\\c100000;}\\n\\\\deftab1680\\n\\\\pard\\\\pardeftab1680\\\\pardirnatural\\\\qc\\\\partightenfactor0\\n\\n\\\\f0\\\\b\\\\fs180 \\\\cf2 \\\\CocoaLigature0 \\\\'bf\\\\'c2\\n\\\\f1  \\n\\\\f0 \\\\'b6\\\\'a5\\\\'bf\\\\'a1\\n\\\\f1  \\n\\\\f0 \\\\'c3\\\\'e6\\\\'b8\\\\'b8\\\\'c7\\\\'d1\\n\\\\f1  \\n\\\\f0 \\\\'c1\\\\'d6\\n\\\\f1  \\n\\\\f0 \\\\'bb\\\\'e7\\\\'b6\\\\'fb\\\\'c0\\\\'b8\\\\'b7\\\\'ce\\n\\\\f1 \\\\\\n\\n\\\\f0 \\\\'b3\\\\'bb\\n\\\\f1  \\n\\\\f0 \\\\'b8\\\\'b6\\\\'c0\\\\'bd\\\\'c0\\\\'bb\\n\\\\f1  \\n\\\\f0 \\\\'b5\\\\'a4\\\\'c0\\\\'b8\\\\'bc\\\\'d2\\\\'bc\\\\'ad}\"",
+               "scale_behavior": 0,
+               "shadow": {
+                "angle": 315.0,
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.0,
+                 "green": 0.0,
+                 "red": 0.0
+                },
+                "enable": false,
+                "offset": 5.0,
+                "opacity": 0.75,
+                "radius": 5.0,
+                "style": 0
+               },
+               "transform": 0,
+               "transformDelimiter": "  •  ",
+               "vertical_alignment": 1
+              },
+              "uuid": "81A3453A-4E06-4AA2-BB31-22C57FD20DE2"
+             },
+             "info": 3,
+             "reveal_from_index": 0,
+             "reveal_type": 0,
+             "text_scroller": {
+              "fade_left": 0.0,
+              "fade_right": 0.0,
+              "repeat_distance": 100.0,
+              "scroll_rate": 0.5,
+              "scrolling_direction": 0,
+              "should_repeat": true,
+              "should_scroll": false,
+              "starts_off_screen": false
+             }
+            }
+           ],
+           "guidelines": [],
+           "size": {
+            "height": 1080.0,
+            "width": 1920.0
+           },
+           "uuid": "6BF8CEBE-4269-4909-9325-958B17AAB0F6"
+          },
+          "chord_chart": {
+           "RelativeFilePath": null,
+           "Storage": null,
+           "platform": 0
+          },
+          "template_guidelines": []
+         }
+        }
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": null,
+       "text": null
+      },
+      "name": "",
+      "type": 11,
+      "uuid": "74559787-33AD-44AD-B0AA-84ACF06D22F2"
+     }
+    ],
+    "completion_action_type": 1,
+    "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_target_type": 0,
+    "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_time": 0.0,
+    "hot_key": {
+     "code": 0
+    },
+    "isEnabled": true,
+    "name": " 1",
+    "uuid": "8C711E2C-0195-4AC5-8816-250BB3EDA95F"
+   },
+   "A8C4D31C-1375-46FA-9307-D22D2F1B7159": {
+    "actions": [
+     {
+      "ActionTypeData": {
+       "__tag": "slide",
+       "slide": {
+        "Slide": {
+         "__tag": "presentation",
+         "presentation": {
+          "base_slide": {
+           "background_color": {
+            "alpha": 1.0,
+            "blue": 0.0,
+            "green": 0.0,
+            "red": 0.0
+           },
+           "draws_background_color": false,
+           "element_build_order_v2": [],
+           "elements": [
+            {
+             "childBuilds": [],
+             "data_links": [],
+             "element": {
+              "Mask": {
+               "__tag": "text_line_mask",
+               "text_line_mask": {
+                "enabled": false,
+                "height_offset": 0.0,
+                "horizontal_offset": 0.0,
+                "mask_style": 0,
+                "vertical_offset": 0.0,
+                "width_offset": 0.0
+               }
+              },
+              "aspect_ratio_locked": false,
+              "bounds": {
+               "origin": {
+                "x": 150.0,
+                "y": 100.0
+               },
+               "size": {
+                "height": 880.0,
+                "width": 1620.0
+               }
+              },
+              "feather": {
+               "enable": false,
+               "radius": 0.05,
+               "style": 0
+              },
+              "fill": {
+               "FillType": {
+                "__tag": "color",
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.949999988079071,
+                 "green": 0.5899999737739563,
+                 "red": 0.12999999523162842
+                }
+               },
+               "enable": false
+              },
+              "flipMode": 0,
+              "hidden": false,
+              "locked": false,
+              "name": "안녕",
+              "opacity": 1.0,
+              "path": {
+               "closed": true,
+               "points": [
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 1.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 1.0
+                 }
+                }
+               ],
+               "shape": {
+                "AdditionalData": null,
+                "type": 1
+               }
+              },
+              "rotation": 0.0,
+              "shadow": {
+               "angle": 315.0,
+               "color": {
+                "alpha": 1.0,
+                "blue": 0.0,
+                "green": 0.0,
+                "red": 0.0
+               },
+               "enable": false,
+               "offset": 5.0,
+               "opacity": 0.75,
+               "radius": 5.0,
+               "style": 0
+              },
+              "stroke": {
+               "color": {
+                "alpha": 1.0,
+                "blue": 1.0,
+                "green": 1.0,
+                "red": 1.0
+               },
+               "enable": false,
+               "style": 0,
+               "width": 3.0
+              },
+              "text": {
+               "alternate_texts": {},
+               "attributes": {
+                "background_color": null,
+                "capitalization": 0,
+                "custom_attributes": [
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 1,
+                   "start": 0
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 2,
+                   "start": 1
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 4,
+                   "start": 2
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 5,
+                   "start": 4
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 8,
+                   "start": 5
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 9,
+                   "start": 8
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 14,
+                   "start": 9
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 15,
+                   "start": 14
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 17,
+                   "start": 15
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 18,
+                   "start": 17
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 20,
+                   "start": 18
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 21,
+                   "start": 20
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 23,
+                   "start": 21
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 24,
+                   "start": 23
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 26,
+                   "start": 24
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 27,
+                   "start": 26
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 29,
+                   "start": 27
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 30,
+                   "start": 29
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 34,
+                   "start": 30
+                  }
+                 }
+                ],
+                "fill": {
+                 "__tag": "text_solid_fill",
+                 "text_solid_fill": {
+                  "alpha": 1.0,
+                  "blue": 1.0,
+                  "green": 1.0,
+                  "red": 1.0
+                 }
+                },
+                "font": {
+                 "bold": true,
+                 "family": "Nanum Gothic",
+                 "italic": false,
+                 "name": "NanumGothicExtraBold",
+                 "size": 90.0
+                },
+                "kerning": 0.0,
+                "ligature_style": 1,
+                "paragraph_style": {
+                 "alignment": 2,
+                 "default_tab_interval": 84.0,
+                 "first_line_head_indent": 0.0,
+                 "head_indent": 0.0,
+                 "line_height_multiple": 1.0,
+                 "line_spacing": 0.0,
+                 "maximum_line_height": 0.0,
+                 "minimum_line_height": 0.0,
+                 "paragraph_spacing": 0.0,
+                 "paragraph_spacing_before": 0.0,
+                 "tab_stops": [],
+                 "tail_indent": 0.0,
+                 "text_list": {
+                  "is_enabled": false,
+                  "number_type": 0,
+                  "postfix": "",
+                  "prefix": "",
+                  "starting_number": 0
+                 },
+                 "text_lists": []
+                },
+                "strikethrough_color": null,
+                "strikethrough_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                },
+                "stroke_color": null,
+                "stroke_width": 0.0,
+                "superscript": 0,
+                "underline_color": null,
+                "underline_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                }
+               },
+               "chord_pro": {
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.03200000151991844,
+                 "green": 0.7599999904632568,
+                 "red": 0.9929999709129333
+                },
+                "enabled": false,
+                "notation": 0
+               },
+               "margins": {
+                "bottom": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0
+               },
+               "rtf_data": "b\"{\\\\rtf1\\\\ansi\\\\ansicpg949\\\\cocoartf2822\\n\\\\cocoatextscaling0\\\\cocoaplatform0{\\\\fonttbl\\\\f0\\\\fnil\\\\fcharset129 NanumGothicExtraBold;\\\\f1\\\\fswiss\\\\fcharset0 Helvetica-Bold;}\\n{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}\\n{\\\\*\\\\expandedcolortbl;;\\\\cssrgb\\\\c100000\\\\c100000\\\\c100000;}\\n\\\\deftab1680\\n\\\\pard\\\\pardeftab1680\\\\pardirnatural\\\\qc\\\\partightenfactor0\\n\\n\\\\f0\\\\b\\\\fs180 \\\\cf2 \\\\CocoaLigature0 \\\\'c1\\\\'d6\\n\\\\f1  \\n\\\\f0 \\\\'b8\\\\'bb\\\\'be\\\\'b8\\n\\\\f1  \\n\\\\f0 \\\\'c7\\\\'e2\\\\'c7\\\\'cf\\\\'bf\\\\'a9\\n\\\\f1  \\n\\\\f0 \\\\'b4\\\\'de\\\\'b7\\\\'c1\\\\'b0\\\\'a1\\\\'b8\\\\'ae\\\\'b6\\\\'f3\\n\\\\f1 \\\\\\n\\n\\\\f0 \\\\'c8\\\\'fb\\\\'b5\\\\'b5\\n\\\\f1  \\n\\\\f0 \\\\'be\\\\'c6\\\\'b4\\\\'d1\\n\\\\f1  \\n\\\\f0 \\\\'b4\\\\'c9\\\\'b5\\\\'b5\\n\\\\f1  \\n\\\\f0 \\\\'be\\\\'c6\\\\'b4\\\\'d1\\n\\\\f1 \\\\\\n\\n\\\\f0 \\\\'bf\\\\'c0\\\\'c1\\\\'f7\\n\\\\f1  \\n\\\\f0 \\\\'bc\\\\'ba\\\\'b7\\\\'c9\\\\'c0\\\\'b8\\\\'b7\\\\'ce}\"",
+               "scale_behavior": 0,
+               "shadow": {
+                "angle": 315.0,
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.0,
+                 "green": 0.0,
+                 "red": 0.0
+                },
+                "enable": false,
+                "offset": 5.0,
+                "opacity": 0.75,
+                "radius": 5.0,
+                "style": 0
+               },
+               "transform": 0,
+               "transformDelimiter": "  •  ",
+               "vertical_alignment": 1
+              },
+              "uuid": "78CDFD63-CEFE-4E3A-8A0F-6306D954D120"
+             },
+             "info": 3,
+             "reveal_from_index": 0,
+             "reveal_type": 0,
+             "text_scroller": {
+              "fade_left": 0.0,
+              "fade_right": 0.0,
+              "repeat_distance": 100.0,
+              "scroll_rate": 0.5,
+              "scrolling_direction": 0,
+              "should_repeat": true,
+              "should_scroll": false,
+              "starts_off_screen": false
+             }
+            }
+           ],
+           "guidelines": [],
+           "size": {
+            "height": 1080.0,
+            "width": 1920.0
+           },
+           "uuid": "F38CEB3D-6B85-4200-88E4-DF78D31C7078"
+          },
+          "chord_chart": {
+           "RelativeFilePath": null,
+           "Storage": null,
+           "platform": 0
+          },
+          "template_guidelines": []
+         }
+        }
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": null,
+       "text": null
+      },
+      "name": "",
+      "type": 11,
+      "uuid": "D9D7D757-D7DA-42BD-82D0-4F500CF30DA9"
+     }
+    ],
+    "completion_action_type": 1,
+    "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_target_type": 0,
+    "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_time": 0.0,
+    "hot_key": {
+     "code": 0
+    },
+    "isEnabled": true,
+    "name": " 2 1",
+    "uuid": "A8C4D31C-1375-46FA-9307-D22D2F1B7159"
+   },
+   "AC3BAD1A-F392-49B1-8F92-EA89CE017260": {
+    "actions": [
+     {
+      "ActionTypeData": {
+       "__tag": "slide",
+       "slide": {
+        "Slide": {
+         "__tag": "presentation",
+         "presentation": {
+          "base_slide": {
+           "background_color": {
+            "alpha": 1.0,
+            "blue": 0.0,
+            "green": 0.0,
+            "red": 0.0
+           },
+           "draws_background_color": false,
+           "element_build_order_v2": [],
+           "elements": [
+            {
+             "childBuilds": [],
+             "data_links": [],
+             "element": {
+              "Mask": {
+               "__tag": "text_line_mask",
+               "text_line_mask": {
+                "enabled": false,
+                "height_offset": 0.0,
+                "horizontal_offset": 0.0,
+                "mask_style": 0,
+                "vertical_offset": 0.0,
+                "width_offset": 0.0
+               }
+              },
+              "aspect_ratio_locked": false,
+              "bounds": {
+               "origin": {
+                "x": 150.0,
+                "y": 100.0
+               },
+               "size": {
+                "height": 880.0,
+                "width": 1620.0
+               }
+              },
+              "feather": {
+               "enable": false,
+               "radius": 0.05,
+               "style": 0
+              },
+              "fill": {
+               "FillType": {
+                "__tag": "color",
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.949999988079071,
+                 "green": 0.5899999737739563,
+                 "red": 0.12999999523162842
+                }
+               },
+               "enable": false
+              },
+              "flipMode": 0,
+              "hidden": false,
+              "locked": false,
+              "name": "안녕",
+              "opacity": 1.0,
+              "path": {
+               "closed": true,
+               "points": [
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 1.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 1.0
+                 }
+                }
+               ],
+               "shape": {
+                "AdditionalData": null,
+                "type": 1
+               }
+              },
+              "rotation": 0.0,
+              "shadow": {
+               "angle": 315.0,
+               "color": {
+                "alpha": 1.0,
+                "blue": 0.0,
+                "green": 0.0,
+                "red": 0.0
+               },
+               "enable": false,
+               "offset": 5.0,
+               "opacity": 0.75,
+               "radius": 5.0,
+               "style": 0
+              },
+              "stroke": {
+               "color": {
+                "alpha": 1.0,
+                "blue": 1.0,
+                "green": 1.0,
+                "red": 1.0
+               },
+               "enable": false,
+               "style": 0,
+               "width": 3.0
+              },
+              "text": {
+               "alternate_texts": {},
+               "attributes": {
+                "background_color": null,
+                "capitalization": 0,
+                "custom_attributes": [
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 1,
+                   "start": 0
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 2,
+                   "start": 1
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 4,
+                   "start": 2
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 5,
+                   "start": 4
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 9,
+                   "start": 5
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 10,
+                   "start": 9
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 12,
+                   "start": 10
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 13,
+                   "start": 12
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 15,
+                   "start": 13
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 16,
+                   "start": 15
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 18,
+                   "start": 16
+                  }
+                 }
+                ],
+                "fill": {
+                 "__tag": "text_solid_fill",
+                 "text_solid_fill": {
+                  "alpha": 1.0,
+                  "blue": 1.0,
+                  "green": 1.0,
+                  "red": 1.0
+                 }
+                },
+                "font": {
+                 "bold": true,
+                 "family": "Nanum Gothic",
+                 "italic": false,
+                 "name": "NanumGothicExtraBold",
+                 "size": 90.0
+                },
+                "kerning": 0.0,
+                "ligature_style": 1,
+                "paragraph_style": {
+                 "alignment": 2,
+                 "default_tab_interval": 84.0,
+                 "first_line_head_indent": 0.0,
+                 "head_indent": 0.0,
+                 "line_height_multiple": 1.0,
+                 "line_spacing": 0.0,
+                 "maximum_line_height": 0.0,
+                 "minimum_line_height": 0.0,
+                 "paragraph_spacing": 0.0,
+                 "paragraph_spacing_before": 0.0,
+                 "tab_stops": [],
+                 "tail_indent": 0.0,
+                 "text_list": {
+                  "is_enabled": false,
+                  "number_type": 0,
+                  "postfix": "",
+                  "prefix": "",
+                  "starting_number": 0
+                 },
+                 "text_lists": []
+                },
+                "strikethrough_color": null,
+                "strikethrough_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                },
+                "stroke_color": null,
+                "stroke_width": 0.0,
+                "superscript": 0,
+                "underline_color": null,
+                "underline_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                }
+               },
+               "chord_pro": {
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.03200000151991844,
+                 "green": 0.7599999904632568,
+                 "red": 0.9929999709129333
+                },
+                "enabled": false,
+                "notation": 0
+               },
+               "margins": {
+                "bottom": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0
+               },
+               "rtf_data": "b\"{\\\\rtf1\\\\ansi\\\\ansicpg949\\\\cocoartf2822\\n\\\\cocoatextscaling0\\\\cocoaplatform0{\\\\fonttbl\\\\f0\\\\fnil\\\\fcharset129 NanumGothicExtraBold;\\\\f1\\\\fswiss\\\\fcharset0 Helvetica-Bold;}\\n{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}\\n{\\\\*\\\\expandedcolortbl;;\\\\cssrgb\\\\c100000\\\\c100000\\\\c100000;}\\n\\\\deftab1680\\n\\\\pard\\\\pardeftab1680\\\\pardirnatural\\\\qc\\\\partightenfactor0\\n\\n\\\\f0\\\\b\\\\fs180 \\\\cf2 \\\\CocoaLigature0 \\\\'c1\\\\'d6\\n\\\\f1  \\n\\\\f0 \\\\'b3\\\\'aa\\\\'b8\\\\'a6\\n\\\\f1  \\n\\\\f0 \\\\'ba\\\\'ce\\\\'b8\\\\'a3\\\\'bc\\\\'cc\\\\'b3\\\\'d7\\n\\\\f1 \\\\\\n\\n\\\\f0 \\\\'c1\\\\'d6\\\\'c0\\\\'c7\\n\\\\f1  \\n\\\\f0 \\\\'bf\\\\'b5\\\\'b1\\\\'a4\\n\\\\f1  \\n\\\\f0 \\\\'c0\\\\'a7\\\\'c7\\\\'d8}\"",
+               "scale_behavior": 0,
+               "shadow": {
+                "angle": 315.0,
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.0,
+                 "green": 0.0,
+                 "red": 0.0
+                },
+                "enable": false,
+                "offset": 5.0,
+                "opacity": 0.75,
+                "radius": 5.0,
+                "style": 0
+               },
+               "transform": 0,
+               "transformDelimiter": "  •  ",
+               "vertical_alignment": 1
+              },
+              "uuid": "0FD9F0DD-EFCD-44A8-B5AD-B079FEBDC0DC"
+             },
+             "info": 3,
+             "reveal_from_index": 0,
+             "reveal_type": 0,
+             "text_scroller": {
+              "fade_left": 0.0,
+              "fade_right": 0.0,
+              "repeat_distance": 100.0,
+              "scroll_rate": 0.5,
+              "scrolling_direction": 0,
+              "should_repeat": true,
+              "should_scroll": false,
+              "starts_off_screen": false
+             }
+            }
+           ],
+           "guidelines": [],
+           "size": {
+            "height": 1080.0,
+            "width": 1920.0
+           },
+           "uuid": "5F5EF392-E3BB-4ABA-82E2-77C6BAF07A80"
+          },
+          "chord_chart": {
+           "RelativeFilePath": null,
+           "Storage": null,
+           "platform": 0
+          },
+          "template_guidelines": []
+         }
+        }
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": null,
+       "text": null
+      },
+      "name": "",
+      "type": 11,
+      "uuid": "C0323EE5-3A0D-434F-A48B-256C21871057"
+     }
+    ],
+    "completion_action_type": 1,
+    "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_target_type": 0,
+    "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_time": 0.0,
+    "hot_key": {
+     "code": 0
+    },
+    "isEnabled": true,
+    "name": " 1 1",
+    "uuid": "AC3BAD1A-F392-49B1-8F92-EA89CE017260"
+   },
+   "D6ADE9C9-B716-483F-AEE9-B3F90C2E620C": {
+    "actions": [
+     {
+      "ActionTypeData": {
+       "__tag": "slide",
+       "slide": {
+        "Slide": {
+         "__tag": "presentation",
+         "presentation": {
+          "base_slide": {
+           "background_color": {
+            "alpha": 1.0,
+            "blue": 0.0,
+            "green": 0.0,
+            "red": 0.0
+           },
+           "draws_background_color": false,
+           "element_build_order_v2": [],
+           "elements": [
+            {
+             "childBuilds": [],
+             "data_links": [],
+             "element": {
+              "Mask": {
+               "__tag": "text_line_mask",
+               "text_line_mask": {
+                "enabled": false,
+                "height_offset": 0.0,
+                "horizontal_offset": 0.0,
+                "mask_style": 0,
+                "vertical_offset": 0.0,
+                "width_offset": 0.0
+               }
+              },
+              "aspect_ratio_locked": false,
+              "bounds": {
+               "origin": {
+                "x": 150.0,
+                "y": 100.0
+               },
+               "size": {
+                "height": 880.0,
+                "width": 1620.0
+               }
+              },
+              "feather": {
+               "enable": false,
+               "radius": 0.05,
+               "style": 0
+              },
+              "fill": {
+               "FillType": {
+                "__tag": "color",
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.949999988079071,
+                 "green": 0.5899999737739563,
+                 "red": 0.12999999523162842
+                }
+               },
+               "enable": false
+              },
+              "flipMode": 0,
+              "hidden": false,
+              "locked": false,
+              "name": "안녕",
+              "opacity": 1.0,
+              "path": {
+               "closed": true,
+               "points": [
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 0.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 0.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 1.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 1.0,
+                  "y": 1.0
+                 }
+                },
+                {
+                 "curved": false,
+                 "point": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q0": {
+                  "x": 0.0,
+                  "y": 1.0
+                 },
+                 "q1": {
+                  "x": 0.0,
+                  "y": 1.0
+                 }
+                }
+               ],
+               "shape": {
+                "AdditionalData": null,
+                "type": 1
+               }
+              },
+              "rotation": 0.0,
+              "shadow": {
+               "angle": 315.0,
+               "color": {
+                "alpha": 1.0,
+                "blue": 0.0,
+                "green": 0.0,
+                "red": 0.0
+               },
+               "enable": false,
+               "offset": 5.0,
+               "opacity": 0.75,
+               "radius": 5.0,
+               "style": 0
+              },
+              "stroke": {
+               "color": {
+                "alpha": 1.0,
+                "blue": 1.0,
+                "green": 1.0,
+                "red": 1.0
+               },
+               "enable": false,
+               "style": 0,
+               "width": 3.0
+              },
+              "text": {
+               "alternate_texts": {},
+               "attributes": {
+                "background_color": null,
+                "capitalization": 0,
+                "custom_attributes": [
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 1,
+                   "start": 0
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 2,
+                   "start": 1
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 4,
+                   "start": 2
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 5,
+                   "start": 4
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 8,
+                   "start": 5
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 9,
+                   "start": 8
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 14,
+                   "start": 9
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 15,
+                   "start": 14
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 16,
+                   "start": 15
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 17,
+                   "start": 16
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 19,
+                   "start": 17
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 20,
+                   "start": 19
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 22,
+                   "start": 20
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 23,
+                   "start": 22
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 25,
+                   "start": 23
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 26,
+                   "start": 25
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 28,
+                   "start": 26
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Helvetica",
+                    "italic": false,
+                    "name": "Helvetica-Bold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 29,
+                   "start": 28
+                  }
+                 },
+                 {
+                  "Attribute": {
+                   "__tag": "original_font",
+                   "original_font": {
+                    "bold": true,
+                    "family": "Nanum Gothic",
+                    "italic": false,
+                    "name": "NanumGothicExtraBold",
+                    "size": 90.0
+                   }
+                  },
+                  "range": {
+                   "end": 32,
+                   "start": 29
+                  }
+                 }
+                ],
+                "fill": {
+                 "__tag": "text_solid_fill",
+                 "text_solid_fill": {
+                  "alpha": 1.0,
+                  "blue": 1.0,
+                  "green": 1.0,
+                  "red": 1.0
+                 }
+                },
+                "font": {
+                 "bold": true,
+                 "family": "Nanum Gothic",
+                 "italic": false,
+                 "name": "NanumGothicExtraBold",
+                 "size": 90.0
+                },
+                "kerning": 0.0,
+                "ligature_style": 1,
+                "paragraph_style": {
+                 "alignment": 2,
+                 "default_tab_interval": 84.0,
+                 "first_line_head_indent": 0.0,
+                 "head_indent": 0.0,
+                 "line_height_multiple": 1.0,
+                 "line_spacing": 0.0,
+                 "maximum_line_height": 0.0,
+                 "minimum_line_height": 0.0,
+                 "paragraph_spacing": 0.0,
+                 "paragraph_spacing_before": 0.0,
+                 "tab_stops": [],
+                 "tail_indent": 0.0,
+                 "text_list": {
+                  "is_enabled": false,
+                  "number_type": 0,
+                  "postfix": "",
+                  "prefix": "",
+                  "starting_number": 0
+                 },
+                 "text_lists": []
+                },
+                "strikethrough_color": null,
+                "strikethrough_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                },
+                "stroke_color": null,
+                "stroke_width": 0.0,
+                "superscript": 0,
+                "underline_color": null,
+                "underline_style": {
+                 "by_word": false,
+                 "pattern": 0,
+                 "style": 0
+                }
+               },
+               "chord_pro": {
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.03200000151991844,
+                 "green": 0.7599999904632568,
+                 "red": 0.9929999709129333
+                },
+                "enabled": false,
+                "notation": 0
+               },
+               "margins": {
+                "bottom": 0.0,
+                "left": 0.0,
+                "right": 0.0,
+                "top": 0.0
+               },
+               "rtf_data": "b\"{\\\\rtf1\\\\ansi\\\\ansicpg949\\\\cocoartf2822\\n\\\\cocoatextscaling0\\\\cocoaplatform0{\\\\fonttbl\\\\f0\\\\fnil\\\\fcharset129 NanumGothicExtraBold;\\\\f1\\\\fswiss\\\\fcharset0 Helvetica-Bold;}\\n{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}\\n{\\\\*\\\\expandedcolortbl;;\\\\cssrgb\\\\c100000\\\\c100000\\\\c100000;}\\n\\\\deftab1680\\n\\\\pard\\\\pardeftab1680\\\\pardirnatural\\\\qc\\\\partightenfactor0\\n\\n\\\\f0\\\\b\\\\fs180 \\\\cf2 \\\\CocoaLigature0 \\\\'c1\\\\'d6\\n\\\\f1  \\n\\\\f0 \\\\'be\\\\'f3\\\\'b1\\\\'bc\\n\\\\f1  \\n\\\\f0 \\\\'c7\\\\'e2\\\\'c7\\\\'cf\\\\'bf\\\\'a9\\n\\\\f1  \\n\\\\f0 \\\\'b4\\\\'de\\\\'b7\\\\'c1\\\\'b0\\\\'a1\\\\'b8\\\\'ae\\\\'b6\\\\'f3\\n\\\\f1 \\\\\\n\\n\\\\f0 \\\\'bf\\\\'c0\\n\\\\f1  \\n\\\\f0 \\\\'c1\\\\'d6\\\\'c0\\\\'c7\\n\\\\f1  \\n\\\\f0 \\\\'bf\\\\'b5\\\\'b1\\\\'a4\\n\\\\f1  \\n\\\\f0 \\\\'be\\\\'c8\\\\'bf\\\\'a1\\n\\\\f1  \\n\\\\f0 \\\\'bb\\\\'ec\\\\'b0\\\\'d4\\n\\\\f1  \\n\\\\f0 \\\\'c7\\\\'cf\\\\'bc\\\\'d2\\\\'bc\\\\'ad}\"",
+               "scale_behavior": 0,
+               "shadow": {
+                "angle": 315.0,
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.0,
+                 "green": 0.0,
+                 "red": 0.0
+                },
+                "enable": false,
+                "offset": 5.0,
+                "opacity": 0.75,
+                "radius": 5.0,
+                "style": 0
+               },
+               "transform": 0,
+               "transformDelimiter": "  •  ",
+               "vertical_alignment": 1
+              },
+              "uuid": "220590D2-CDDF-4F84-8FBF-048E862DBA02"
+             },
+             "info": 3,
+             "reveal_from_index": 0,
+             "reveal_type": 0,
+             "text_scroller": {
+              "fade_left": 0.0,
+              "fade_right": 0.0,
+              "repeat_distance": 100.0,
+              "scroll_rate": 0.5,
+              "scrolling_direction": 0,
+              "should_repeat": true,
+              "should_scroll": false,
+              "starts_off_screen": false
+             }
+            }
+           ],
+           "guidelines": [],
+           "size": {
+            "height": 1080.0,
+            "width": 1920.0
+           },
+           "uuid": "04590DD8-A664-4DAA-884E-6D27B7AE154A"
+          },
+          "chord_chart": {
+           "RelativeFilePath": null,
+           "Storage": null,
+           "platform": 0
+          },
+          "template_guidelines": []
+         }
+        }
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": null,
+       "text": null
+      },
+      "name": "",
+      "type": 11,
+      "uuid": "B241DAA0-EB30-4DC1-862F-35F86484245E"
+     }
+    ],
+    "completion_action_type": 1,
+    "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_target_type": 0,
+    "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_time": 0.0,
+    "hot_key": {
+     "code": 0
+    },
+    "isEnabled": true,
+    "name": " 3",
+    "uuid": "D6ADE9C9-B716-483F-AEE9-B3F90C2E620C"
+   }
+  },
+  "name": "03 하늘의 나는 새도",
+  "notes": "",
+  "selected_arrangement": null,
+  "timeline": {
+   "cues_v2": [],
+   "duration": 300.0,
+   "loop": false,
+   "timecode_enable": false,
+   "timecode_offset": 0.0
+  },
+  "uuid": "26B7ED19-F0A6-4098-8254-88367013F04F",
+  "value_array_migration_version": "1"
+ }
+}

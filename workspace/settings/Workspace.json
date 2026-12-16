@@ -1,0 +1,51 @@
+{
+ "root": {
+  "audience_looks": [],
+  "audio_channel_count": 2,
+  "audio_input_transition_time": 1.0,
+  "bundled_theme_rollout_sequence": 0,
+  "bundled_theme_rollout_sequence__version_1": 1,
+  "bundled_theme_rollout_sequence__version_2": 2,
+  "bundled_theme_rollout_sequence__version_3": 3,
+  "cloud_audio_inputs": [],
+  "cloud_output_screens": [
+   {
+    "name": "화면",
+    "screen_type": 1,
+    "size": {
+     "height": 1080.0,
+     "width": 1920.0
+    },
+    "uuid": "5BEE1DC2-9B6D-4370-8BC7-B31F3232EE50"
+   }
+  ],
+  "cloud_video_inputs": [],
+  "masks": [
+   {
+    "base_slide": {
+     "background_color": {
+      "alpha": 0.0,
+      "blue": 1.0,
+      "green": 1.0,
+      "red": 1.0
+     },
+     "draws_background_color": false,
+     "element_build_order_v2": [],
+     "elements": [],
+     "guidelines": [],
+     "size": {
+      "height": 1080.0,
+      "width": 1920.0
+     },
+     "uuid": "25FEFF77-21DA-4141-AA58-D0CF80E7FCE1"
+    },
+    "name": "마스크"
+   }
+  ],
+  "media_identity_schema_version": "1",
+  "record_settings": {
+   "presets": []
+  },
+  "value_array_migration_version": "1"
+ }
+}
