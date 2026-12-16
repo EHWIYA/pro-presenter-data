@@ -98,7 +98,7 @@ def doc_file(kind: str, core_path: str | None, doc_id: str) -> str:
     return f"settings/{safe_rel(kind)}.json"
 
 
-def export(workspace: Path, out: Path) -> dict:
+def export(workspace: Path, out: Path, full: bool = False) -> dict:
     store = workspace / "DocumentStore"
     if not (store / DB_FILES[0]).exists():
         raise SystemExit(f"workspace database not found: {store}")
@@ -114,6 +114,16 @@ def export(workspace: Path, out: Path) -> dict:
         ).fetchall()
         con.close()
 
+    # Fast path: a document whose snapshot bytes equal the stored loro/<id>.loro was exported from exactly
+    # these bytes last time, so its JSON files are already right -> reuse the previous index entry instead of
+    # decoding it again (decoding all ~460 docs took ~4.5 s of a ~7 s sync on HCC-SUB-PC).
+    prev: dict[str, dict] = {}
+    idx_path = out / "index.json"
+    if not full and idx_path.exists():
+        try:
+            prev = {e["id"]: e for e in json.loads(idx_path.read_text(encoding="utf-8"))}
+        except (ValueError, KeyError, TypeError):
+            prev = {}
     seen_files: set[str] = set()
     index = []
     stats = {"documents": 0, "changed": [], "added": [], "removed": []}
@@ -123,6 +133,15 @@ def export(workspace: Path, out: Path) -> dict:
         if rel in used and used[rel] != doc_id:  # name clash -> disambiguate by id
             rel = rel[:-5] + f".{doc_id[:8].lower()}.json"
         used[rel] = doc_id
+        lpath = out / "loro" / f"{doc_id.lower()}.loro"
+        pe = prev.get(doc_id.lower())
+        if pe and pe.get("file") == rel and pe.get("kind") == kind and pe.get("path") == core_path \
+                and lpath.exists() and lpath.stat().st_size == len(snap) \
+                and all((out / f).exists() for f in [rel, *pe.get("parts", [])]) and lpath.read_bytes() == snap:
+            seen_files.update([rel, *pe.get("parts", [])])
+            index.append(pe)
+            stats["documents"] += 1
+            continue
         doc = loro.LoroDoc()
         doc.import_(snap)
         value = doc.get_deep_value()
@@ -141,8 +160,7 @@ def export(workspace: Path, out: Path) -> dict:
                 target.write_text(text, encoding="utf-8", newline="\n")
                 (stats["added"] if old is None else stats["changed"]).append(frel)
                 doc_changed = True
-        lpath = out / "loro" / f"{doc_id.lower()}.loro"
-        if doc_changed or not lpath.exists():
+        if doc_changed or not lpath.exists():  # snapshot-only changes (no JSON change) must not cause a commit
             lpath.write_bytes(snap)
         text = canonical(value)
         entry = {"id": doc_id.lower(), "kind": kind, "path": core_path, "file": rel,
@@ -197,9 +215,10 @@ def main() -> int:
     ap = argparse.ArgumentParser()
     ap.add_argument("--workspace", help="ProPresenter 22 workspace folder (default: active one)")
     ap.add_argument("--out", required=True, help="output folder inside the Git repo")
+    ap.add_argument("--full", action="store_true", help="decode every document even if unchanged")
     a = ap.parse_args()
     ws = Path(a.workspace) if a.workspace else active_workspace()
-    stats = export(ws, Path(a.out))
+    stats = export(ws, Path(a.out), full=a.full)
     stats["workspace"] = ws.name
     print(json.dumps({k: (v if isinstance(v, (int, str)) else {"count": len(v), "files": v[:20]})
                       for k, v in stats.items()}, ensure_ascii=False))
