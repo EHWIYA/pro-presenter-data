@@ -3,7 +3,9 @@
 #   1. export this PC's edits and commit them (only when shared content changed)
 #   2. fetch GitHub; if another PC pushed edits, merge them into this PC's database
 #   3. push
-# config.json (in %LOCALAPPDATA%\pp22-sync): { "push": true|false, "pull": true|false }
+# Media files (videos/images) go through the church media hub instead of GitHub (pp22-media.ps1):
+#   new files up to the hub before the commit is pushed, new files down before other PCs' edits are merged.
+# config.json (in %LOCALAPPDATA%\pp22-sync): { "push": true|false, "pull": true|false, "media": true|false (default true) }
 param([switch]$NoPush)
 $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
@@ -29,6 +31,20 @@ try {
     $doPull = if ($null -ne $cfg.pull) { [bool]$cfg.pull } else { $false }
     $py = Join-Path $state 'venv\Scripts\python.exe'
     $branch = (& git -C $repo rev-parse --abbrev-ref HEAD).Trim()
+
+    . (Join-Path $PSScriptRoot 'pp22-media.ps1')
+    $doMedia = if ($null -ne $cfg.media) { [bool]$cfg.media } else { $true }
+    $ws = $null
+    if ($doMedia) {
+        $ws = & $py -c "import sys; sys.path.insert(0, sys.argv[1]); from pp22_export import active_workspace; print(active_workspace())" $PSScriptRoot | Select-Object -Last 1
+        if ($LASTEXITCODE -ne 0 -or -not $ws -or -not (Test-Path -LiteralPath $ws)) { Log '미디어: 작업공간을 못 찾아 건너뜀'; $ws = $null }
+    }
+    if ($ws) {
+        if ($doPush) { [void](Sync-Media 'up' $ws) }      # files first, so other PCs never get a slide before its media
+        if ($doPull) { [void](Sync-Media 'down' $ws) }
+        $mark = Join-Path $state ('media-check-{0:yyyyMMdd}' -f (Get-Date))
+        if ($script:hubOk -and -not (Test-Path $mark)) { Report-MediaConflicts $ws; New-Item -ItemType File -Force $mark | Out-Null }
+    }
 
     function Export-Commit([string]$kind) {
         $out = & $py (Join-Path $PSScriptRoot 'pp22_export.py') --out (Join-Path $repo 'workspace')
@@ -64,6 +80,7 @@ try {
             $imp = & $py (Join-Path $PSScriptRoot 'pp22_import.py') --repo $repo --remote "origin/$branch" --backup-dir (Join-Path $state 'db-backup')
             if ($LASTEXITCODE -ne 0) { Log "받아 넣기 실패 (code $LASTEXITCODE) - ProPresenter 자료는 바뀌지 않음"; exit 1 }
             Log "받아 넣기 결과 $imp"
+            if ($ws) { [void](Sync-Media 'down' $ws) }   # media the other PC uploaded just before pushing
             $r = $imp | ConvertFrom-Json
             $got = @(@($r.merged.items) + @($r.inserted.items) + @($r.deleted.items) | Where-Object { $_ })
             $ahead = [int](& git -C $repo rev-list --count "origin/$branch..HEAD")
