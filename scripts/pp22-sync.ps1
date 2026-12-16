@@ -1,5 +1,9 @@
-﻿# ProPresenter 22 -> GitHub sync (one run).
-# Runs only while ProPresenter is closed. Commits only when shared content changed.
+﻿# ProPresenter 22 <-> GitHub sync (one run).
+# Runs only while ProPresenter is closed.
+#   1. export this PC's edits and commit them (only when shared content changed)
+#   2. fetch GitHub; if another PC pushed edits, merge them into this PC's database
+#   3. push
+# config.json (in %LOCALAPPDATA%\pp22-sync): { "push": true|false, "pull": true|false }
 param([switch]$NoPush)
 $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
@@ -11,40 +15,74 @@ $logs  = Join-Path $state 'logs'
 New-Item -ItemType Directory -Force $logs | Out-Null
 $log = Join-Path $logs ("sync-{0:yyyyMMdd}.log" -f (Get-Date))
 function Log($m) { $line = "{0:yyyy-MM-dd HH:mm:ss}  {1}" -f (Get-Date), $m; Add-Content -Path $log -Value $line -Encoding UTF8; Write-Output $line }
+function PPRunning { [bool](Get-Process ProPresenter -ErrorAction SilentlyContinue) }
 
 $mutex = New-Object Threading.Mutex($false, 'Local\pp22-sync')
 if (-not $mutex.WaitOne(0)) { Log '다른 동기화가 실행 중이라 건너뜀'; exit 0 }
 try {
-    if (Get-Process ProPresenter -ErrorAction SilentlyContinue) { Log 'ProPresenter 실행 중이라 건너뜀'; exit 0 }
+    if (PPRunning) { Log 'ProPresenter 실행 중이라 건너뜀'; exit 0 }
 
     $cfgFile = Join-Path $state 'config.json'
     $cfg = if (Test-Path $cfgFile) { Get-Content $cfgFile -Raw -Encoding UTF8 | ConvertFrom-Json } else { [pscustomobject]@{ push = $false } }
+    $doPush = [bool]$cfg.push -and -not $NoPush
+    $doPull = if ($null -ne $cfg.pull) { [bool]$cfg.pull } else { $false }
     $py = Join-Path $state 'venv\Scripts\python.exe'
+    $branch = (& git -C $repo rev-parse --abbrev-ref HEAD).Trim()
 
-    Log '내보내기 시작'
-    $out = & $py (Join-Path $PSScriptRoot 'pp22_export.py') --out (Join-Path $repo 'workspace')
-    if ($LASTEXITCODE -ne 0) { Log "내보내기 실패 (code $LASTEXITCODE)"; exit 1 }
-    Log "내보내기 결과 $out"
-
-    & git -C $repo add -A -- workspace
-    & git -C $repo diff --cached --quiet -- workspace
-    if ($LASTEXITCODE -eq 0) {
-        Log '내용 변경 없음 - 커밋 안 함'
-    } else {
+    function Export-Commit([string]$kind) {
+        $out = & $py (Join-Path $PSScriptRoot 'pp22_export.py') --out (Join-Path $repo 'workspace')
+        if ($LASTEXITCODE -ne 0) { Log "내보내기 실패 (code $LASTEXITCODE)"; return $false }
+        Log "내보내기 결과 $out"
+        & git -C $repo add -A -- workspace
+        $merging = Test-Path (Join-Path $repo '.git\MERGE_HEAD')
+        & git -C $repo diff --cached --quiet -- workspace
+        if ($LASTEXITCODE -eq 0 -and -not $merging) { Log '내용 변경 없음 - 커밋 안 함'; return $true }
         $names = @(& git -C $repo -c core.quotepath=false diff --cached --name-only -- workspace |
             Where-Object { $_ -like 'workspace/*.json' -and $_ -notlike 'workspace/index.json' } |
             ForEach-Object { [IO.Path]::GetFileNameWithoutExtension($_) })
         $sample = ($names | Select-Object -First 3) -join ', '
         $more = if ($names.Count -gt 3) { " 외 $($names.Count - 3)개" } else { '' }
-        $msg = "22 자동 동기화 {0:yyyy-MM-dd HH:mm} ({1}) · 문서 {2}개: {3}{4}" -f (Get-Date), $env:COMPUTERNAME, $names.Count, $sample, $more
+        $msg = if ($kind) { $kind } else {
+            "22 자동 동기화 {0:yyyy-MM-dd HH:mm} ({1}) · 문서 {2}개: {3}{4}" -f (Get-Date), $env:COMPUTERNAME, $names.Count, $sample, $more }
         & git -C $repo commit -q -m $msg
-        if ($LASTEXITCODE -ne 0) { Log '커밋 실패'; exit 1 }
+        if ($LASTEXITCODE -ne 0) { Log '커밋 실패'; return $false }
         Log "커밋: $msg"
+        return $true
     }
 
-    if (-not $cfg.push -or $NoPush) { Log 'GitHub 올리기 꺼짐 (config push=false)'; exit 0 }
+    Log '내보내기 시작'
+    if (-not (Export-Commit '')) { exit 1 }
+
+    if ($doPull) {
+        & git -C $repo fetch -q origin $branch
+        if ($LASTEXITCODE -ne 0) { Log 'GitHub 받기 실패 - 다음 실행 때 다시 시도'; exit 1 }
+        $behind = [int](& git -C $repo rev-list --count "HEAD..origin/$branch")
+        if ($behind -gt 0) {
+            if (PPRunning) { Log 'ProPresenter가 켜져서 받아 넣기 미룸'; exit 0 }
+            Log "다른 PC 변경 받아 넣기 시작 (커밋 $($behind)개)"
+            $imp = & $py (Join-Path $PSScriptRoot 'pp22_import.py') --repo $repo --remote "origin/$branch" --backup-dir (Join-Path $state 'db-backup')
+            if ($LASTEXITCODE -ne 0) { Log "받아 넣기 실패 (code $LASTEXITCODE) - ProPresenter 자료는 바뀌지 않음"; exit 1 }
+            Log "받아 넣기 결과 $imp"
+            $r = $imp | ConvertFrom-Json
+            $got = @(@($r.merged.items) + @($r.inserted.items) + @($r.deleted.items) | Where-Object { $_ })
+            $ahead = [int](& git -C $repo rev-list --count "origin/$branch..HEAD")
+            if ($ahead -eq 0) {
+                & git -C $repo merge -q --ff-only "origin/$branch"
+            } else {
+                & git -C $repo merge -q -s ours --no-commit "origin/$branch"
+            }
+            if ($LASTEXITCODE -ne 0) { Log 'Git 합치기 실패'; exit 1 }
+            $sample = ($got | Select-Object -First 3) -join ', '
+            $more = if ($got.Count -gt 3) { " 외 $($got.Count - 3)개" } else { '' }
+            $msg = "22 동기화 합치기 {0:yyyy-MM-dd HH:mm} ({1}) · 다른 PC에서 받은 문서 {2}개: {3}{4}" -f (Get-Date), $env:COMPUTERNAME, $got.Count, $sample, $more
+            if (-not (Export-Commit $msg)) { exit 1 }
+        } else {
+            Log 'GitHub에 새 변경 없음'
+        }
+    }
+
+    if (-not $doPush) { Log 'GitHub 올리기 꺼짐 (config push=false)'; exit 0 }
     # push whenever this PC has commits GitHub doesn't have (also retries earlier failures)
-    $branch = (& git -C $repo rev-parse --abbrev-ref HEAD).Trim()
     & git -C $repo rev-parse -q --verify "refs/remotes/origin/$branch" | Out-Null
     $ahead = if ($LASTEXITCODE -eq 0) { [int](& git -C $repo rev-list --count "origin/$branch..HEAD") } else { 1 }
     if ($ahead -eq 0) { Log 'GitHub와 같음 - 올릴 것 없음'; exit 0 }

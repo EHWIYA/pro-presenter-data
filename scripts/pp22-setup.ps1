@@ -5,12 +5,14 @@ $state = Join-Path $env:LOCALAPPDATA 'pp22-sync'
 New-Item -ItemType Directory -Force $state | Out-Null
 $venv = Join-Path $state 'venv'
 if (-not (Test-Path (Join-Path $venv 'Scripts\python.exe'))) {
-    $base = (Get-Command python -ErrorAction Stop).Source
-    & $base -m venv $venv
+    $base = Get-Command python -ErrorAction SilentlyContinue | Where-Object { $_.Source -notlike '*WindowsApps*' } | Select-Object -First 1
+    if ($base) { & $base.Source -m venv $venv }
+    elseif (Get-Command py -ErrorAction SilentlyContinue) { & py -3 -m venv $venv }
+    else { throw 'Python 3가 없습니다. python.org에서 설치 후 다시 실행하세요.' }
 }
 & (Join-Path $venv 'Scripts\python.exe') -m pip install -q --disable-pip-version-check loro
 $cfg = Join-Path $state 'config.json'
-if (-not (Test-Path $cfg)) { '{ "push": false }' | Set-Content $cfg -Encoding UTF8 }
+if (-not (Test-Path $cfg)) { '{ "push": false, "pull": false }' | Set-Content $cfg -Encoding UTF8 }
 
 $watch = Join-Path $PSScriptRoot 'pp22-watch.ps1'
 $action = New-ScheduledTaskAction -Execute 'conhost.exe' -Argument "--headless powershell.exe -NoProfile -WindowStyle Hidden -ExecutionPolicy Bypass -File `"$watch`""
