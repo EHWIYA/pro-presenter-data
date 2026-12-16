@@ -19,11 +19,23 @@ $log = Join-Path $logs ("sync-{0:yyyyMMdd}.log" -f (Get-Date))
 function Log($m) { $line = "{0:yyyy-MM-dd HH:mm:ss}  {1}" -f (Get-Date), $m; Add-Content -Path $log -Value $line -Encoding UTF8; Write-Output $line }
 # An exited ProPresenter can linger in the process list (HasExited=True) while another program holds its handle; ignore it.
 function PPRunning { [bool](Get-Process ProPresenter -ErrorAction SilentlyContinue | Where-Object { -not $_.HasExited }) }
+# ProPresenter's background helpers ('ProPresenter Helper - Workspaces' etc.) stay alive after the window closes and keep the
+# workspace in memory. If they are still running while we write the database, they later write their old copy back over it.
+function StopPPHelpers {
+    $h = @(Get-Process -ErrorAction SilentlyContinue | Where-Object { $_.Name -like 'ProPresenter Helper*' -and -not $_.HasExited })
+    if (-not $h) { return $true }
+    for ($i = 0; $i -lt 10; $i++) { Start-Sleep -Seconds 2; if (PPRunning) { return $false }; $h = @($h | Where-Object { -not $_.HasExited }); if (-not $h) { return $true } }
+    if (PPRunning) { return $false }
+    Log ("ProPresenter 창은 닫혔는데 보조 프로세스 {0}개가 남아 있어 종료함" -f $h.Count)
+    $h | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep -Seconds 3
+    return -not @(Get-Process -ErrorAction SilentlyContinue | Where-Object { $_.Name -like 'ProPresenter*' -and -not $_.HasExited })
+}
 
 $mutex = New-Object Threading.Mutex($false, 'Local\pp22-sync')
 if (-not $mutex.WaitOne(0)) { Log '다른 동기화가 실행 중이라 건너뜀'; exit 0 }
 try {
     if (PPRunning) { Log 'ProPresenter 실행 중이라 건너뜀'; exit 0 }
+    if (-not (StopPPHelpers)) { Log 'ProPresenter 보조 프로세스가 끝나지 않아 건너뜀'; exit 0 }
 
     $cfgFile = Join-Path $state 'config.json'
     $cfg = if (Test-Path $cfgFile) { Get-Content $cfgFile -Raw -Encoding UTF8 | ConvertFrom-Json } else { [pscustomobject]@{ push = $false } }
@@ -76,6 +88,7 @@ try {
         $behind = [int](& git -C $repo rev-list --count "HEAD..origin/$branch")
         if ($behind -gt 0) {
             if (PPRunning) { Log 'ProPresenter가 켜져서 받아 넣기 미룸'; exit 0 }
+            if (-not (StopPPHelpers)) { Log 'ProPresenter 보조 프로세스가 끝나지 않아 받아 넣기 미룸'; exit 0 }
             Log "다른 PC 변경 받아 넣기 시작 (커밋 $($behind)개)"
             $imp = & $py (Join-Path $PSScriptRoot 'pp22_import.py') --repo $repo --remote "origin/$branch" --backup-dir (Join-Path $state 'db-backup')
             if ($LASTEXITCODE -ne 0) { Log "받아 넣기 실패 (code $LASTEXITCODE) - ProPresenter 자료는 바뀌지 않음"; exit 1 }
