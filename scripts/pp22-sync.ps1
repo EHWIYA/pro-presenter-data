@@ -3,6 +3,8 @@
 param([switch]$NoPush)
 $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
+$env:PYTHONIOENCODING = 'utf-8'
+$env:PYTHONUTF8 = '1'
 $repo  = Split-Path -Parent $PSScriptRoot
 $state = Join-Path $env:LOCALAPPDATA 'pp22-sync'
 $logs  = Join-Path $state 'logs'
