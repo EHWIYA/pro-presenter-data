@@ -42,7 +42,7 @@ try {
         Log "커밋: $msg"
     }
 
-    if (-not $cfg.push -or $NoPush) { Log 'GitHub 올리기 꺼짐 (config push=false) - 이 PC에만 커밋됨'; exit 0 }
+    if (-not $cfg.push -or $NoPush) { Log 'GitHub 올리기 꺼짐 (config push=false)'; exit 0 }
     # push whenever this PC has commits GitHub doesn't have (also retries earlier failures)
     $branch = (& git -C $repo rev-parse --abbrev-ref HEAD).Trim()
     & git -C $repo rev-parse -q --verify "refs/remotes/origin/$branch" | Out-Null
