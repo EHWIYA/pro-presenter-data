@@ -10,7 +10,7 @@ function RunSync { & powershell.exe -NoProfile -ExecutionPolicy Bypass -File $sy
 RunSync
 $last = Get-Date
 while ($true) {
-    $p = Get-Process ProPresenter -ErrorAction SilentlyContinue | Select-Object -First 1
+    $p = Get-Process ProPresenter -ErrorAction SilentlyContinue | Where-Object { -not $_.HasExited } | Select-Object -First 1
     if ($p) {
         $p.WaitForExit()
         Start-Sleep -Seconds 10          # let ProPresenter finish writing its database

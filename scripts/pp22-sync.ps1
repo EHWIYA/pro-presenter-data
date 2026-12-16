@@ -15,7 +15,8 @@ $logs  = Join-Path $state 'logs'
 New-Item -ItemType Directory -Force $logs | Out-Null
 $log = Join-Path $logs ("sync-{0:yyyyMMdd}.log" -f (Get-Date))
 function Log($m) { $line = "{0:yyyy-MM-dd HH:mm:ss}  {1}" -f (Get-Date), $m; Add-Content -Path $log -Value $line -Encoding UTF8; Write-Output $line }
-function PPRunning { [bool](Get-Process ProPresenter -ErrorAction SilentlyContinue) }
+# An exited ProPresenter can linger in the process list (HasExited=True) while another program holds its handle; ignore it.
+function PPRunning { [bool](Get-Process ProPresenter -ErrorAction SilentlyContinue | Where-Object { -not $_.HasExited }) }
 
 $mutex = New-Object Threading.Mutex($false, 'Local\pp22-sync')
 if (-not $mutex.WaitOne(0)) { Log '다른 동기화가 실행 중이라 건너뜀'; exit 0 }
