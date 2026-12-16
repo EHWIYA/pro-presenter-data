@@ -6,7 +6,7 @@
 # Media files (videos/images) go through the church media hub instead of GitHub (pp22-media.ps1):
 #   new files up to the hub before the commit is pushed, new files down before other PCs' edits are merged.
 # config.json (in %LOCALAPPDATA%\pp22-sync): { "push": true|false, "pull": true|false, "media": true|false (default true) }
-param([switch]$NoPush)
+param([switch]$NoPush, [switch]$JustClosed)   # -JustClosed: started by pp22-watch the moment the ProPresenter window closed
 $ErrorActionPreference = 'Continue'
 [Console]::OutputEncoding = [Text.Encoding]::UTF8
 $env:PYTHONIOENCODING = 'utf-8'
@@ -24,10 +24,25 @@ function PPRunning { [bool](Get-Process ProPresenter -ErrorAction SilentlyContin
 function StopPPHelpers {
     $h = @(Get-Process -ErrorAction SilentlyContinue | Where-Object { $_.Name -like 'ProPresenter Helper*' -and -not $_.HasExited })
     if (-not $h) { return $true }
-    for ($i = 0; $i -lt 10; $i++) { Start-Sleep -Seconds 2; if (PPRunning) { return $false }; $h = @($h | Where-Object { -not $_.HasExited }); if (-not $h) { return $true } }
+    if ($JustClosed) {
+        # Measured 2026-12-17: PP saves each edit to its database within ~2 s of the edit and writes nothing at quit,
+        # and the helpers never exit on their own. So once the database has been quiet for 2 s, stop them right away.
+        $db = Join-Path $env:APPDATA 'RenewedVision\ProPresenter\Workspaces\*\DocumentStore\workspace-v1.sqlite3*'
+        for ($i = 0; $i -lt 20; $i++) {
+            if (PPRunning) { return $false }
+            $lastWrite = (Get-ChildItem $db -ErrorAction SilentlyContinue | Measure-Object LastWriteTime -Maximum).Maximum
+            if (-not $lastWrite -or ((Get-Date) - $lastWrite).TotalSeconds -ge 2) { break }
+            Start-Sleep -Milliseconds 500
+        }
+    } else {
+        # Logon / 5-minute runs: PP may be starting up (helpers before the window), so give it time first.
+        for ($i = 0; $i -lt 10; $i++) { Start-Sleep -Seconds 2; if (PPRunning) { return $false }; $h = @($h | Where-Object { -not $_.HasExited }); if (-not $h) { return $true } }
+    }
     if (PPRunning) { return $false }
+    $h = @($h | Where-Object { -not $_.HasExited })
+    if (-not $h) { return $true }
     Log ("ProPresenter 창은 닫혔는데 보조 프로세스 {0}개가 남아 있어 종료함" -f $h.Count)
-    $h | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep -Seconds 3
+    $h | Stop-Process -Force -ErrorAction SilentlyContinue; Start-Sleep -Seconds 1
     return -not @(Get-Process -ErrorAction SilentlyContinue | Where-Object { $_.Name -like 'ProPresenter*' -and -not $_.HasExited })
 }
 
