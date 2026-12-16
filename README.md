@@ -28,7 +28,7 @@ ProPresenter 22 종료
 
 1. 이 가지를 `문서\pro-presenter-sync`에 받습니다.
 2. `scripts\pp22-setup.ps1` 실행 → Python 환경과 감시 작업 `PP22-Sync` 등록.
-3. 처음에는 GitHub 올리기가 꺼져 있습니다 (`%LOCALAPPDATA%\pp22-sync\config.json`의 `"push": false`).
+3. GitHub 올리기는 `%LOCALAPPDATA%\pp22-sync\config.json`의 `"push"` 값으로 켜고 끕니다. 켜져 있으면 GitHub에 없는 커밋이 있을 때마다 올리고, 실패하면 다음 실행 때 다시 시도합니다.
 
 로그: `%LOCALAPPDATA%\pp22-sync\logs\sync-날짜.log`
 
