@@ -804,88 +804,15 @@
               },
               "fill": {
                "FillType": {
-                "__tag": "media",
-                "media": {
-                 "TypeProperties": {
-                  "__tag": "image",
-                  "image": {
-                   "drawing": {
-                    "alpha_inverted": false,
-                    "alpha_type": 1,
-                    "crop_enable": false,
-                    "crop_insets": {
-                     "bottom": 0.0,
-                     "left": 0.0,
-                     "right": 0.0,
-                     "top": 0.0
-                    },
-                    "custom_image_aspect_locked": false,
-                    "custom_image_bounds": {
-                     "origin": {
-                      "x": 960.0,
-                      "y": 540.0
-                     },
-                     "size": {
-                      "height": 0.0,
-                      "width": 0.0
-                     }
-                    },
-                    "custom_image_rotation": 0.0,
-                    "effects": [],
-                    "flipped_horizontally": false,
-                    "flipped_vertically": false,
-                    "is_blurred": false,
-                    "native_rotation": 0,
-                    "natural_size": {
-                     "height": 2160.0,
-                     "width": 3840.0
-                    },
-                    "scale_alignment": 0,
-                    "scale_behavior": 0,
-                    "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
-                   },
-                   "file": {
-                    "local_url": {
-                     "RelativeFilePath": {
-                      "__tag": "local",
-                      "local": {
-                       "path": "Media/Assets/제목을 입력해주세요. (8).png",
-                       "root": 10
-                      }
-                     },
-                     "Storage": {
-                      "__tag": "absolute_string",
-                      "absolute_string": "file:///Users/zeze/Library/Application%20Support/RenewedVision/ProPresenter/UserWorkspaces/ProPresenter/Media/Assets/%E1%84%8C%E1%85%A6%E1%84%86%E1%85%A9%E1%86%A8%E1%84%8B%E1%85%B3%E1%86%AF%20%E1%84%8B%E1%85%B5%E1%86%B8%E1%84%85%E1%85%A7%E1%86%A8%E1%84%92%E1%85%A2%E1%84%8C%E1%85%AE%E1%84%89%E1%85%A6%E1%84%8B%E1%85%AD.%20(8).png"
-                     },
-                     "platform": 1
-                    },
-                    "remote_properties": {
-                     "procontent": {
-                      "download_identifier": null
-                     }
-                    }
-                   },
-                   "source": {
-                    "SourceType": {
-                     "__tag": null
-                    }
-                   }
-                  }
-                 },
-                 "asset_id": "d64f627a-f08c-5061-8966-349ba89075ff",
-                 "identity_schema_version": "1",
-                 "metadata": {
-                  "artist": null,
-                  "color_format": 0,
-                  "format": "",
-                  "information": null,
-                  "manufacture_name": null,
-                  "manufacture_url": null
-                 },
-                 "uuid": "4bb3f1f2-1af6-5a37-9386-c6d93bf8e13a"
+                "__tag": "color",
+                "color": {
+                 "alpha": 1.0,
+                 "blue": 0.9490196108818054,
+                 "green": 0.5882353186607361,
+                 "red": 0.12941177189350128
                 }
                },
-               "enable": true
+               "enable": false
               },
               "flipMode": 0,
               "hidden": false,
