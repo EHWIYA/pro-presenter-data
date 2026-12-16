@@ -9350,13 +9350,13 @@
                    "RelativeFilePath": {
                     "__tag": "local",
                     "local": {
-                     "path": "Media/Assets/VHSGlitchColorfulLinesReflectHD.mp4",
+                     "path": "Media/Assets/배경영상/VHSGlitchColorfulLinesReflectHD.mp4",
                      "root": 10
                     }
                    },
                    "Storage": {
                     "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\BCC 편집\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\VHSGlitchColorfulLinesReflectHD.mp4"
+                    "absolute_string": "C:\\Users\\BCC 편집\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\배경영상\\VHSGlitchColorfulLinesReflectHD.mp4"
                    },
                    "platform": 2
                   }
@@ -10464,8 +10464,8 @@
                 "is_blurred": false,
                 "native_rotation": 0,
                 "natural_size": {
-                 "height": 0.0,
-                 "width": 0.0
+                 "height": 1080.0,
+                 "width": 1920.0
                 },
                 "scale_alignment": 0,
                 "scale_behavior": 0,
@@ -10498,12 +10498,12 @@
                 }
                },
                "transport": {
-                "end_point": 0.0,
+                "end_point": 30.0300292,
                 "fade_in_duration": 0.0,
                 "fade_out_duration": 0.0,
                 "in_point": 0.0,
                 "loop_time": 0.0,
-                "out_point": 0.0,
+                "out_point": 30.0300292,
                 "play_rate": 1.0,
                 "playback_behavior": 1,
                 "retrigger": 3,
@@ -10512,7 +10512,7 @@
                "video": {
                 "end_behavior": 0,
                 "field_type": 0,
-                "frame_rate": 0.0,
+                "frame_rate": 23.97599983215332,
                 "hardware_decoding": 0,
                 "soft_loop": false,
                 "soft_loop_duration": 0.0,
@@ -10594,7 +10594,28 @@
               "__tag": "video",
               "video": {
                "audio": {
-                "audio_channels": [],
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
                 "is_custom_mapping": false,
                 "volume": 1.0
                },
@@ -10626,8 +10647,8 @@
                 "is_blurred": false,
                 "native_rotation": 0,
                 "natural_size": {
-                 "height": 0.0,
-                 "width": 0.0
+                 "height": 1080.0,
+                 "width": 1920.0
                 },
                 "scale_alignment": 0,
                 "scale_behavior": 0,
@@ -10660,12 +10681,12 @@
                 }
                },
                "transport": {
-                "end_point": 0.0,
+                "end_point": 10.0100002,
                 "fade_in_duration": 0.0,
                 "fade_out_duration": 0.0,
                 "in_point": 0.0,
                 "loop_time": 0.0,
-                "out_point": 0.0,
+                "out_point": 10.0100002,
                 "play_rate": 1.0,
                 "playback_behavior": 1,
                 "retrigger": 3,
@@ -10674,7 +10695,7 @@
                "video": {
                 "end_behavior": 0,
                 "field_type": 0,
-                "frame_rate": 0.0,
+                "frame_rate": 29.970029830932617,
                 "hardware_decoding": 0,
                 "soft_loop": false,
                 "soft_loop_duration": 0.0,
