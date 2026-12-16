@@ -114,16 +114,22 @@ def export(workspace: Path, out: Path, full: bool = False) -> dict:
         ).fetchall()
         con.close()
 
-    # Fast path: a document whose snapshot bytes equal the stored loro/<id>.loro was exported from exactly
-    # these bytes last time, so its JSON files are already right -> reuse the previous index entry instead of
-    # decoding it again (decoding all ~460 docs took ~4.5 s of a ~7 s sync on HCC-SUB-PC).
-    prev: dict[str, dict] = {}
-    idx_path = out / "index.json"
-    if not full and idx_path.exists():
-        try:
-            prev = {e["id"]: e for e in json.loads(idx_path.read_text(encoding="utf-8"))}
-        except (ValueError, KeyError, TypeError):
-            prev = {}
+    # Fast path (per-PC cache outside the repo): if this document's snapshot hash and the current content of every
+    # JSON file it produced are the same as after the last export, its files are already right -> skip decoding.
+    # Decoding all ~460 docs took 4.5 s (HCC-SUB-PC) to 10 s (HCC-PC) of every sync.
+    # The repo's loro/*.loro can't be the key: after merging other PCs' edits a PC's snapshot bytes differ from them.
+    cache_file = Path(os.environ.get("LOCALAPPDATA") or tempfile.gettempdir()) / "pp22-sync" / "export-cache.json"
+    out_key = str(out.resolve())
+    try:
+        cache_all = json.loads(cache_file.read_text(encoding="utf-8")) if cache_file.exists() else {}
+    except ValueError:
+        cache_all = {}
+    old_cache = {} if full else cache_all.get(out_key, {})
+    new_cache: dict[str, dict] = {}
+
+    def file_hash(path: Path):
+        return hashlib.sha256(path.read_bytes()).hexdigest() if path.exists() else None
+
     seen_files: set[str] = set()
     index = []
     stats = {"documents": 0, "changed": [], "added": [], "removed": []}
@@ -134,12 +140,13 @@ def export(workspace: Path, out: Path, full: bool = False) -> dict:
             rel = rel[:-5] + f".{doc_id[:8].lower()}.json"
         used[rel] = doc_id
         lpath = out / "loro" / f"{doc_id.lower()}.loro"
-        pe = prev.get(doc_id.lower())
-        if pe and pe.get("file") == rel and pe.get("kind") == kind and pe.get("path") == core_path \
-                and lpath.exists() and lpath.stat().st_size == len(snap) \
-                and all((out / f).exists() for f in [rel, *pe.get("parts", [])]) and lpath.read_bytes() == snap:
-            seen_files.update([rel, *pe.get("parts", [])])
-            index.append(pe)
+        snap_hash = hashlib.sha256(snap).hexdigest()
+        c = old_cache.get(doc_id.lower())
+        if c and c["snap"] == snap_hash and c["entry"].get("file") == rel and lpath.exists() \
+                and all(file_hash(out / f) == h for f, h in c["files"].items()):
+            seen_files.update(c["files"])
+            index.append(c["entry"])
+            new_cache[doc_id.lower()] = c
             stats["documents"] += 1
             continue
         doc = loro.LoroDoc()
@@ -150,8 +157,10 @@ def export(workspace: Path, out: Path, full: bool = False) -> dict:
             skeleton, parts = split_playlists(kind, value)
             files = {rel: skeleton, **parts}
         doc_changed = False
+        written: dict[str, str] = {}
         for frel, fval in files.items():
             text = canonical(fval)
+            written[frel] = hashlib.sha256(text.encode("utf-8")).hexdigest()
             target = out / frel
             seen_files.add(frel)
             old = target.read_text(encoding="utf-8") if target.exists() else None
@@ -168,6 +177,7 @@ def export(workspace: Path, out: Path, full: bool = False) -> dict:
         if len(files) > 1:
             entry["parts"] = sorted(f for f in files if f != rel)
         index.append(entry)
+        new_cache[doc_id.lower()] = {"snap": snap_hash, "entry": entry, "files": written}
         stats["documents"] += 1
 
     # remove documents that no longer exist in the workspace
@@ -185,6 +195,15 @@ def export(workspace: Path, out: Path, full: bool = False) -> dict:
     for d in sorted((p for p in out.rglob("*") if p.is_dir()), key=lambda p: len(p.parts), reverse=True):
         if not any(d.iterdir()):
             d.rmdir()
+
+    cache_all[out_key] = new_cache
+    try:
+        cache_file.parent.mkdir(parents=True, exist_ok=True)
+        tmp = cache_file.with_suffix(".tmp")
+        tmp.write_text(json.dumps(cache_all, ensure_ascii=False), encoding="utf-8")
+        os.replace(tmp, cache_file)
+    except OSError:
+        pass  # cache is only an optimisation
 
     idx_text = canonical(sorted(index, key=lambda e: e["file"]))
     idx = out / "index.json"
