@@ -1126,7 +1126,7 @@
         "parent": "8@1"
        }
       ],
-      "fractional_index": "80",
+      "fractional_index": "7E80",
       "id": "8@1",
       "index": 0,
       "meta": {
@@ -1136,6 +1136,92 @@
        },
        "name": "2026",
        "uuid": "647D6AB6-00D8-4FC1-9E03-11602A14416E"
+      },
+      "parent": "2@1"
+     },
+     {
+      "children": [
+       {
+        "children": [
+         {
+          "fractional_index": "80",
+          "id": "275@4817567816591138596",
+          "index": 0,
+          "items_file": "playlists/presentation/2027/01/270123_camp_opening.json",
+          "meta": {
+           "Kind": {
+            "__tag": "playlist",
+            "playlist": {
+             "LinkData": {
+              "__tag": null
+             }
+            }
+           },
+           "name": "270123_camp_opening",
+           "uuid": "406352EE-D688-431D-A0D0-25B976E85EE8"
+          },
+          "parent": "387@4817567816591138596"
+         }
+        ],
+        "fractional_index": "8180",
+        "id": "387@4817567816591138596",
+        "index": 0,
+        "meta": {
+         "Kind": {
+          "__tag": "group",
+          "group": {}
+         },
+         "name": "01",
+         "uuid": "C57AA814-530D-49B2-BD67-70B9577E92D9"
+        },
+        "parent": "265@4817567816591138596"
+       },
+       {
+        "children": [
+         {
+          "fractional_index": "80",
+          "id": "404@4817567816591138596",
+          "index": 0,
+          "items_file": "playlists/presentation/2027/02/270220_oneday_opening.json",
+          "meta": {
+           "Kind": {
+            "__tag": "playlist",
+            "playlist": {
+             "LinkData": {
+              "__tag": null
+             }
+            }
+           },
+           "name": "270220_oneday_opening",
+           "uuid": "53E775B5-5079-4E13-9248-494CE04F8C56"
+          },
+          "parent": "396@4817567816591138596"
+         }
+        ],
+        "fractional_index": "8280",
+        "id": "396@4817567816591138596",
+        "index": 1,
+        "meta": {
+         "Kind": {
+          "__tag": "group",
+          "group": {}
+         },
+         "name": "02",
+         "uuid": "4A811F2B-21A0-4B75-9659-AAA41F90664D"
+        },
+        "parent": "265@4817567816591138596"
+       }
+      ],
+      "fractional_index": "7F80",
+      "id": "265@4817567816591138596",
+      "index": 1,
+      "meta": {
+       "Kind": {
+        "__tag": "group",
+        "group": {}
+       },
+       "name": "2027",
+       "uuid": "5D5262BC-329B-47D0-A63A-88DCB596DA75"
       },
       "parent": "2@1"
      }
