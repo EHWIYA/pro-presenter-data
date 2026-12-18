@@ -16,6 +16,10 @@ $state = Join-Path $env:LOCALAPPDATA 'pp22-sync'
 $logs  = Join-Path $state 'logs'
 New-Item -ItemType Directory -Force $logs | Out-Null
 $log = Join-Path $logs ("sync-{0:yyyyMMdd}.log" -f (Get-Date))
+# git's stderr goes into a pipe, never the task's hidden console: the gh credential helper
+# (`gh auth setup-git`) exits 2 with no credential when its stderr is that console (본가 PC, 2026-12-18).
+# The captured lines also land in the log when fetch/push fails.
+function LogGit($lines) { @($lines) | Select-Object -Last 5 | ForEach-Object { Log "  git: $_" } }
 function Log($m) { $line = "{0:yyyy-MM-dd HH:mm:ss}  {1}" -f (Get-Date), $m; Add-Content -Path $log -Value $line -Encoding UTF8; Write-Output $line }
 # keep 30 days of logs (the watcher runs a sync every minute while ProPresenter is closed)
 Get-ChildItem $logs -Filter 'sync-*.log' -ErrorAction SilentlyContinue | Where-Object { $_.LastWriteTime -lt (Get-Date).AddDays(-30) } | Remove-Item -Force -ErrorAction SilentlyContinue
@@ -103,8 +107,8 @@ try {
     if (-not (Export-Commit '')) { exit 1 }
 
     if ($doPull) {
-        & git -C $repo fetch -q origin $branch
-        if ($LASTEXITCODE -ne 0) { Log 'GitHub 받기 실패 - 다음 실행 때 다시 시도'; exit 1 }
+        $gitOut = @(& git -C $repo fetch -q origin $branch 2>&1)
+        if ($LASTEXITCODE -ne 0) { Log 'GitHub 받기 실패 - 다음 실행 때 다시 시도'; LogGit $gitOut; exit 1 }
         $behind = [int](& git -C $repo rev-list --count "HEAD..origin/$branch")
         if ($behind -gt 0) {
             if (PPRunning) { Log 'ProPresenter가 켜져서 받아 넣기 미룸'; exit 0 }
@@ -137,8 +141,8 @@ try {
     & git -C $repo rev-parse -q --verify "refs/remotes/origin/$branch" | Out-Null
     $ahead = if ($LASTEXITCODE -eq 0) { [int](& git -C $repo rev-list --count "origin/$branch..HEAD") } else { 1 }
     if ($ahead -eq 0) { Log 'GitHub와 같음 - 올릴 것 없음'; exit 0 }
-    & git -C $repo push -q -u origin $branch
-    if ($LASTEXITCODE -ne 0) { Log "GitHub 올리기 실패 - 다음 실행 때 다시 시도 (밀린 커밋 $($ahead)개)"; exit 1 }
+    $gitOut = @(& git -C $repo push -q -u origin $branch 2>&1)
+    if ($LASTEXITCODE -ne 0) { Log "GitHub 올리기 실패 - 다음 실행 때 다시 시도 (밀린 커밋 $($ahead)개)"; LogGit $gitOut; exit 1 }
     Log "GitHub 올리기 완료 (커밋 $($ahead)개)"
     exit 0
 } finally {
