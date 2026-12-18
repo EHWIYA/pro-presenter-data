@@ -1,0 +1,139 @@
+{
+ "root": {
+  "SlideShow": {
+   "__tag": null
+  },
+  "arrangements": [],
+  "background": {
+   "Fill": {
+    "__tag": "color",
+    "color": {
+     "alpha": 1.0,
+     "blue": 0.0,
+     "green": 0.0,
+     "red": 0.0
+    }
+   },
+   "is_enabled": false
+  },
+  "ccli": {
+   "album": "",
+   "artist_credits": "",
+   "artwork": "b''",
+   "author": "",
+   "copyright_year": 0,
+   "display": false,
+   "publisher": "",
+   "song_number": 0,
+   "song_title": ""
+  },
+  "content_destination": 0,
+  "cue_group_placements": [
+   {
+    "children": [
+     {
+      "children": [],
+      "fractional_index": "80",
+      "id": "47@17194082114232545423",
+      "index": 0,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "FE860CF3-F677-4734-8620-877E258EE8A3"
+      },
+      "parent": "33@17194082114232545423"
+     }
+    ],
+    "fractional_index": "80",
+    "id": "33@17194082114232545423",
+    "index": 0,
+    "meta": {
+     "Kind": {
+      "__tag": "group",
+      "group": {
+       "application_group_identifier": "7217EB0D-56DB-494C-B186-B03547D381E8",
+       "color": null,
+       "hot_key": {
+        "code": 0
+       },
+       "name": "그룹"
+      }
+     },
+     "uuid": "F8797602-84A8-4EFE-BD76-8D93F69A4773"
+    },
+    "parent": null
+   }
+  ],
+  "cues": {
+   "FE860CF3-F677-4734-8620-877E258EE8A3": {
+    "actions": [
+     {
+      "ActionTypeData": {
+       "__tag": "slide",
+       "slide": {
+        "Slide": {
+         "__tag": "presentation",
+         "presentation": {
+          "base_slide": {
+           "background_color": {
+            "alpha": 1.0,
+            "blue": 0.0,
+            "green": 0.501960813999176,
+            "red": 0.0
+           },
+           "draws_background_color": true,
+           "element_build_order_v2": [],
+           "elements": [],
+           "guidelines": [],
+           "size": {
+            "height": 1080.0,
+            "width": 1920.0
+           },
+           "uuid": "F21FC93C-3FAD-42C5-8A66-51EA4D20D0BD"
+          },
+          "template_guidelines": []
+         }
+        }
+       }
+      },
+      "delay_time": 0.0,
+      "duration": 0.0,
+      "isEnabled": true,
+      "label": {
+       "color": null,
+       "text": ""
+      },
+      "name": "",
+      "type": 11,
+      "uuid": "74C65AC0-EBBC-4CDF-9F89-5D8720E32E97"
+     }
+    ],
+    "completion_action_type": 1,
+    "completion_action_uuid": null,
+    "completion_target_type": 0,
+    "completion_target_uuid": null,
+    "completion_time": 0.0,
+    "hot_key": {
+     "code": 0
+    },
+    "isEnabled": true,
+    "name": "",
+    "uuid": "FE860CF3-F677-4734-8620-877E258EE8A3"
+   }
+  },
+  "name": "동기화시험-본가-1218-2",
+  "notes": "",
+  "selected_arrangement": null,
+  "timeline": {
+   "cues_v2": [],
+   "duration": 300.0,
+   "loop": false,
+   "timecode_enable": false,
+   "timecode_offset": 0.0
+  },
+  "uuid": "B9A93A6E-C61E-4E55-810F-47C9A8513570",
+  "value_array_migration_version": "1"
+ }
+}
