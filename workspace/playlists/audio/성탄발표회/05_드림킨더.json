@@ -1,0 +1,152 @@
+{
+ "children": [
+  {
+   "children": [],
+   "fractional_index": "80",
+   "id": "40@4817567816591138596",
+   "index": 0,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/05_드림킨더_그 길을 준비해.m4a",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\05_드림킨더_그 길을 준비해.m4a"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 194.5599975,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 194.5599975,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "C35CAA7A-C630-47FF-B69F-0E4A4E9059C3",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "9F76CE4B-F967-4B69-8391-D321616A144C"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "77DFD53C-4C09-4FF9-B13C-533105D795DA"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "05_드림킨더_그 길을 준비해.m4a",
+        "uuid": "3A13698A-790C-4D3B-9D3A-500A93C33993"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "3A13698A-790C-4D3B-9D3A-500A93C33993"
+   },
+   "parent": "29@4817567816591138596"
+  }
+ ],
+ "fractional_index": "80",
+ "id": "29@4817567816591138596",
+ "index": 2,
+ "meta": {
+  "Kind": {
+   "__tag": "playlist",
+   "playlist": {
+    "LinkData": {
+     "__tag": null
+    }
+   }
+  },
+  "name": "05_드림킨더",
+  "uuid": "B473582C-8608-4B1A-AE04-A8D5B1772168"
+ },
+ "parent": "21@4817567816591138596"
+}

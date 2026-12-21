@@ -7,6 +7,79 @@
      {
       "children": [
        {
+        "fractional_index": "7F80",
+        "id": "126@4817567816591138596",
+        "index": 0,
+        "items_file": "playlists/audio/성탄발표회/02_드림씨드.json",
+        "meta": {
+         "Kind": {
+          "__tag": "playlist",
+          "playlist": {
+           "LinkData": {
+            "__tag": null
+           }
+          }
+         },
+         "name": "02_드림씨드",
+         "uuid": "59FA81AC-6904-4592-9E57-45928C2D6FF1"
+        },
+        "parent": "21@4817567816591138596"
+       },
+       {
+        "fractional_index": "7F8180",
+        "id": "137@4817567816591138596",
+        "index": 1,
+        "items_file": "playlists/audio/성탄발표회/03_드림키즈.json",
+        "meta": {
+         "Kind": {
+          "__tag": "playlist",
+          "playlist": {
+           "LinkData": {
+            "__tag": null
+           }
+          }
+         },
+         "name": "03_드림키즈",
+         "uuid": "E04691DF-00DF-4B3C-97B1-EA36675819B5"
+        },
+        "parent": "21@4817567816591138596"
+       },
+       {
+        "fractional_index": "80",
+        "id": "29@4817567816591138596",
+        "index": 2,
+        "items_file": "playlists/audio/성탄발표회/05_드림킨더.json",
+        "meta": {
+         "Kind": {
+          "__tag": "playlist",
+          "playlist": {
+           "LinkData": {
+            "__tag": null
+           }
+          }
+         },
+         "name": "05_드림킨더",
+         "uuid": "B473582C-8608-4B1A-AE04-A8D5B1772168"
+        },
+        "parent": "21@4817567816591138596"
+       }
+      ],
+      "fractional_index": "7F80",
+      "id": "21@4817567816591138596",
+      "index": 0,
+      "meta": {
+       "Kind": {
+        "__tag": "group",
+        "group": {}
+       },
+       "name": "성탄발표회",
+       "uuid": "12705DA9-E3F0-4C10-B951-DCC26B43CCF3"
+      },
+      "parent": "2@1"
+     },
+     {
+      "children": [
+       {
         "fractional_index": "80",
         "id": "14@1",
         "index": 0,
@@ -28,7 +101,7 @@
       ],
       "fractional_index": "80",
       "id": "8@1",
-      "index": 0,
+      "index": 1,
       "meta": {
        "Kind": {
         "__tag": "group",
@@ -101,7 +174,7 @@
       ],
       "fractional_index": "8180",
       "id": "487@1",
-      "index": 1,
+      "index": 2,
       "meta": {
        "Kind": {
         "__tag": "group",
@@ -115,7 +188,7 @@
      {
       "fractional_index": "8280",
       "id": "1075@1",
-      "index": 2,
+      "index": 3,
       "items_file": "playlists/audio/달기전도사결혼식.json",
       "meta": {
        "Kind": {

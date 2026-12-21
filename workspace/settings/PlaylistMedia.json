@@ -214,9 +214,9 @@
                    "alpha_type": 1,
                    "crop_enable": false,
                    "crop_insets": {
-                    "bottom": 1080.0,
+                    "bottom": 0.0,
                     "left": 0.0,
-                    "right": 1920.0,
+                    "right": 0.0,
                     "top": 0.0
                    },
                    "custom_image_aspect_locked": false,
@@ -237,8 +237,8 @@
                    "is_blurred": false,
                    "native_rotation": 0,
                    "natural_size": {
-                    "height": 1080.0,
-                    "width": 1920.0
+                    "height": 0.0,
+                    "width": 0.0
                    },
                    "scale_alignment": 0,
                    "scale_behavior": 0,
@@ -1103,25 +1103,6 @@
        },
        "name": "달기전도사 결혼영상",
        "uuid": "40CEA963-E4B7-44B3-A24E-9D482B6F0005"
-      },
-      "parent": "2@1"
-     },
-     {
-      "fractional_index": "8380",
-      "id": "29196@1",
-      "index": 3,
-      "items_file": "playlists/media/재생목록.json",
-      "meta": {
-       "Kind": {
-        "__tag": "playlist",
-        "playlist": {
-         "LinkData": {
-          "__tag": null
-         }
-        }
-       },
-       "name": "재생목록",
-       "uuid": "3520E730-D5DB-46AD-95FC-412A60F6B0D5"
       },
       "parent": "2@1"
      }
