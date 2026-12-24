@@ -10,6 +10,9 @@ Three-way rules (base = merge-base of local HEAD and the remote commit):
   * remote deleted, local unchanged since base -> delete local row
   * remote deleted, local changed since base   -> keep local (edit wins)
   * remote renamed/moved, local path == base   -> apply new path
+  * two different documents end up with the same name (made separately on two PCs)
+      -> the one changed most recently wins (Git commit time of each document); the
+         other is removed here, or not taken in. The DB backup still has it.
 
 Local edits must already be exported and committed (pp22-sync does that first),
 so HEAD always describes the local database.
@@ -85,6 +88,35 @@ def index_at(repo: Path, rev: str) -> dict[str, dict]:
     return {e["id"]: e for e in json.loads(raw)} if raw else {}
 
 
+def doc_time(repo: Path, rev: str, doc_id: str) -> int:
+    """Last commit time (ms) touching this document at rev; 0 if never committed."""
+    r = subprocess.run(["git", "-C", str(repo), "log", "-1", "--format=%ct", rev, "--",
+                        f"workspace/loro/{doc_id}.loro"], capture_output=True)
+    out = r.stdout.decode().strip() if r.returncode == 0 else ""
+    return int(out) * 1000 if out else 0
+
+
+def name_clash(con, repo: Path, remote: str, doc_id: str, kind: str, path: str | None, stats: dict, label: str) -> bool:
+    """Another local document already uses this name: newer one wins.
+    Returns True when the remote document may take the name."""
+    if not path:
+        return True
+    row = con.execute("select document_id, updated_at_ms from workspace_streams "
+                      "where scope = 0 and kind = ? and core_path_key = ? and document_id != ?",
+                      (kind, path, bytes.fromhex(doc_id))).fetchone()
+    if row is None:
+        return True
+    local_id = row[0].hex()
+    local_t = doc_time(repo, "HEAD", local_id) or (row[1] or 0)
+    remote_t = doc_time(repo, remote, doc_id)
+    if remote_t > local_t:
+        con.execute("delete from workspace_streams where document_id = ? and scope = 0", (row[0],))
+        stats["replaced"].append(f"{label} (다른 PC 것이 더 최근)")
+        return True
+    stats["kept"].append(f"{label} (이 PC 것이 더 최근)")
+    return False
+
+
 def changed_ids(repo: Path, base: str, remote: str) -> set[str]:
     out = git(repo, "diff", "--name-only", "--no-renames", base, remote, "--", "workspace/loro")
     return {Path(p).stem for p in out.split() if p.endswith(".loro")}
@@ -109,7 +141,7 @@ def run(workspace: Path, repo: Path, base: str, remote: str, backup_dir: Path | 
     ids = changed_ids(repo, base, remote)
     # ids that vanished from the remote index (deleted there)
     ids |= {i for i in base_idx if i not in remote_idx}
-    stats = {"merged": [], "inserted": [], "deleted": [], "moved": [], "kept": [], "unchanged": 0}
+    stats = {"merged": [], "inserted": [], "deleted": [], "moved": [], "kept": [], "replaced": [], "unchanged": 0}
     if not ids:
         return stats
     if backup_dir and not dry:
@@ -120,7 +152,8 @@ def run(workspace: Path, repo: Path, base: str, remote: str, backup_dir: Path | 
     now = int(time.time() * 1000)
     try:
         con.execute("BEGIN IMMEDIATE")
-        for doc_id in sorted(ids):
+        # deletions first, so a name freed on the other PC is free here before inserts
+        for doc_id in sorted(ids, key=lambda i: (i in remote_idx, i)):
             blob_id = bytes.fromhex(doc_id)
             row = con.execute(
                 "select snapshot, version_vector, core_path from workspace_streams "
@@ -160,14 +193,17 @@ def run(workspace: Path, repo: Path, base: str, remote: str, backup_dir: Path | 
                     stats["unchanged"] += 1
                 # path change (rename / move to another library)
                 r_path, b_path, l_path = r_entry.get("path"), (b_entry or {}).get("path"), row[2]
-                if r_path and r_path != l_path and l_path == b_path:
+                if r_path and r_path != l_path and l_path == b_path and \
+                        name_clash(con, repo, remote, doc_id, r_entry["kind"], r_path, stats, r_path):
                     con.execute("update workspace_streams set core_path=?, core_path_key=? "
                                 "where document_id=? and scope=0", (r_path, r_path, blob_id))
                     stats["moved"].append(f"{l_path} -> {r_path}")
             else:
+                path = r_entry.get("path")
+                if not name_clash(con, repo, remote, doc_id, r_entry["kind"], path, stats, name):
+                    continue
                 doc.import_(remote_loro)
                 snap = doc.export(loro.ExportMode.Snapshot())
-                path = r_entry.get("path")
                 con.execute(
                     "insert into workspace_streams (document_id, scope, location_type, kind, core_path, availability, "
                     "snapshot, version_vector, sha256, byte_count, updated_at_ms, last_shared_version_vector, "

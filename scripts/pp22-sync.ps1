@@ -115,8 +115,13 @@ try {
             if (PPRunning) { Log 'ProPresenter가 켜져서 받아 넣기 미룸'; exit 0 }
             if (-not (StopPPHelpers)) { Log 'ProPresenter 보조 프로세스가 끝나지 않아 받아 넣기 미룸'; exit 0 }
             Log "다른 PC 변경 받아 넣기 시작 (커밋 $($behind)개)"
-            $imp = & $py (Join-Path $PSScriptRoot 'pp22_import.py') --repo $repo --remote "origin/$branch" --backup-dir (Join-Path $state 'db-backup')
-            if ($LASTEXITCODE -ne 0) { Log "받아 넣기 실패 (code $LASTEXITCODE) - ProPresenter 자료는 바뀌지 않음"; exit 1 }
+            $errFile = Join-Path $state 'import-error.txt'
+            $imp = & $py (Join-Path $PSScriptRoot 'pp22_import.py') --repo $repo --remote "origin/$branch" --backup-dir (Join-Path $state 'db-backup') 2>$errFile
+            if ($LASTEXITCODE -ne 0) {
+                Log "받아 넣기 실패 (code $LASTEXITCODE) - ProPresenter 자료는 바뀌지 않음"
+                Get-Content -LiteralPath $errFile -ErrorAction SilentlyContinue | Select-Object -Last 3 | ForEach-Object { Log "  $_" }
+                exit 1
+            }
             Log "받아 넣기 결과 $imp"
             if ($ws) { [void](Sync-Media $ws $doPush $true $true $state '') }   # media the other PC changed just before pushing
             $r = $imp | ConvertFrom-Json
