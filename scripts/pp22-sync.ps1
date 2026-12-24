@@ -104,8 +104,25 @@ try {
         return $true
     }
 
-    Log '내보내기 시작'
-    if (-not (Export-Commit '')) { exit 1 }
+    # Skip the export when nothing could have changed since the last one: same commit, clean workspace folder and the
+    # same database files (size + time). The export copies the ~50 MB database every run, which took up to 5 minutes
+    # while Windows was optimizing the drive (자취방 PC, 2026-12-24) and delayed receiving other PCs' edits.
+    # Right after ProPresenter closes it always runs.
+    $dbSigFile = Join-Path $state 'export-db.sig'
+    function DbSignature {
+        $db = Join-Path $env:APPDATA 'RenewedVision\ProPresenter\Workspaces\*\DocumentStore\workspace-v1.sqlite3*'
+        $files = (Get-ChildItem $db -ErrorAction SilentlyContinue | Sort-Object FullName | ForEach-Object { "$($_.FullName)|$($_.Length)|$($_.LastWriteTimeUtc.Ticks)" }) -join ';'
+        "$(& git -C $repo rev-parse HEAD 2>$null);$files"
+    }
+    function SaveDbSig { Set-Content -LiteralPath $dbSigFile -Value (DbSignature) -Encoding UTF8 }
+    $dirty = @(& git -C $repo status --porcelain -- workspace 2>$null).Count
+    $same = (-not $JustClosed) -and $dirty -eq 0 -and -not (Test-Path (Join-Path $repo '.git\MERGE_HEAD')) -and
+            (Test-Path $dbSigFile) -and ((Get-Content $dbSigFile -Raw -Encoding UTF8).Trim() -eq (DbSignature))
+    if (-not $same) {
+        Log '내보내기 시작'
+        if (-not (Export-Commit '')) { exit 1 }
+        SaveDbSig
+    }
 
     if ($doPull) {
         $gitOut = @(& git -C $repo fetch -q origin $branch 2>&1)
@@ -140,6 +157,7 @@ try {
             $more = if ($got.Count -gt 3) { " 외 $($got.Count - 3)개" } else { '' }
             $msg = "22 동기화 합치기 {0:yyyy-MM-dd HH:mm} ({1}) · 다른 PC에서 받은 문서 {2}개: {3}{4}" -f (Get-Date), $env:COMPUTERNAME, $got.Count, $sample, $more
             if (-not (Export-Commit $msg)) { exit 1 }
+            SaveDbSig
         } else {
             Log 'GitHub에 새 변경 없음'
         }
