@@ -214,9 +214,9 @@
                    "alpha_type": 1,
                    "crop_enable": false,
                    "crop_insets": {
-                    "bottom": 1080.0,
+                    "bottom": 240.0,
                     "left": 0.0,
-                    "right": 1920.0,
+                    "right": 320.0,
                     "top": 0.0
                    },
                    "custom_image_aspect_locked": false,
@@ -237,8 +237,8 @@
                    "is_blurred": false,
                    "native_rotation": 0,
                    "natural_size": {
-                    "height": 1080.0,
-                    "width": 1920.0
+                    "height": 240.0,
+                    "width": 320.0
                    },
                    "scale_alignment": 0,
                    "scale_behavior": 0,
@@ -320,6 +320,41 @@
   "playlists": [
    {
     "children": [
+     {
+      "children": [
+       {
+        "fractional_index": "80",
+        "id": "189@2682314406056917407",
+        "index": 0,
+        "items_file": "playlists/media/성탄발표회/드림유스.json",
+        "meta": {
+         "Kind": {
+          "__tag": "playlist",
+          "playlist": {
+           "LinkData": {
+            "__tag": null
+           }
+          }
+         },
+         "name": "드림유스",
+         "uuid": "CFE155B4-737A-4200-B8EC-ED6AB6A4B5D0"
+        },
+        "parent": "180@2682314406056917407"
+       }
+      ],
+      "fractional_index": "7F80",
+      "id": "180@2682314406056917407",
+      "index": 0,
+      "meta": {
+       "Kind": {
+        "__tag": "group",
+        "group": {}
+       },
+       "name": "성탄발표회",
+       "uuid": "9865D0C2-9E83-4CE8-A51B-84212FF8599B"
+      },
+      "parent": "2@1"
+     },
      {
       "children": [
        {
@@ -911,7 +946,7 @@
       ],
       "fractional_index": "80",
       "id": "8@1",
-      "index": 0,
+      "index": 1,
       "meta": {
        "Kind": {
         "__tag": "group",
@@ -1060,7 +1095,7 @@
       ],
       "fractional_index": "8180",
       "id": "20658@1",
-      "index": 1,
+      "index": 2,
       "meta": {
        "Kind": {
         "__tag": "group",
@@ -1095,7 +1130,7 @@
       ],
       "fractional_index": "8280",
       "id": "28942@1",
-      "index": 2,
+      "index": 3,
       "meta": {
        "Kind": {
         "__tag": "group",
