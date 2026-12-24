@@ -131,6 +131,9 @@ try {
                 & git -C $repo merge -q --ff-only "origin/$branch"
             } else {
                 & git -C $repo merge -q -s ours --no-commit "origin/$branch"
+                # 'ours' keeps this PC's whole tree; only workspace/ is decided by this PC's export below.
+                # Scripts and README come from GitHub, or a script update would be undone by this merge.
+                if ($LASTEXITCODE -eq 0) { & git -C $repo checkout "origin/$branch" -- . ':(exclude)workspace' }
             }
             if ($LASTEXITCODE -ne 0) { Log 'Git 합치기 실패'; exit 1 }
             $sample = ($got | Select-Object -First 3) -join ', '
