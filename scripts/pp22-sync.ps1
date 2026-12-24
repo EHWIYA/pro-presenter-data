@@ -3,8 +3,9 @@
 #   1. export this PC's edits and commit them (only when shared content changed)
 #   2. fetch GitHub; if another PC pushed edits, merge them into this PC's database
 #   3. push
-# Media files (videos/images) go through the church media hub instead of GitHub (pp22-media.ps1):
-#   new files up to the hub before the commit is pushed, new files down before other PCs' edits are merged.
+# Media files (videos/images/audio) go through the church media hub instead of GitHub (pp22-media.ps1):
+#   the latest add/change/delete on any PC spreads to the hub and every PC, before the commit is pushed and right
+#   after other PCs' edits are merged.
 # config.json (in %LOCALAPPDATA%\pp22-sync): { "push": true|false, "pull": true|false, "media": true|false (default true) }
 param([switch]$NoPush, [switch]$JustClosed)   # -JustClosed: started by pp22-watch the moment the ProPresenter window closed
 $ErrorActionPreference = 'Continue'
@@ -73,12 +74,12 @@ try {
         if ($LASTEXITCODE -ne 0 -or -not $ws -or -not (Test-Path -LiteralPath $ws)) { Log '미디어: 작업공간을 못 찾아 건너뜀'; $ws = $null }
     }
     if ($ws) {
-        # files first, so other PCs never get a slide before its media. The hub is only contacted when needed:
-        # upload when this PC's media changed; full download check at logon / every 30 minutes (new media that comes
-        # with other PCs' commits is fetched right after merging them, below).
+        # files first, so other PCs never get a slide before its media. Each run reads the hub's small change log; the
+        # hub is listed in full only when this PC's media or the change log changed, at logon and every 30 minutes
+        # (and right after merging other PCs' commits, below).
         $fullFile = Join-Path $state 'media-full-check'
         $fullDue = -not (Test-Path $fullFile) -or ((Get-Date) - (Get-Item $fullFile).LastWriteTime).TotalMinutes -ge 30
-        $mediaOk = Sync-Media $ws $doPush ($doPull -and $fullDue) (Join-Path $state ('media-check-{0:yyyyMMdd}' -f (Get-Date))) $state (-not $fullDue)
+        $mediaOk = Sync-Media $ws $doPush $doPull $fullDue $state (Join-Path $state ('media-daily-{0:yyyyMMdd}' -f (Get-Date)))
         if ($fullDue -and $mediaOk -and $script:hubOk) { New-Item -ItemType File -Force $fullFile | Out-Null; (Get-Item $fullFile).LastWriteTime = Get-Date }
     }
 
@@ -117,7 +118,7 @@ try {
             $imp = & $py (Join-Path $PSScriptRoot 'pp22_import.py') --repo $repo --remote "origin/$branch" --backup-dir (Join-Path $state 'db-backup')
             if ($LASTEXITCODE -ne 0) { Log "받아 넣기 실패 (code $LASTEXITCODE) - ProPresenter 자료는 바뀌지 않음"; exit 1 }
             Log "받아 넣기 결과 $imp"
-            if ($ws) { [void](Sync-Media $ws $false $true '' $state) }   # media the other PC uploaded just before pushing
+            if ($ws) { [void](Sync-Media $ws $doPush $true $true $state '') }   # media the other PC changed just before pushing
             $r = $imp | ConvertFrom-Json
             $got = @(@($r.merged.items) + @($r.inserted.items) + @($r.deleted.items) | Where-Object { $_ })
             $ahead = [int](& git -C $repo rev-list --count "origin/$branch..HEAD")
