@@ -2,9 +2,273 @@
  "children": [
   {
    "children": [],
-   "fractional_index": "7D80",
-   "id": "747@4817567816591138596",
+   "fractional_index": "80",
+   "id": "26@17194082114232545423",
    "index": 0,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/00_그림자 bgm.MP3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\00_그림자 bgm.MP3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 144.2742919,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 144.2742919,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "F5E3A798-7DAE-4F51-96DB-461AD48F5E90",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "69AD8949-DBFD-4395-853E-E92368483077"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "D7818E7F-3AF0-452A-BC2C-E0ACC278E64F"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "00_그림자 bgm.MP3",
+        "uuid": "152EDC61-AAB7-4C3F-8180-CAFF9E9FC79D"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "152EDC61-AAB7-4C3F-8180-CAFF9E9FC79D"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "817E80",
+   "id": "367@17194082114232545423",
+   "index": 1,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/00_평상시 BGM(종소리O).MP3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\00_평상시 BGM(종소리O).MP3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 133.093872,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 133.093872,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "8C1F766A-286A-432C-8CDE-7E88B340ED01",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "17612D2C-9811-47D4-97CF-D92DA30344F1"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "7F237B4B-683C-4260-B932-547F0E0ABE32"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "00_평상시 BGM(종소리O).MP3",
+        "uuid": "C69801F3-4E01-4A5C-A074-F86AC4E09186"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "C69801F3-4E01-4A5C-A074-F86AC4E09186"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "817F80",
+   "id": "281@17194082114232545423",
+   "index": 2,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -65,13 +329,13 @@
                    "RelativeFilePath": {
                     "__tag": "local",
                     "local": {
-                     "path": "Media/Assets/성탄발표회/10_드림유스/01_가게 종소리.MP3",
+                     "path": "Media/Assets/성탄발표회/10_드림유스/01_가게문 종소리_01.MP3",
                      "root": 10
                     }
                    },
                    "Storage": {
                     "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\LEEHWI\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\01_가게 종소리.MP3"
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\01_가게문 종소리_01.MP3"
                    },
                    "platform": 2
                   }
@@ -79,12 +343,12 @@
                 }
                },
                "transport": {
-                "end_point": 4.7804083,
+                "end_point": 3.6048979,
                 "fade_in_duration": 0.0,
                 "fade_out_duration": 0.0,
                 "in_point": 0.0,
                 "loop_time": 0.0,
-                "out_point": 4.7804083,
+                "out_point": 3.6048979,
                 "play_rate": 1.0,
                 "playback_behavior": 0,
                 "retrigger": 3,
@@ -92,10 +356,10 @@
                }
               }
              },
-             "asset_id": "C7AFDD89-2C1C-4A0D-8533-D3B22BB3D5EB",
+             "asset_id": "A76446F3-1312-4113-8715-30707E68630D",
              "identity_schema_version": "1",
              "metadata": {},
-             "uuid": "1179D5A6-93D9-4CDA-89AB-41418A1213A6"
+             "uuid": "23F59BFF-326D-40D5-9557-9B0B89DBB768"
             },
             "layer_type": 0,
             "markers": []
@@ -109,7 +373,7 @@
            "text": ""
           },
           "type": 2,
-          "uuid": "C29C2CD5-0E29-494D-89E8-C900DA6CBC12"
+          "uuid": "3032D763-6D85-41D1-BB8F-836282BF20C3"
          }
         ],
         "completion_action_type": 0,
@@ -121,22 +385,286 @@
          "code": 0
         },
         "isEnabled": true,
-        "name": "01_가게 종소리.MP3",
-        "uuid": "BCE843A3-7FEB-46BC-BAF8-9A7A63A96F55"
+        "name": "01_가게문 종소리_01.MP3",
+        "uuid": "15AE9B36-7E5C-4714-ACDD-AD41078F9403"
        }
       },
       "is_hidden": false
      }
     },
-    "uuid": "BCE843A3-7FEB-46BC-BAF8-9A7A63A96F55"
+    "uuid": "15AE9B36-7E5C-4714-ACDD-AD41078F9403"
    },
    "parent": "0@17194082114232545423"
   },
   {
    "children": [],
-   "fractional_index": "7D817F80",
-   "id": "1176@4817567816591138596",
-   "index": 1,
+   "fractional_index": "8180",
+   "id": "111@17194082114232545423",
+   "index": 3,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/02_01_진우 시청자 오를 때.MP3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\02_01_진우 시청자 오를 때.MP3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 85.5510177,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 85.5510177,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "E3658EE1-F6E0-4768-9A24-BC8CA7981FFA",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "62CFD82B-6E32-44A5-82F1-0E721D080994"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "EEE09A2D-D35B-4066-8072-D82FADB38538"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "02_01_진우 시청자 오를 때.MP3",
+        "uuid": "C8DABAEE-A594-4357-B009-47C81BD68B72"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "C8DABAEE-A594-4357-B009-47C81BD68B72"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "818180",
+   "id": "538@17194082114232545423",
+   "index": 4,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/02_02_진우 시청자 빠질 때.MP3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\02_02_진우 시청자 빠질 때.MP3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 22.4391841,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 22.4391841,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "E8F9C3BC-B070-4DA6-BDC7-7554E5B5BCE5",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "1E69B67D-8FEC-41EC-A16C-E1D54A89F94E"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "0DC9ADFA-DD1D-4360-B6BA-B80B9C63291B"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "02_02_진우 시청자 빠질 때.MP3",
+        "uuid": "C8943B36-8BCF-4913-B9FA-7899B6BAC0D6"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "C8943B36-8BCF-4913-B9FA-7899B6BAC0D6"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "8280",
+   "id": "196@17194082114232545423",
+   "index": 5,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -203,7 +731,7 @@
                    },
                    "Storage": {
                     "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\LEEHWI\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\02_평상시 BGM.MP3"
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\02_평상시 BGM.MP3"
                    },
                    "platform": 2
                   }
@@ -227,7 +755,7 @@
              "asset_id": "A0135F27-E7AC-4346-8876-ED90B9A3F307",
              "identity_schema_version": "1",
              "metadata": {},
-             "uuid": "4A14A255-7AE2-4CBB-BA74-CC6D59CA50D9"
+             "uuid": "08CA4364-BEE5-468B-B9E7-B8F57BFD5510"
             },
             "layer_type": 0,
             "markers": []
@@ -241,7 +769,7 @@
            "text": ""
           },
           "type": 2,
-          "uuid": "65BE34FB-B6A3-4F0D-B2B5-BFA7B5F23ABB"
+          "uuid": "2F4819FD-6106-413A-A6F4-BFF2FDA86D81"
          }
         ],
         "completion_action_type": 0,
@@ -254,548 +782,20 @@
         },
         "isEnabled": true,
         "name": "02_평상시 BGM.MP3",
-        "uuid": "D746E953-1004-4D96-95A8-DC0E6E575900"
+        "uuid": "DE3F27D4-3285-4BA7-9B12-A725C25CE7DE"
        }
       },
       "is_hidden": false
      }
     },
-    "uuid": "D746E953-1004-4D96-95A8-DC0E6E575900"
+    "uuid": "DE3F27D4-3285-4BA7-9B12-A725C25CE7DE"
    },
    "parent": "0@17194082114232545423"
   },
   {
    "children": [],
-   "fractional_index": "7D8180",
-   "id": "833@4817567816591138596",
-   "index": 2,
-   "meta": {
-    "Kind": {
-     "__tag": "item",
-     "item": {
-      "ItemType": {
-       "__tag": "cue",
-       "cue": {
-        "actions": [
-         {
-          "ActionTypeData": {
-           "__tag": "media",
-           "media": {
-            "MediaType": {
-             "__tag": "audio",
-             "audio": {
-              "audio_type": 0
-             }
-            },
-            "element": {
-             "TypeProperties": {
-              "__tag": "audio",
-              "audio": {
-               "audio": {
-                "audio_channels": [
-                 {
-                  "index": 0,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 0
-                   }
-                  ],
-                  "volume": 0.0
-                 },
-                 {
-                  "index": 1,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 1
-                   }
-                  ],
-                  "volume": 0.0
-                 }
-                ],
-                "volume": 1.0
-               },
-               "file": {
-                "remote_properties": {
-                 "procontent": {}
-                }
-               },
-               "source": {
-                "SourceType": {
-                 "__tag": "file",
-                 "file": {
-                  "url": {
-                   "RelativeFilePath": {
-                    "__tag": "local",
-                    "local": {
-                     "path": "Media/Assets/성탄발표회/10_드림유스/03_진우 BGM.MP3",
-                     "root": 10
-                    }
-                   },
-                   "Storage": {
-                    "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\LEEHWI\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\03_진우 BGM.MP3"
-                   },
-                   "platform": 2
-                  }
-                 }
-                }
-               },
-               "transport": {
-                "end_point": 30.0408172,
-                "fade_in_duration": 0.0,
-                "fade_out_duration": 0.0,
-                "in_point": 0.0,
-                "loop_time": 0.0,
-                "out_point": 30.0408172,
-                "play_rate": 1.0,
-                "playback_behavior": 0,
-                "retrigger": 3,
-                "times_to_loop": 1
-               }
-              }
-             },
-             "asset_id": "60ABD707-F0E6-4D12-B937-DAE4D9D65BB7",
-             "identity_schema_version": "1",
-             "metadata": {},
-             "uuid": "6EDDAE60-4942-493E-96E1-903D8E85911E"
-            },
-            "layer_type": 0,
-            "markers": []
-           }
-          },
-          "delay_time": 0.0,
-          "duration": 0.0,
-          "isEnabled": true,
-          "label": {
-           "color": null,
-           "text": ""
-          },
-          "type": 2,
-          "uuid": "1FDCEEB8-0406-414C-BFDF-198C5F594D07"
-         }
-        ],
-        "completion_action_type": 0,
-        "completion_action_uuid": null,
-        "completion_target_type": 1,
-        "completion_target_uuid": null,
-        "completion_time": 0.0,
-        "hot_key": {
-         "code": 0
-        },
-        "isEnabled": true,
-        "name": "03_진우 BGM.MP3",
-        "uuid": "9B5CE95A-45D2-454B-B18D-FB9CB013CE35"
-       }
-      },
-      "is_hidden": false
-     }
-    },
-    "uuid": "9B5CE95A-45D2-454B-B18D-FB9CB013CE35"
-   },
-   "parent": "0@17194082114232545423"
-  },
-  {
-   "children": [],
-   "fractional_index": "7E80",
-   "id": "661@4817567816591138596",
-   "index": 3,
-   "meta": {
-    "Kind": {
-     "__tag": "item",
-     "item": {
-      "ItemType": {
-       "__tag": "cue",
-       "cue": {
-        "actions": [
-         {
-          "ActionTypeData": {
-           "__tag": "media",
-           "media": {
-            "MediaType": {
-             "__tag": "audio",
-             "audio": {
-              "audio_type": 0
-             }
-            },
-            "element": {
-             "TypeProperties": {
-              "__tag": "audio",
-              "audio": {
-               "audio": {
-                "audio_channels": [
-                 {
-                  "index": 0,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 0
-                   }
-                  ],
-                  "volume": 0.0
-                 },
-                 {
-                  "index": 1,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 1
-                   }
-                  ],
-                  "volume": 0.0
-                 }
-                ],
-                "volume": 1.0
-               },
-               "file": {
-                "remote_properties": {
-                 "procontent": {}
-                }
-               },
-               "source": {
-                "SourceType": {
-                 "__tag": "file",
-                 "file": {
-                  "url": {
-                   "RelativeFilePath": {
-                    "__tag": "local",
-                    "local": {
-                     "path": "Media/Assets/성탄발표회/10_드림유스/04_은진 BGM.MP3",
-                     "root": 10
-                    }
-                   },
-                   "Storage": {
-                    "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\LEEHWI\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\04_은진 BGM.MP3"
-                   },
-                   "platform": 2
-                  }
-                 }
-                }
-               },
-               "transport": {
-                "end_point": 30.0408172,
-                "fade_in_duration": 0.0,
-                "fade_out_duration": 0.0,
-                "in_point": 0.0,
-                "loop_time": 0.0,
-                "out_point": 30.0408172,
-                "play_rate": 1.0,
-                "playback_behavior": 0,
-                "retrigger": 3,
-                "times_to_loop": 1
-               }
-              }
-             },
-             "asset_id": "69752B90-F200-4B03-9030-3ECF1F66FB97",
-             "identity_schema_version": "1",
-             "metadata": {},
-             "uuid": "21B11250-62F9-43D5-B7D8-66BD336E7B84"
-            },
-            "layer_type": 0,
-            "markers": []
-           }
-          },
-          "delay_time": 0.0,
-          "duration": 0.0,
-          "isEnabled": true,
-          "label": {
-           "color": null,
-           "text": ""
-          },
-          "type": 2,
-          "uuid": "658BC200-9CFA-4691-88C8-2CCE5C7C3B3C"
-         }
-        ],
-        "completion_action_type": 0,
-        "completion_action_uuid": null,
-        "completion_target_type": 1,
-        "completion_target_uuid": null,
-        "completion_time": 0.0,
-        "hot_key": {
-         "code": 0
-        },
-        "isEnabled": true,
-        "name": "04_은진 BGM.MP3",
-        "uuid": "EAE1411F-41B9-4B12-AD1E-2B747DA9C085"
-       }
-      },
-      "is_hidden": false
-     }
-    },
-    "uuid": "EAE1411F-41B9-4B12-AD1E-2B747DA9C085"
-   },
-   "parent": "0@17194082114232545423"
-  },
-  {
-   "children": [],
-   "fractional_index": "7E8180",
-   "id": "575@4817567816591138596",
-   "index": 4,
-   "meta": {
-    "Kind": {
-     "__tag": "item",
-     "item": {
-      "ItemType": {
-       "__tag": "cue",
-       "cue": {
-        "actions": [
-         {
-          "ActionTypeData": {
-           "__tag": "media",
-           "media": {
-            "MediaType": {
-             "__tag": "audio",
-             "audio": {
-              "audio_type": 0
-             }
-            },
-            "element": {
-             "TypeProperties": {
-              "__tag": "audio",
-              "audio": {
-               "audio": {
-                "audio_channels": [
-                 {
-                  "index": 0,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 0
-                   }
-                  ],
-                  "volume": 0.0
-                 },
-                 {
-                  "index": 1,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 1
-                   }
-                  ],
-                  "volume": 0.0
-                 }
-                ],
-                "volume": 1.0
-               },
-               "file": {
-                "remote_properties": {
-                 "procontent": {}
-                }
-               },
-               "source": {
-                "SourceType": {
-                 "__tag": "file",
-                 "file": {
-                  "url": {
-                   "RelativeFilePath": {
-                    "__tag": "local",
-                    "local": {
-                     "path": "Media/Assets/성탄발표회/10_드림유스/05_사랑 BGM.MP3",
-                     "root": 10
-                    }
-                   },
-                   "Storage": {
-                    "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\LEEHWI\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\05_사랑 BGM.MP3"
-                   },
-                   "platform": 2
-                  }
-                 }
-                }
-               },
-               "transport": {
-                "end_point": 30.0930614,
-                "fade_in_duration": 0.0,
-                "fade_out_duration": 0.0,
-                "in_point": 0.0,
-                "loop_time": 0.0,
-                "out_point": 30.0930614,
-                "play_rate": 1.0,
-                "playback_behavior": 0,
-                "retrigger": 3,
-                "times_to_loop": 1
-               }
-              }
-             },
-             "asset_id": "E0CE34B1-F0F5-408B-BB2E-BF07E27DFB86",
-             "identity_schema_version": "1",
-             "metadata": {},
-             "uuid": "31873FFC-73CA-4F4C-8494-AD3A4CF979BF"
-            },
-            "layer_type": 0,
-            "markers": []
-           }
-          },
-          "delay_time": 0.0,
-          "duration": 0.0,
-          "isEnabled": true,
-          "label": {
-           "color": null,
-           "text": ""
-          },
-          "type": 2,
-          "uuid": "F8589E49-B5CE-451E-BECE-A05EB11F0A0F"
-         }
-        ],
-        "completion_action_type": 0,
-        "completion_action_uuid": null,
-        "completion_target_type": 1,
-        "completion_target_uuid": null,
-        "completion_time": 0.0,
-        "hot_key": {
-         "code": 0
-        },
-        "isEnabled": true,
-        "name": "05_사랑 BGM.MP3",
-        "uuid": "3F0CFD29-2C31-4691-BA4F-C78099779C56"
-       }
-      },
-      "is_hidden": false
-     }
-    },
-    "uuid": "3F0CFD29-2C31-4691-BA4F-C78099779C56"
-   },
-   "parent": "0@17194082114232545423"
-  },
-  {
-   "children": [],
-   "fractional_index": "7F80",
-   "id": "489@4817567816591138596",
-   "index": 5,
-   "meta": {
-    "Kind": {
-     "__tag": "item",
-     "item": {
-      "ItemType": {
-       "__tag": "cue",
-       "cue": {
-        "actions": [
-         {
-          "ActionTypeData": {
-           "__tag": "media",
-           "media": {
-            "MediaType": {
-             "__tag": "audio",
-             "audio": {
-              "audio_type": 0
-             }
-            },
-            "element": {
-             "TypeProperties": {
-              "__tag": "audio",
-              "audio": {
-               "audio": {
-                "audio_channels": [
-                 {
-                  "index": 0,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 0
-                   }
-                  ],
-                  "volume": 0.0
-                 },
-                 {
-                  "index": 1,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 1
-                   }
-                  ],
-                  "volume": 0.0
-                 }
-                ],
-                "volume": 1.0
-               },
-               "file": {
-                "remote_properties": {
-                 "procontent": {}
-                }
-               },
-               "source": {
-                "SourceType": {
-                 "__tag": "file",
-                 "file": {
-                  "url": {
-                   "RelativeFilePath": {
-                    "__tag": "local",
-                    "local": {
-                     "path": "Media/Assets/성탄발표회/10_드림유스/05_02_사랑 이별할 때 BGM.MP3",
-                     "root": 10
-                    }
-                   },
-                   "Storage": {
-                    "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\LEEHWI\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\05_02_사랑 이별할 때 BGM.MP3"
-                   },
-                   "platform": 2
-                  }
-                 }
-                }
-               },
-               "transport": {
-                "end_point": 30.0930614,
-                "fade_in_duration": 0.0,
-                "fade_out_duration": 0.0,
-                "in_point": 0.0,
-                "loop_time": 0.0,
-                "out_point": 30.0930614,
-                "play_rate": 1.0,
-                "playback_behavior": 0,
-                "retrigger": 3,
-                "times_to_loop": 1
-               }
-              }
-             },
-             "asset_id": "CB547452-043F-4FCB-A6EF-1C1570AA8A49",
-             "identity_schema_version": "1",
-             "metadata": {},
-             "uuid": "029D1318-554E-48D7-A0CB-44B7A1E60378"
-            },
-            "layer_type": 0,
-            "markers": []
-           }
-          },
-          "delay_time": 0.0,
-          "duration": 0.0,
-          "isEnabled": true,
-          "label": {
-           "color": null,
-           "text": ""
-          },
-          "type": 2,
-          "uuid": "6D19A429-9270-44D7-A02B-EC6E286384AD"
-         }
-        ],
-        "completion_action_type": 0,
-        "completion_action_uuid": null,
-        "completion_target_type": 1,
-        "completion_target_uuid": null,
-        "completion_time": 0.0,
-        "hot_key": {
-         "code": 0
-        },
-        "isEnabled": true,
-        "name": "05_02_사랑 이별할 때 BGM.MP3",
-        "uuid": "0081B4F4-D8DC-4745-9979-50D218A15A2D"
-       }
-      },
-      "is_hidden": false
-     }
-    },
-    "uuid": "0081B4F4-D8DC-4745-9979-50D218A15A2D"
-   },
-   "parent": "0@17194082114232545423"
-  },
-  {
-   "children": [],
-   "fractional_index": "7F818180",
-   "id": "1005@4817567816591138596",
+   "fractional_index": "82817F80",
+   "id": "1223@17194082114232545423",
    "index": 6,
    "meta": {
     "Kind": {
@@ -857,13 +857,13 @@
                    "RelativeFilePath": {
                     "__tag": "local",
                     "local": {
-                     "path": "Media/Assets/성탄발표회/10_드림유스/06_찬미(주인공) BGM.MP3",
+                     "path": "Media/Assets/성탄발표회/10_드림유스/03_01_유리 선물상자 열었을 때.MP3",
                      "root": 10
                     }
                    },
                    "Storage": {
                     "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\LEEHWI\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\06_찬미(주인공) BGM.MP3"
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\03_01_유리 선물상자 열었을 때.MP3"
                    },
                    "platform": 2
                   }
@@ -871,12 +871,12 @@
                 }
                },
                "transport": {
-                "end_point": 60.1861228,
+                "end_point": 747.9118652,
                 "fade_in_duration": 0.0,
                 "fade_out_duration": 0.0,
                 "in_point": 0.0,
                 "loop_time": 0.0,
-                "out_point": 60.1861228,
+                "out_point": 747.9118652,
                 "play_rate": 1.0,
                 "playback_behavior": 0,
                 "retrigger": 3,
@@ -884,10 +884,10 @@
                }
               }
              },
-             "asset_id": "ED347AE3-7C7F-40CB-AC7C-2E238E5B3E25",
+             "asset_id": "BDA9E6BC-B6E4-48C7-ACCA-C73B81D49395",
              "identity_schema_version": "1",
              "metadata": {},
-             "uuid": "B825361F-4679-4BF3-AD43-C1AA64636E4B"
+             "uuid": "4971B6DA-2B61-465F-BF32-EDB36C92178B"
             },
             "layer_type": 0,
             "markers": []
@@ -901,7 +901,7 @@
            "text": ""
           },
           "type": 2,
-          "uuid": "B1E88E8C-D494-440A-AB76-239DA5423760"
+          "uuid": "B40ED076-EF6C-4201-AC22-38DD77B30637"
          }
         ],
         "completion_action_type": 0,
@@ -913,21 +913,21 @@
          "code": 0
         },
         "isEnabled": true,
-        "name": "06_찬미(주인공) BGM.MP3",
-        "uuid": "76F39157-9331-4E7E-94C3-C998EB98EB08"
+        "name": "03_01_유리 선물상자 열었을 때.MP3",
+        "uuid": "1F60869A-80D0-4688-9754-A97CF10057BA"
        }
       },
       "is_hidden": false
      }
     },
-    "uuid": "76F39157-9331-4E7E-94C3-C998EB98EB08"
+    "uuid": "1F60869A-80D0-4688-9754-A97CF10057BA"
    },
    "parent": "0@17194082114232545423"
   },
   {
    "children": [],
-   "fractional_index": "7F8280",
-   "id": "919@4817567816591138596",
+   "fractional_index": "828180",
+   "id": "624@17194082114232545423",
    "index": 7,
    "meta": {
     "Kind": {
@@ -989,13 +989,13 @@
                    "RelativeFilePath": {
                     "__tag": "local",
                     "local": {
-                     "path": "Media/Assets/성탄발표회/10_드림유스/07_스산한 BGM.MP3",
+                     "path": "Media/Assets/성탄발표회/10_드림유스/03_02_유리 하락장일 때.MP3",
                      "root": 10
                     }
                    },
                    "Storage": {
                     "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\LEEHWI\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\07_스산한 BGM.MP3"
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\03_02_유리 하락장일 때.MP3"
                    },
                    "platform": 2
                   }
@@ -1003,12 +1003,12 @@
                 }
                },
                "transport": {
-                "end_point": 60.1599998,
+                "end_point": 189.8318328,
                 "fade_in_duration": 0.0,
                 "fade_out_duration": 0.0,
                 "in_point": 0.0,
                 "loop_time": 0.0,
-                "out_point": 60.1599998,
+                "out_point": 189.8318328,
                 "play_rate": 1.0,
                 "playback_behavior": 0,
                 "retrigger": 3,
@@ -1016,10 +1016,10 @@
                }
               }
              },
-             "asset_id": "F5C597A2-014F-4E34-AAFA-A75C568EDEC3",
+             "asset_id": "69D785DB-7897-4E7A-97A9-BEC0035A78D7",
              "identity_schema_version": "1",
              "metadata": {},
-             "uuid": "22139523-0EBA-4551-94FB-A79F6731F4AE"
+             "uuid": "44F47FFB-E6E0-4C0A-8AAF-514BFDDF30FA"
             },
             "layer_type": 0,
             "markers": []
@@ -1033,7 +1033,7 @@
            "text": ""
           },
           "type": 2,
-          "uuid": "41FA052B-C81E-4582-9D41-7C02F7B6A8F3"
+          "uuid": "CE3FD7BF-D98B-47B1-8FE9-F8B3222A6E1E"
          }
         ],
         "completion_action_type": 0,
@@ -1045,21 +1045,21 @@
          "code": 0
         },
         "isEnabled": true,
-        "name": "07_스산한 BGM.MP3",
-        "uuid": "F2D2C71A-E1C9-48A2-9572-1BD465F0F1F0"
+        "name": "03_02_유리 하락장일 때.MP3",
+        "uuid": "7CD93CA4-E5A6-478A-A554-2540D8F9A1AB"
        }
       },
       "is_hidden": false
      }
     },
-    "uuid": "F2D2C71A-E1C9-48A2-9572-1BD465F0F1F0"
+    "uuid": "7CD93CA4-E5A6-478A-A554-2540D8F9A1AB"
    },
    "parent": "0@17194082114232545423"
   },
   {
    "children": [],
-   "fractional_index": "80",
-   "id": "404@4817567816591138596",
+   "fractional_index": "8380",
+   "id": "453@17194082114232545423",
    "index": 8,
    "meta": {
     "Kind": {
@@ -1121,13 +1121,13 @@
                    "RelativeFilePath": {
                     "__tag": "local",
                     "local": {
-                     "path": "Media/Assets/성탄발표회/10_드림유스/08_예수님 BGM.MP3",
+                     "path": "Media/Assets/성탄발표회/10_드림유스/04_01_은진 선물상자 열었을 때.MP3",
                      "root": 10
                     }
                    },
                    "Storage": {
                     "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\LEEHWI\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\08_예수님 BGM.MP3"
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\04_01_은진 선물상자 열었을 때.MP3"
                    },
                    "platform": 2
                   }
@@ -1135,12 +1135,12 @@
                 }
                },
                "transport": {
-                "end_point": 60.1077537,
+                "end_point": 65.5150985,
                 "fade_in_duration": 0.0,
                 "fade_out_duration": 0.0,
                 "in_point": 0.0,
                 "loop_time": 0.0,
-                "out_point": 60.1077537,
+                "out_point": 65.5150985,
                 "play_rate": 1.0,
                 "playback_behavior": 0,
                 "retrigger": 3,
@@ -1148,10 +1148,10 @@
                }
               }
              },
-             "asset_id": "FA6D7934-A51B-44B7-B5BB-E914FA90B1BD",
+             "asset_id": "C42C4DC7-27B2-49CC-AD97-739028B9E398",
              "identity_schema_version": "1",
              "metadata": {},
-             "uuid": "8761E059-4C33-43BC-A6C9-BB788F163921"
+             "uuid": "557D2536-E094-4E15-BD29-CAF3228A753D"
             },
             "layer_type": 0,
             "markers": []
@@ -1165,7 +1165,7 @@
            "text": ""
           },
           "type": 2,
-          "uuid": "6A037922-2D0A-4EE2-B99D-9F1698A75721"
+          "uuid": "297EAFB0-739D-4FB9-B47D-DF3E2A8892F5"
          }
         ],
         "completion_action_type": 0,
@@ -1177,21 +1177,21 @@
          "code": 0
         },
         "isEnabled": true,
-        "name": "08_예수님 BGM.MP3",
-        "uuid": "3E59D67E-CC67-40A0-ADA6-C979F41CB08D"
+        "name": "04_01_은진 선물상자 열었을 때.MP3",
+        "uuid": "0C49AECF-FEC8-47FE-83D8-EAD5B50A3135"
        }
       },
       "is_hidden": false
      }
     },
-    "uuid": "3E59D67E-CC67-40A0-ADA6-C979F41CB08D"
+    "uuid": "0C49AECF-FEC8-47FE-83D8-EAD5B50A3135"
    },
    "parent": "0@17194082114232545423"
   },
   {
    "children": [],
-   "fractional_index": "8180",
-   "id": "1091@4817567816591138596",
+   "fractional_index": "838180",
+   "id": "795@17194082114232545423",
    "index": 9,
    "meta": {
     "Kind": {
@@ -1253,13 +1253,13 @@
                    "RelativeFilePath": {
                     "__tag": "local",
                     "local": {
-                     "path": "Media/Assets/성탄발표회/10_드림유스/09_커튼콜.mp3",
+                     "path": "Media/Assets/성탄발표회/10_드림유스/05_01_사랑 선물상자 열었을 때.MP3",
                      "root": 10
                     }
                    },
                    "Storage": {
                     "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\LEEHWI\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\09_커튼콜.mp3"
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\05_01_사랑 선물상자 열었을 때.MP3"
                    },
                    "platform": 2
                   }
@@ -1267,12 +1267,12 @@
                 }
                },
                "transport": {
-                "end_point": 131.8583831,
+                "end_point": 210.0506134,
                 "fade_in_duration": 0.0,
                 "fade_out_duration": 0.0,
                 "in_point": 0.0,
                 "loop_time": 0.0,
-                "out_point": 131.8583831,
+                "out_point": 210.0506134,
                 "play_rate": 1.0,
                 "playback_behavior": 0,
                 "retrigger": 3,
@@ -1280,10 +1280,10 @@
                }
               }
              },
-             "asset_id": "5F8BD8D9-DE87-42DD-8BF3-C00A534D281C",
+             "asset_id": "47834911-0DC3-4794-A6EA-2015D96D630B",
              "identity_schema_version": "1",
              "metadata": {},
-             "uuid": "D4BF2E30-8D92-4D6F-B3FA-791CDD4F5AF1"
+             "uuid": "7A9EACB4-3B64-4863-9978-339A9748E76F"
             },
             "layer_type": 0,
             "markers": []
@@ -1297,7 +1297,7 @@
            "text": ""
           },
           "type": 2,
-          "uuid": "06C34D88-2F92-4B35-8C5E-8757A855537C"
+          "uuid": "E8B06BC3-88EE-4BAE-9DF8-1DAA668456F0"
          }
         ],
         "completion_action_type": 0,
@@ -1309,14 +1309,806 @@
          "code": 0
         },
         "isEnabled": true,
-        "name": "09_커튼콜.mp3",
-        "uuid": "88B1021D-368C-4B70-AFE2-E75B6084A9F0"
+        "name": "05_01_사랑 선물상자 열었을 때.MP3",
+        "uuid": "27569D83-22DC-4B0C-BA1A-0BBE6B3669A6"
        }
       },
       "is_hidden": false
      }
     },
-    "uuid": "88B1021D-368C-4B70-AFE2-E75B6084A9F0"
+    "uuid": "27569D83-22DC-4B0C-BA1A-0BBE6B3669A6"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "8480",
+   "id": "710@17194082114232545423",
+   "index": 10,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/05_02_사랑 이별할 때.MP3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\05_02_사랑 이별할 때.MP3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 142.9681701,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 142.9681701,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "E38EA968-EF05-4689-A2EB-E9B0334B9F70",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "3691E06B-9321-49AD-9FE2-F057B78CE4A7"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "4B8F89BF-D82A-41B0-9026-DC6B39865636"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "05_02_사랑 이별할 때.MP3",
+        "uuid": "18C4DA34-7D26-41FB-BDCB-496722D5A135"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "18C4DA34-7D26-41FB-BDCB-496722D5A135"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "8580",
+   "id": "881@17194082114232545423",
+   "index": 11,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/06_찬미 선물상자 열었을 때.MP3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\06_찬미 선물상자 열었을 때.MP3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 183.5363311,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 183.5363311,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "DD993F40-98BF-468C-AE48-2B23D7913987",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "403787DF-4C0E-4B25-9321-11E0A9F35648"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "35DC26A3-7A0F-469B-8576-71662460A555"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "06_찬미 선물상자 열었을 때.MP3",
+        "uuid": "25E0338C-C5F7-4B23-8558-21097A89841A"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "25E0338C-C5F7-4B23-8558-21097A89841A"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "858180",
+   "id": "1051@17194082114232545423",
+   "index": 12,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/07_어둠세상.MP3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\07_어둠세상.MP3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 181.2897949,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 181.2897949,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "51CA55D1-4F88-4830-A46E-A0F97EBA18AD",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "8EB6A772-CBE1-4147-9BF5-C6B9074D7B90"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "ABE5C1BB-9169-47D7-A588-9C29ABD862F1"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "07_어둠세상.MP3",
+        "uuid": "2D951CBC-56B0-4E76-B721-BEA4ADE18934"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "2D951CBC-56B0-4E76-B721-BEA4ADE18934"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "858280",
+   "id": "1137@17194082114232545423",
+   "index": 13,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/08_01_예수님 등장 했을 때.MP3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\08_01_예수님 등장 했을 때.MP3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 234.5012207,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 234.5012207,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "171F51BA-FF5E-4A2C-95EF-BDAAC07AD3BD",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "D7C0DC01-CEFF-4A0A-A600-9BD4AA4D5CA8"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "569EBD77-D80E-4D35-AC8D-99F7D5EC9D19"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "08_01_예수님 등장 했을 때.MP3",
+        "uuid": "0E05C7E7-E136-4B2F-BF54-351F5FCEF914"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "0E05C7E7-E136-4B2F-BF54-351F5FCEF914"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "8680",
+   "id": "966@17194082114232545423",
+   "index": 14,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 1
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/08_02_예수님 빛 발사 효과음.WAV",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\08_02_예수님 빛 발사 효과음.WAV"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 2.3684353,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 2.3684353,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "534BC364-90E5-480F-9706-FF4B631D7132",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "C3AC6DDF-0E03-4EB4-BF1F-627E6DAD5A1D"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "F847013A-3C2E-49FF-BCC3-E974E2C9518B"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "08_02_예수님 빛 발사 효과음.WAV",
+        "uuid": "9CB2CD92-89E6-4643-BAEE-2A84449FD0EF"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "9CB2CD92-89E6-4643-BAEE-2A84449FD0EF"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "8780",
+   "id": "1309@17194082114232545423",
+   "index": 15,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/09_예수님 영접.MP3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\09_예수님 영접.MP3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 325.1983642,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 325.1983642,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "A550F8CF-FFCD-4CA8-9EB5-8CDFC98C2379",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "8AE318B0-3A50-4A3F-9B9B-DF93B8FBDAD7"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "F57F65B6-C097-41B7-9200-5BA0CC1DFC21"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "09_예수님 영접.MP3",
+        "uuid": "4922246B-551F-49AF-9FA1-3229AC596C18"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "4922246B-551F-49AF-9FA1-3229AC596C18"
    },
    "parent": "0@17194082114232545423"
   }
