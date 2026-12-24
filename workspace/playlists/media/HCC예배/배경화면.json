@@ -439,6 +439,119 @@
     "uuid": "806EA234-B3A8-4588-BE3B-82CC45B25333"
    },
    "parent": "13622@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "8380",
+   "id": "2049@2682314406056917407",
+   "index": 3,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {}
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "right": 0.0
+                },
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 1298.0,
+                 "width": 2324.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": null
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/배경이미지/성탄감사예배.png",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\봉담중앙 방송실\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\배경이미지\\성탄감사예배.png"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               }
+              }
+             },
+             "asset_id": "BAD2B29F-8917-4852-A3AC-3EE27982722E",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "45AAE028-75E4-4AE4-A400-80D4A506BA58"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "9EEAEE4B-FAD2-4C7B-97ED-397A57535407"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 0,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "성탄감사예배",
+        "uuid": "C27E244C-4D1E-47EE-B55D-73CD0F3A0B85"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "C27E244C-4D1E-47EE-B55D-73CD0F3A0B85"
+   },
+   "parent": "13622@1"
   }
  ],
  "fractional_index": "8180",

@@ -34,8 +34,8 @@
     "children": [
      {
       "children": [],
-      "fractional_index": "80",
-      "id": "411@1",
+      "fractional_index": "7E80",
+      "id": "96@2682314406056917407",
       "index": 0,
       "meta": {
        "Kind": {
@@ -48,7 +48,7 @@
      },
      {
       "children": [],
-      "fractional_index": "8180",
+      "fractional_index": "7E8180",
       "id": "416@1",
       "index": 1,
       "meta": {
@@ -140,15 +140,9 @@
                   "__tag": "image",
                   "image": {
                    "drawing": {
-                    "alpha_inverted": false,
                     "alpha_type": 1,
                     "crop_enable": false,
-                    "crop_insets": {
-                     "bottom": 0.0,
-                     "left": 0.0,
-                     "right": 0.0,
-                     "top": 0.0
-                    },
+                    "crop_insets": {},
                     "custom_image_aspect_locked": false,
                     "custom_image_bounds": {
                      "origin": {
@@ -172,27 +166,11 @@
                     },
                     "scale_alignment": 0,
                     "scale_behavior": 0,
-                    "selected_effect_preset_uuid": "00000000-0000-0000-0000-000000000000"
+                    "selected_effect_preset_uuid": null
                    },
                    "file": {
-                    "local_url": {
-                     "RelativeFilePath": {
-                      "__tag": "local",
-                      "local": {
-                       "path": "Media/Assets/배경이미지/sunday-worship.png",
-                       "root": 10
-                      }
-                     },
-                     "Storage": {
-                      "__tag": "absolute_string",
-                      "absolute_string": "file:///Users/hwi/Documents/pro-presenter/Media/Assets/배경이미지/sunday-worship.png"
-                     },
-                     "platform": 1
-                    },
                     "remote_properties": {
-                     "procontent": {
-                      "download_identifier": null
-                     }
+                     "procontent": {}
                     }
                    },
                    "source": {
@@ -218,17 +196,10 @@
                    }
                   }
                  },
-                 "asset_id": "9d176bfd-16a6-5206-b7b3-e13e7f5c1b72",
+                 "asset_id": "9D176BFD-16A6-5206-B7B3-E13E7F5C1B72",
                  "identity_schema_version": "1",
-                 "metadata": {
-                  "artist": null,
-                  "color_format": 0,
-                  "format": "png",
-                  "information": null,
-                  "manufacture_name": null,
-                  "manufacture_url": null
-                 },
-                 "uuid": "72fe5ade-b0c2-55d0-a9d0-f8c1314884eb"
+                 "metadata": {},
+                 "uuid": "72FE5ADE-B0C2-55D0-A9D0-F8C1314884EB"
                 }
                },
                "enable": true
@@ -319,8 +290,7 @@
                "enable": false,
                "offset": 5.0,
                "opacity": 0.75,
-               "radius": 5.0,
-               "style": 0
+               "radius": 5.0
               },
               "stroke": {
                "color": {
@@ -336,24 +306,17 @@
               "text": {
                "alternate_texts": {},
                "attributes": {
-                "background_color": null,
+                "background_color": {
+                 "alpha": 0.0,
+                 "blue": 1.0,
+                 "green": 1.0,
+                 "red": 1.0
+                },
                 "capitalization": 0,
                 "custom_attributes": [
                  {
                   "Attribute": {
-                   "__tag": "original_font",
-                   "original_font": {
-                    "bold": false,
-                    "face": "Regular",
-                    "family": "Arial",
-                    "italic": false,
-                    "name": "ArialMT",
-                    "size": 50.0
-                   }
-                  },
-                  "range": {
-                   "end": 0,
-                   "start": 0
+                   "__tag": null
                   }
                  }
                 ],
@@ -378,24 +341,14 @@
                 "ligature_style": 0,
                 "paragraph_style": {
                  "alignment": 2,
-                 "default_tab_interval": 0.0,
                  "first_line_head_indent": 0.0,
                  "head_indent": 0.0,
                  "line_height_multiple": 1.0,
                  "line_spacing": 0.0,
-                 "maximum_line_height": 0.0,
-                 "minimum_line_height": 0.0,
                  "paragraph_spacing": 0.0,
                  "paragraph_spacing_before": 0.0,
                  "tab_stops": [],
                  "tail_indent": 0.0,
-                 "text_list": {
-                  "is_enabled": false,
-                  "number_type": 0,
-                  "postfix": "",
-                  "prefix": "",
-                  "starting_number": 0
-                 },
                  "text_lists": []
                 },
                 "strikethrough_color": null,
@@ -470,100 +423,31 @@
            "uuid": "6E7555A5-68BE-4521-88A4-67D8FF51CB2D"
           },
           "chord_chart": {
-           "RelativeFilePath": null,
-           "Storage": null,
-           "platform": 0
-          },
-          "notes": {
-           "attributes": {
-            "background_color": null,
-            "capitalization": 0,
-            "custom_attributes": [
-             {
-              "Attribute": {
-               "__tag": "original_font",
-               "original_font": {
-                "bold": false,
-                "face": "Regular",
-                "family": "Arial",
-                "italic": false,
-                "name": "ArialMT",
-                "size": 50.0
-               }
-              },
-              "range": {
-               "end": 0,
-               "start": 0
-              }
-             }
-            ],
-            "fill": {
-             "__tag": "text_solid_fill",
-             "text_solid_fill": {
-              "alpha": 1.0,
-              "blue": 0.0,
-              "green": 0.0,
-              "red": 0.0
-             }
-            },
-            "font": {
-             "bold": false,
-             "face": "Regular",
-             "family": "Arial",
-             "italic": false,
-             "name": "ArialMT",
-             "size": 50.0
-            },
-            "kerning": 0.0,
-            "ligature_style": 0,
-            "paragraph_style": {
-             "alignment": 0,
-             "default_tab_interval": 0.0,
-             "first_line_head_indent": 0.0,
-             "head_indent": 0.0,
-             "line_height_multiple": 1.0,
-             "line_spacing": 0.0,
-             "maximum_line_height": 0.0,
-             "minimum_line_height": 0.0,
-             "paragraph_spacing": 0.0,
-             "paragraph_spacing_before": 0.0,
-             "tab_stops": [],
-             "tail_indent": 0.0,
-             "text_list": {
-              "is_enabled": false,
-              "number_type": 0,
-              "postfix": "",
-              "prefix": "",
-              "starting_number": 0
-             },
-             "text_lists": []
-            },
-            "strikethrough_color": null,
-            "stroke_color": {
-             "alpha": 1.0,
-             "blue": 1.0,
-             "green": 1.0,
-             "red": 1.0
-            },
-            "stroke_width": 0.0,
-            "superscript": 0,
-            "underline_color": null
+           "RelativeFilePath": {
+            "__tag": "local",
+            "local": {
+             "path": "",
+             "root": 0
+            }
            },
-           "rtf_data": "b'{\\\\rtf0\\\\ansi\\\\ansicpg1252{\\\\fonttbl\\\\f0\\\\fnil ArialMT;}{\\\\colortbl;\\\\red0\\\\green0\\\\blue0;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}{\\\\*\\\\expandedcolortbl;\\\\csgenericrgb\\\\c0\\\\c0\\\\c0\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c0;}{\\\\*\\\\listtable}{\\\\*\\\\listoverridetable}\\\\uc1\\\\paperw12240\\\\margl0\\\\margr0\\\\margt0\\\\margb0\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl240\\\\slmult1\\\\slleading0\\\\f0\\\\b0\\\\i0\\\\ul0\\\\strike0\\\\fs100\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec2\\\\nosupersub\\\\ulc0\\\\highlight3\\\\cb3}'"
+           "Storage": {
+            "__tag": "absolute_string",
+            "absolute_string": ""
+           },
+           "platform": 0
           },
           "template_guidelines": [],
           "transition": {
            "duration": 0.3,
            "effect": {
-            "behavior_description": "Dissolve",
+            "behavior_description": "Cross Dissolve.",
             "category": "Dissolves",
             "enabled": true,
             "name": "Dissolve",
             "render_id": "EC52A828-AD85-4602-B70C-1DEE7C904DB6",
             "uuid": "AF7F54E6-443C-434A-BC6E-34F53DCCC235",
             "variables": []
-           },
-           "favorite_uuid": null
+           }
           }
          }
         }
@@ -574,7 +458,7 @@
       "isEnabled": true,
       "label": {
        "color": null,
-       "text": null
+       "text": ""
       },
       "name": "",
       "type": 11,
@@ -582,9 +466,9 @@
      }
     ],
     "completion_action_type": 1,
-    "completion_action_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_action_uuid": null,
     "completion_target_type": 0,
-    "completion_target_uuid": "00000000-0000-0000-0000-000000000000",
+    "completion_target_uuid": null,
     "completion_time": 0.0,
     "hot_key": {
      "code": 0

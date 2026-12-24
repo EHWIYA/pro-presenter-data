@@ -214,9 +214,9 @@
                    "alpha_type": 1,
                    "crop_enable": false,
                    "crop_insets": {
-                    "bottom": 240.0,
+                    "bottom": 1080.0,
                     "left": 0.0,
-                    "right": 320.0,
+                    "right": 1920.0,
                     "top": 0.0
                    },
                    "custom_image_aspect_locked": false,
@@ -237,8 +237,8 @@
                    "is_blurred": false,
                    "native_rotation": 0,
                    "natural_size": {
-                    "height": 240.0,
-                    "width": 320.0
+                    "height": 1080.0,
+                    "width": 1920.0
                    },
                    "scale_alignment": 0,
                    "scale_behavior": 0,
@@ -831,6 +831,25 @@
            },
            "name": "118",
            "uuid": "378CA668-4CFC-499B-8CA1-5AB7E29FD4BD"
+          },
+          "parent": "14@1"
+         },
+         {
+          "fractional_index": "9980",
+          "id": "1520@2682314406056917407",
+          "index": 25,
+          "items_file": "playlists/media/HCC예배/교독문/119.json",
+          "meta": {
+           "Kind": {
+            "__tag": "playlist",
+            "playlist": {
+             "LinkData": {
+              "__tag": null
+             }
+            }
+           },
+           "name": "119",
+           "uuid": "FDAA8FA6-8E73-44EF-BF6E-416D8B1132C9"
           },
           "parent": "14@1"
          }
