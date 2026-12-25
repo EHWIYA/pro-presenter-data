@@ -1,0 +1,152 @@
+{
+ "children": [
+  {
+   "children": [],
+   "fractional_index": "80",
+   "id": "109@2682314406056917407",
+   "index": 0,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/01_엘로이 중창단.mp3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\봉담중앙 방송실\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\01_엘로이 중창단.mp3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 228.20755,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 228.20755,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "C030B505-FDC0-4944-8F8C-88610762B7DF",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "869D5773-0046-47DA-A083-46ADDB067A1B"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "40CBC267-67B9-444D-88D4-28D5DE3E66AC"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "01_엘로이 중창단.mp3",
+        "uuid": "39ACC2B1-364C-4C05-BE55-45429B83FAAA"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "39ACC2B1-364C-4C05-BE55-45429B83FAAA"
+   },
+   "parent": "97@2682314406056917407"
+  }
+ ],
+ "fractional_index": "7E80",
+ "id": "97@2682314406056917407",
+ "index": 0,
+ "meta": {
+  "Kind": {
+   "__tag": "playlist",
+   "playlist": {
+    "LinkData": {
+     "__tag": null
+    }
+   }
+  },
+  "name": "01_엘로이 중창단",
+  "uuid": "26DE9C7B-972C-4676-8DF2-D176222537C3"
+ },
+ "parent": "21@4817567816591138596"
+}

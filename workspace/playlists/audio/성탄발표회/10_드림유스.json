@@ -662,141 +662,9 @@
   },
   {
    "children": [],
-   "fractional_index": "8280",
-   "id": "196@17194082114232545423",
-   "index": 5,
-   "meta": {
-    "Kind": {
-     "__tag": "item",
-     "item": {
-      "ItemType": {
-       "__tag": "cue",
-       "cue": {
-        "actions": [
-         {
-          "ActionTypeData": {
-           "__tag": "media",
-           "media": {
-            "MediaType": {
-             "__tag": "audio",
-             "audio": {
-              "audio_type": 0
-             }
-            },
-            "element": {
-             "TypeProperties": {
-              "__tag": "audio",
-              "audio": {
-               "audio": {
-                "audio_channels": [
-                 {
-                  "index": 0,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 0
-                   }
-                  ],
-                  "volume": 0.0
-                 },
-                 {
-                  "index": 1,
-                  "muted": false,
-                  "outputs": [
-                   {
-                    "channel_index": 1
-                   }
-                  ],
-                  "volume": 0.0
-                 }
-                ],
-                "volume": 1.0
-               },
-               "file": {
-                "remote_properties": {
-                 "procontent": {}
-                }
-               },
-               "source": {
-                "SourceType": {
-                 "__tag": "file",
-                 "file": {
-                  "url": {
-                   "RelativeFilePath": {
-                    "__tag": "local",
-                    "local": {
-                     "path": "Media/Assets/성탄발표회/10_드림유스/02_평상시 BGM.MP3",
-                     "root": 10
-                    }
-                   },
-                   "Storage": {
-                    "__tag": "absolute_string",
-                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\02_평상시 BGM.MP3"
-                   },
-                   "platform": 2
-                  }
-                 }
-                }
-               },
-               "transport": {
-                "end_point": 133.0155029,
-                "fade_in_duration": 0.0,
-                "fade_out_duration": 0.0,
-                "in_point": 0.0,
-                "loop_time": 0.0,
-                "out_point": 133.0155029,
-                "play_rate": 1.0,
-                "playback_behavior": 0,
-                "retrigger": 3,
-                "times_to_loop": 1
-               }
-              }
-             },
-             "asset_id": "A0135F27-E7AC-4346-8876-ED90B9A3F307",
-             "identity_schema_version": "1",
-             "metadata": {},
-             "uuid": "08CA4364-BEE5-468B-B9E7-B8F57BFD5510"
-            },
-            "layer_type": 0,
-            "markers": []
-           }
-          },
-          "delay_time": 0.0,
-          "duration": 0.0,
-          "isEnabled": true,
-          "label": {
-           "color": null,
-           "text": ""
-          },
-          "type": 2,
-          "uuid": "2F4819FD-6106-413A-A6F4-BFF2FDA86D81"
-         }
-        ],
-        "completion_action_type": 0,
-        "completion_action_uuid": null,
-        "completion_target_type": 1,
-        "completion_target_uuid": null,
-        "completion_time": 0.0,
-        "hot_key": {
-         "code": 0
-        },
-        "isEnabled": true,
-        "name": "02_평상시 BGM.MP3",
-        "uuid": "DE3F27D4-3285-4BA7-9B12-A725C25CE7DE"
-       }
-      },
-      "is_hidden": false
-     }
-    },
-    "uuid": "DE3F27D4-3285-4BA7-9B12-A725C25CE7DE"
-   },
-   "parent": "0@17194082114232545423"
-  },
-  {
-   "children": [],
    "fractional_index": "82817F80",
    "id": "1223@17194082114232545423",
-   "index": 6,
+   "index": 5,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -928,7 +796,7 @@
    "children": [],
    "fractional_index": "828180",
    "id": "624@17194082114232545423",
-   "index": 7,
+   "index": 6,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -1060,7 +928,7 @@
    "children": [],
    "fractional_index": "8380",
    "id": "453@17194082114232545423",
-   "index": 8,
+   "index": 7,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -1190,9 +1058,273 @@
   },
   {
    "children": [],
+   "fractional_index": "83817E80",
+   "id": "196@17194082114232545423",
+   "index": 8,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/02_평상시 BGM.MP3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\02_평상시 BGM.MP3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 133.0155029,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 133.0155029,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "A0135F27-E7AC-4346-8876-ED90B9A3F307",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "08CA4364-BEE5-468B-B9E7-B8F57BFD5510"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "2F4819FD-6106-413A-A6F4-BFF2FDA86D81"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "02_평상시 BGM.MP3",
+        "uuid": "DE3F27D4-3285-4BA7-9B12-A725C25CE7DE"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "DE3F27D4-3285-4BA7-9B12-A725C25CE7DE"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "83817F80",
+   "id": "194@2682314406056917407",
+   "index": 9,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {
+              "audio_type": 0
+             }
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "audio",
+              "audio": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/10_드림유스/04_02_은진 명규 왕관 다툴 때.MP3",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\봉담중앙 방송실\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\10_드림유스\\04_02_은진 명규 왕관 다툴 때.MP3"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 112.7444915,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 112.7444915,
+                "play_rate": 1.0,
+                "playback_behavior": 0,
+                "retrigger": 3,
+                "times_to_loop": 1
+               }
+              }
+             },
+             "asset_id": "1F5E3C6A-FBFA-4004-B8B0-8E89CAED6085",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "71228B70-4616-4F93-85B3-1F8CA3A69773"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "7353F311-AACE-49F4-BDE6-EE0B9922A022"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 1,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "04_02_은진 명규 왕관 다툴 때.MP3",
+        "uuid": "EE3BAA18-A5D4-4F7A-8904-C0928C01CEC9"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "EE3BAA18-A5D4-4F7A-8904-C0928C01CEC9"
+   },
+   "parent": "0@17194082114232545423"
+  },
+  {
+   "children": [],
    "fractional_index": "838180",
    "id": "795@17194082114232545423",
-   "index": 9,
+   "index": 10,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -1324,7 +1456,7 @@
    "children": [],
    "fractional_index": "8480",
    "id": "710@17194082114232545423",
-   "index": 10,
+   "index": 11,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -1456,7 +1588,7 @@
    "children": [],
    "fractional_index": "8580",
    "id": "881@17194082114232545423",
-   "index": 11,
+   "index": 12,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -1588,7 +1720,7 @@
    "children": [],
    "fractional_index": "858180",
    "id": "1051@17194082114232545423",
-   "index": 12,
+   "index": 13,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -1720,7 +1852,7 @@
    "children": [],
    "fractional_index": "858280",
    "id": "1137@17194082114232545423",
-   "index": 13,
+   "index": 14,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -1852,7 +1984,7 @@
    "children": [],
    "fractional_index": "8680",
    "id": "966@17194082114232545423",
-   "index": 14,
+   "index": 15,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -1984,7 +2116,7 @@
    "children": [],
    "fractional_index": "8780",
    "id": "1309@17194082114232545423",
-   "index": 15,
+   "index": 16,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -2115,7 +2247,7 @@
  ],
  "fractional_index": "8180",
  "id": "0@17194082114232545423",
- "index": 3,
+ "index": 5,
  "meta": {
   "Kind": {
    "__tag": "playlist",

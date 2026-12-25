@@ -1,0 +1,179 @@
+{
+ "children": [
+  {
+   "children": [],
+   "fractional_index": "80",
+   "id": "2567@2682314406056917407",
+   "index": 0,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {}
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "video",
+              "video": {
+               "audio": {
+                "audio_channels": [
+                 {
+                  "index": 0,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 0
+                   }
+                  ],
+                  "volume": 0.0
+                 },
+                 {
+                  "index": 1,
+                  "muted": false,
+                  "outputs": [
+                   {
+                    "channel_index": 1
+                   }
+                  ],
+                  "volume": 0.0
+                 }
+                ],
+                "volume": 1.0
+               },
+               "drawing": {
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "right": 0.0
+                },
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 1080.0,
+                 "width": 1920.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": null
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/성탄발표회/09_드림틴즈.mp4",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\봉담중앙 방송실\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\성탄발표회\\09_드림틴즈.mp4"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 680.2333374,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 680.2333374,
+                "play_rate": 1.0,
+                "playback_behavior": 1,
+                "retrigger": 3,
+                "times_to_loop": 1
+               },
+               "video": {
+                "end_behavior": 0,
+                "field_type": 0,
+                "frame_rate": 30.0,
+                "hardware_decoding": 0,
+                "soft_loop": false,
+                "soft_loop_duration": 0.0,
+                "thumbnail_position": -1.0
+               }
+              }
+             },
+             "asset_id": "596AFCE6-AD42-4D09-90E9-837A32E83E95",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "92CE1F72-7747-4647-B8DA-B42C5DBB3967"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "683D59E9-CCB7-4CC4-BC7C-16C5865ED518"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 0,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "09_드림틴즈",
+        "uuid": "F2CD7288-82C6-4A1E-A15A-4B669B9F1CDC"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "F2CD7288-82C6-4A1E-A15A-4B669B9F1CDC"
+   },
+   "parent": "2557@2682314406056917407"
+  }
+ ],
+ "fractional_index": "8180",
+ "id": "2557@2682314406056917407",
+ "index": 1,
+ "meta": {
+  "Kind": {
+   "__tag": "playlist",
+   "playlist": {
+    "LinkData": {
+     "__tag": null
+    }
+   }
+  },
+  "name": "드림틴즈",
+  "uuid": "FE15FE3C-732B-4C68-9FCE-52E0A66FC03C"
+ },
+ "parent": "180@2682314406056917407"
+}

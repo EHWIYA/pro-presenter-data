@@ -214,9 +214,9 @@
                    "alpha_type": 1,
                    "crop_enable": false,
                    "crop_insets": {
-                    "bottom": 0.0,
+                    "bottom": 1080.0,
                     "left": 0.0,
-                    "right": 0.0,
+                    "right": 1920.0,
                     "top": 0.0
                    },
                    "custom_image_aspect_locked": false,
@@ -237,8 +237,8 @@
                    "is_blurred": false,
                    "native_rotation": 0,
                    "natural_size": {
-                    "height": 0.0,
-                    "width": 0.0
+                    "height": 1080.0,
+                    "width": 1920.0
                    },
                    "scale_alignment": 0,
                    "scale_behavior": 0,
@@ -338,6 +338,44 @@
          },
          "name": "드림유스",
          "uuid": "CFE155B4-737A-4200-B8EC-ED6AB6A4B5D0"
+        },
+        "parent": "180@2682314406056917407"
+       },
+       {
+        "fractional_index": "8180",
+        "id": "2557@2682314406056917407",
+        "index": 1,
+        "items_file": "playlists/media/성탄발표회/드림틴즈.json",
+        "meta": {
+         "Kind": {
+          "__tag": "playlist",
+          "playlist": {
+           "LinkData": {
+            "__tag": null
+           }
+          }
+         },
+         "name": "드림틴즈",
+         "uuid": "FE15FE3C-732B-4C68-9FCE-52E0A66FC03C"
+        },
+        "parent": "180@2682314406056917407"
+       },
+       {
+        "fractional_index": "8280",
+        "id": "2704@2682314406056917407",
+        "index": 2,
+        "items_file": "playlists/media/성탄발표회/재생목록 1.json",
+        "meta": {
+         "Kind": {
+          "__tag": "playlist",
+          "playlist": {
+           "LinkData": {
+            "__tag": null
+           }
+          }
+         },
+         "name": "재생목록 1",
+         "uuid": "320E5F2C-9098-4C5B-88A3-9765649B25FF"
         },
         "parent": "180@2682314406056917407"
        }
