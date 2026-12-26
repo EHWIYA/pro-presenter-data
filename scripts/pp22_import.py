@@ -35,6 +35,23 @@ import loro
 DB = "workspace-v1.sqlite3"
 
 
+def path_key(path: str | None) -> str | None:
+    """ProPresenter keeps a lower-case copy of every name (core_path_key) and refuses to
+    open the workspace when a row's key is not lower(core_path): "invalid core_path_key"."""
+    return path.lower() if path else path
+
+
+def repair_keys(con, stats: dict) -> None:
+    """Fix rows an older importer wrote with core_path_key = core_path (upper-case letters)."""
+    for doc_id, path, key in con.execute(
+            "select document_id, core_path, core_path_key from workspace_streams "
+            "where core_path is not null").fetchall():
+        if key != path_key(path):
+            con.execute("update workspace_streams set core_path_key=? where document_id=? and core_path=?",
+                        (path_key(path), doc_id, path))
+            stats["keys_fixed"].append(path)
+
+
 def _varint(x: int) -> bytes:
     out = bytearray()
     while True:
@@ -103,7 +120,7 @@ def name_clash(con, repo: Path, remote: str, doc_id: str, kind: str, path: str |
         return True
     row = con.execute("select document_id, updated_at_ms from workspace_streams "
                       "where scope = 0 and kind = ? and core_path_key = ? and document_id != ?",
-                      (kind, path, bytes.fromhex(doc_id))).fetchone()
+                      (kind, path_key(path), bytes.fromhex(doc_id))).fetchone()
     if row is None:
         return True
     local_id = row[0].hex()
@@ -141,9 +158,13 @@ def run(workspace: Path, repo: Path, base: str, remote: str, backup_dir: Path | 
     ids = changed_ids(repo, base, remote)
     # ids that vanished from the remote index (deleted there)
     ids |= {i for i in base_idx if i not in remote_idx}
-    stats = {"merged": [], "inserted": [], "deleted": [], "moved": [], "kept": [], "replaced": [], "unchanged": 0}
+    stats = {"merged": [], "inserted": [], "deleted": [], "moved": [], "kept": [], "replaced": [], "keys_fixed": [], "unchanged": 0}
     if not ids:
-        return stats
+        with sqlite3.connect(store / DB, timeout=30) as probe:
+            bad = [r for r in probe.execute("select core_path, core_path_key from workspace_streams "
+                                            "where core_path is not null") if r[1] != path_key(r[0])]
+        if not bad:
+            return stats
     if backup_dir and not dry:
         stats["backup"] = str(backup(store, backup_dir))
 
@@ -152,6 +173,7 @@ def run(workspace: Path, repo: Path, base: str, remote: str, backup_dir: Path | 
     now = int(time.time() * 1000)
     try:
         con.execute("BEGIN IMMEDIATE")
+        repair_keys(con, stats)
         # deletions first, so a name freed on the other PC is free here before inserts
         for doc_id in sorted(ids, key=lambda i: (i in remote_idx, i)):
             blob_id = bytes.fromhex(doc_id)
@@ -196,7 +218,7 @@ def run(workspace: Path, repo: Path, base: str, remote: str, backup_dir: Path | 
                 if r_path and r_path != l_path and l_path == b_path and \
                         name_clash(con, repo, remote, doc_id, r_entry["kind"], r_path, stats, r_path):
                     con.execute("update workspace_streams set core_path=?, core_path_key=? "
-                                "where document_id=? and scope=0", (r_path, r_path, blob_id))
+                                "where document_id=? and scope=0", (r_path, path_key(r_path), blob_id))
                     stats["moved"].append(f"{l_path} -> {r_path}")
             else:
                 path = r_entry.get("path")
@@ -210,7 +232,7 @@ def run(workspace: Path, repo: Path, base: str, remote: str, backup_dir: Path | 
                     "last_shared_version_vector_absence_reason, core_path_key) "
                     "values (?, 0, ?, ?, ?, 0, ?, ?, ?, ?, ?, NULL, 2, ?)",
                     (blob_id, 1 if path else 0, r_entry["kind"], path, snap, pp_version_vector(doc),
-                     hashlib.sha256(snap).digest(), len(snap), now, path))
+                     hashlib.sha256(snap).digest(), len(snap), now, path_key(path)))
                 stats["inserted"].append(name)
         if dry:
             con.execute("ROLLBACK")
