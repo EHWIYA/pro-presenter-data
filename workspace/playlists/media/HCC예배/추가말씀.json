@@ -4122,9 +4122,235 @@
   },
   {
    "children": [],
+   "fractional_index": "9C8180",
+   "id": "939@17194082114232545423",
+   "index": 29,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {}
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "right": 0.0
+                },
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 2160.0,
+                 "width": 3840.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": null
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/추가말씀/26.12.31-추가말씀_01.PNG",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\추가말씀\\26.12.31-추가말씀_01.PNG"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               }
+              }
+             },
+             "asset_id": "6FC175C7-C3E2-45FA-8701-3BF416736D62",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "B1996844-7753-4B05-8DBD-3F98D7AEACEC"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "301B33B1-4994-446F-9CBD-CBA0B96EB256"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 0,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "26.12.31-추가말씀_01",
+        "uuid": "83527902-BC58-421B-8B46-8D51A4496111"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "83527902-BC58-421B-8B46-8D51A4496111"
+   },
+   "parent": "14124@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "9C8280",
+   "id": "1008@17194082114232545423",
+   "index": 30,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {}
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "right": 0.0
+                },
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 2160.0,
+                 "width": 3840.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": null
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/추가말씀/26.12.31-추가말씀_02.PNG",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\추가말씀\\26.12.31-추가말씀_02.PNG"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               }
+              }
+             },
+             "asset_id": "B4DFC005-4CDA-4A18-848E-4A1E6FC5ACCF",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "79286BAA-A843-4429-B723-1455410E7713"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "8EF9D8F7-E103-417D-942E-6BC4E6C4F8FC"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 0,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "26.12.31-추가말씀_02",
+        "uuid": "1C0458C2-E122-4099-9DE7-D42721125CD6"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "1C0458C2-E122-4099-9DE7-D42721125CD6"
+   },
+   "parent": "14124@1"
+  },
+  {
+   "children": [],
    "fractional_index": "9D80",
    "id": "78@4817567816591138596",
-   "index": 29,
+   "index": 31,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -4232,11 +4458,350 @@
     "uuid": "08D04376-A426-4AB1-86C3-C1C0DBBB0614"
    },
    "parent": "14124@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "9E80",
+   "id": "581@17194082114232545423",
+   "index": 32,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {}
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "right": 0.0
+                },
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 1237.0,
+                 "width": 872.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": null
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/추가말씀/27.01.01-추가말씀(감사)_01.jpg",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\추가말씀\\27.01.01-추가말씀(감사)_01.jpg"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               }
+              }
+             },
+             "asset_id": "DE7DEABC-724C-4BB0-A620-4C6B3A31FC1F",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "60404530-5EF5-4EB7-B832-7903264701DE"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "165605ED-4F0C-4FA8-BE47-8256709336CF"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 0,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "27.01.01-추가말씀(감사)_01",
+        "uuid": "576F44A2-2E81-45B8-B753-F4EC1D16331D"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "576F44A2-2E81-45B8-B753-F4EC1D16331D"
+   },
+   "parent": "14124@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "9F80",
+   "id": "650@17194082114232545423",
+   "index": 33,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {}
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "right": 0.0
+                },
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 1277.0,
+                 "width": 835.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": null
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/추가말씀/27.01.01-추가말씀(감사)_02.jpg",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\추가말씀\\27.01.01-추가말씀(감사)_02.jpg"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               }
+              }
+             },
+             "asset_id": "239DFAB8-AD56-4585-8B42-AED91EDE996F",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "BFD191C7-0D18-47CA-8619-99783F4B03EE"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "CC382423-7EDD-45F7-A5F6-0A00734EC3D2"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 0,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "27.01.01-추가말씀(감사)_02",
+        "uuid": "FF3C399C-6DFD-4760-83ED-0433DA297DB4"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "FF3C399C-6DFD-4760-83ED-0433DA297DB4"
+   },
+   "parent": "14124@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "A080",
+   "id": "719@17194082114232545423",
+   "index": 34,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {}
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "right": 0.0
+                },
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 817.0,
+                 "width": 1080.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": null
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/추가말씀/27.01.01-추가말씀(감사)_03.jpg",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\추가말씀\\27.01.01-추가말씀(감사)_03.jpg"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               }
+              }
+             },
+             "asset_id": "37C2D3BC-23B3-434E-A3CF-82900FAEE993",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "77DDB5C1-12D6-4157-9D02-289D182D483D"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "401BC24C-1A50-44EB-B2E3-1B816FC25DFF"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 0,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "27.01.01-추가말씀(감사)_03",
+        "uuid": "BAE445A0-F028-4BF2-A03C-11A864321C64"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "BAE445A0-F028-4BF2-A03C-11A864321C64"
+   },
+   "parent": "14124@1"
   }
  ],
  "fractional_index": "8380",
  "id": "14124@1",
- "index": 3,
+ "index": 4,
  "meta": {
   "Kind": {
    "__tag": "playlist",
