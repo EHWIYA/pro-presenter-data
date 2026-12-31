@@ -214,9 +214,9 @@
                    "alpha_type": 1,
                    "crop_enable": false,
                    "crop_insets": {
-                    "bottom": 1080.0,
+                    "bottom": 240.0,
                     "left": 0.0,
-                    "right": 1920.0,
+                    "right": 320.0,
                     "top": 0.0
                    },
                    "custom_image_aspect_locked": false,
@@ -237,8 +237,8 @@
                    "is_blurred": false,
                    "native_rotation": 0,
                    "natural_size": {
-                    "height": 1080.0,
-                    "width": 1920.0
+                    "height": 240.0,
+                    "width": 320.0
                    },
                    "scale_alignment": 0,
                    "scale_behavior": 0,
@@ -740,9 +740,28 @@
           "parent": "14@1"
          },
          {
+          "fractional_index": "918180",
+          "id": "4002@2682314406056917407",
+          "index": 18,
+          "items_file": "playlists/media/HCC예배/교독문/053.json",
+          "meta": {
+           "Kind": {
+            "__tag": "playlist",
+            "playlist": {
+             "LinkData": {
+              "__tag": null
+             }
+            }
+           },
+           "name": "053",
+           "uuid": "2D1AB4AC-8FCF-4ED3-B24A-F989FF02E507"
+          },
+          "parent": "14@1"
+         },
+         {
           "fractional_index": "9280",
           "id": "9848@1",
-          "index": 18,
+          "index": 19,
           "items_file": "playlists/media/HCC예배/교독문/104.json",
           "meta": {
            "Kind": {
@@ -761,7 +780,7 @@
          {
           "fractional_index": "9380",
           "id": "10585@1",
-          "index": 19,
+          "index": 20,
           "items_file": "playlists/media/HCC예배/교독문/105.json",
           "meta": {
            "Kind": {
@@ -780,7 +799,7 @@
          {
           "fractional_index": "9480",
           "id": "11079@1",
-          "index": 20,
+          "index": 21,
           "items_file": "playlists/media/HCC예배/교독문/106.json",
           "meta": {
            "Kind": {
@@ -799,7 +818,7 @@
          {
           "fractional_index": "9580",
           "id": "11654@1",
-          "index": 21,
+          "index": 22,
           "items_file": "playlists/media/HCC예배/교독문/115.json",
           "meta": {
            "Kind": {
@@ -818,7 +837,7 @@
          {
           "fractional_index": "9680",
           "id": "12229@1",
-          "index": 22,
+          "index": 23,
           "items_file": "playlists/media/HCC예배/교독문/116.json",
           "meta": {
            "Kind": {
@@ -837,7 +856,7 @@
          {
           "fractional_index": "9780",
           "id": "12966@1",
-          "index": 23,
+          "index": 24,
           "items_file": "playlists/media/HCC예배/교독문/117.json",
           "meta": {
            "Kind": {
@@ -856,7 +875,7 @@
          {
           "fractional_index": "9880",
           "id": "159@1718685506755094467",
-          "index": 24,
+          "index": 25,
           "items_file": "playlists/media/HCC예배/교독문/118.json",
           "meta": {
            "Kind": {
@@ -875,7 +894,7 @@
          {
           "fractional_index": "9980",
           "id": "1520@2682314406056917407",
-          "index": 25,
+          "index": 26,
           "items_file": "playlists/media/HCC예배/교독문/119.json",
           "meta": {
            "Kind": {

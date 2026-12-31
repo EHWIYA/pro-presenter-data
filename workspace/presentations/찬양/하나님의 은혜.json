@@ -1323,36 +1323,12 @@
                 "custom_attributes": [
                  {
                   "Attribute": {
-                   "__tag": "original_font",
-                   "original_font": {
-                    "bold": true,
-                    "face": "ExtraBold",
-                    "family": "NanumGothicExtraBold",
-                    "italic": false,
-                    "name": "NanumGothicExtraBold",
-                    "size": 72.0
-                   }
-                  },
-                  "range": {
-                   "end": 18,
-                   "start": 0
+                   "__tag": null
                   }
                  },
                  {
                   "Attribute": {
-                   "__tag": "original_font",
-                   "original_font": {
-                    "bold": true,
-                    "face": "ExtraBold",
-                    "family": "NanumGothicExtraBold",
-                    "italic": false,
-                    "name": "NanumGothicExtraBold",
-                    "size": 72.0
-                   }
-                  },
-                  "range": {
-                   "end": 35,
-                   "start": 19
+                   "__tag": null
                   }
                  }
                 ],
@@ -1367,34 +1343,24 @@
                 },
                 "font": {
                  "bold": true,
-                 "face": "Regular",
-                 "family": "NanumGothicExtraBold",
+                 "face": "Bold",
+                 "family": "NanumGothic",
                  "italic": false,
-                 "name": "NanumGothicExtraBold",
+                 "name": "NanumGothicBold",
                  "size": 72.0
                 },
                 "kerning": 0.0,
                 "ligature_style": 0,
                 "paragraph_style": {
                  "alignment": 0,
-                 "default_tab_interval": 0.0,
                  "first_line_head_indent": 0.0,
                  "head_indent": 0.0,
                  "line_height_multiple": 1.2,
                  "line_spacing": 0.0,
-                 "maximum_line_height": 0.0,
-                 "minimum_line_height": 0.0,
                  "paragraph_spacing": 0.0,
                  "paragraph_spacing_before": 0.0,
                  "tab_stops": [],
                  "tail_indent": 0.0,
-                 "text_list": {
-                  "is_enabled": false,
-                  "number_type": 0,
-                  "postfix": "",
-                  "prefix": "",
-                  "starting_number": 0
-                 },
                  "text_lists": []
                 },
                 "strikethrough_color": null,
@@ -1424,7 +1390,7 @@
                 "right": 0.0,
                 "top": 0.0
                },
-               "rtf_data": "b'{\\\\rtf0\\\\ansi\\\\ansicpg1252{\\\\fonttbl\\\\f0\\\\fnil NanumGothicExtraBold;}{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}{\\\\*\\\\expandedcolortbl;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c0;}{\\\\*\\\\listtable}{\\\\*\\\\listoverridetable}\\\\uc1\\\\paperw12240\\\\margl0\\\\margr0\\\\margt0\\\\margb0\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl288\\\\slmult1\\\\slleading0\\\\f0\\\\b\\\\i0\\\\ul0\\\\strike0\\\\fs144\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-10916 ?\\\\u-18487 ?\\\\u-14906 ?\\\\u-19820 ? \\\\u-14528 ?\\\\u-10724 ? \\\\u-21478 ?\\\\u-14524 ? \\\\u-20936 ? \\\\u-14906 ?\\\\u-19820 ? \\\\u-14528 ?\\\\u-10724 ?\\\\par\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl288\\\\slmult1\\\\slleading0\\\\f0\\\\b\\\\i0\\\\ul0\\\\strike0\\\\fs144\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-20300 ? \\\\u-16202 ?\\\\u-14524 ? \\\\u-14896 ?\\\\u-14644 ?\\\\u-15624 ?\\\\u-19820 ? \\\\u-10920 ?\\\\u-20328 ?\\\\u-19752 ? \\\\u-14528 ?\\\\u-10724 ?}'",
+               "rtf_data": "b'{\\\\rtf0\\\\ansi\\\\ansicpg1252{\\\\fonttbl\\\\f0\\\\fnil NanumGothicBold;}{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}{\\\\*\\\\expandedcolortbl;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c0;}{\\\\*\\\\listtable}{\\\\*\\\\listoverridetable}\\\\uc1\\\\paperw12240\\\\margl0\\\\margr0\\\\margt0\\\\margb0\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl288\\\\slmult1\\\\slleading0\\\\f0\\\\b\\\\i0\\\\ul0\\\\strike0\\\\fs144\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-10916 ?\\\\u-18487 ?\\\\u-14906 ?\\\\u-19820 ? \\\\u-14528 ?\\\\u-10724 ? \\\\u-21478 ?\\\\u-14524 ? \\\\u-20936 ? \\\\u-14906 ?\\\\u-19820 ? \\\\u-14528 ?\\\\u-10724 ?\\\\par\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl288\\\\slmult1\\\\slleading0\\\\f0\\\\b\\\\i0\\\\ul0\\\\strike0\\\\fs144\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-20300 ? \\\\u-16202 ?\\\\u-14524 ? \\\\u-14896 ?\\\\u-14644 ?\\\\u-15624 ?\\\\u-19820 ? \\\\u-10920 ?\\\\u-20328 ?\\\\u-19752 ?\\\\u-14504 ? \\\\u-14528 ?\\\\u-10724 ?}'",
                "scale_behavior": 0,
                "shadow": {
                 "angle": 315.0,
@@ -2617,36 +2583,12 @@
                 "custom_attributes": [
                  {
                   "Attribute": {
-                   "__tag": "original_font",
-                   "original_font": {
-                    "bold": true,
-                    "face": "ExtraBold",
-                    "family": "NanumGothicExtraBold",
-                    "italic": false,
-                    "name": "NanumGothicExtraBold",
-                    "size": 72.0
-                   }
-                  },
-                  "range": {
-                   "end": 16,
-                   "start": 0
+                   "__tag": null
                   }
                  },
                  {
                   "Attribute": {
-                   "__tag": "original_font",
-                   "original_font": {
-                    "bold": true,
-                    "face": "ExtraBold",
-                    "family": "NanumGothicExtraBold",
-                    "italic": false,
-                    "name": "NanumGothicExtraBold",
-                    "size": 72.0
-                   }
-                  },
-                  "range": {
-                   "end": 31,
-                   "start": 17
+                   "__tag": null
                   }
                  }
                 ],
@@ -2661,34 +2603,24 @@
                 },
                 "font": {
                  "bold": true,
-                 "face": "Regular",
-                 "family": "NanumGothicExtraBold",
+                 "face": "Bold",
+                 "family": "NanumGothic",
                  "italic": false,
-                 "name": "NanumGothicExtraBold",
+                 "name": "NanumGothicBold",
                  "size": 72.0
                 },
                 "kerning": 0.0,
                 "ligature_style": 0,
                 "paragraph_style": {
                  "alignment": 0,
-                 "default_tab_interval": 0.0,
                  "first_line_head_indent": 0.0,
                  "head_indent": 0.0,
                  "line_height_multiple": 1.2,
                  "line_spacing": 0.0,
-                 "maximum_line_height": 0.0,
-                 "minimum_line_height": 0.0,
                  "paragraph_spacing": 0.0,
                  "paragraph_spacing_before": 0.0,
                  "tab_stops": [],
                  "tail_indent": 0.0,
-                 "text_list": {
-                  "is_enabled": false,
-                  "number_type": 0,
-                  "postfix": "",
-                  "prefix": "",
-                  "starting_number": 0
-                 },
                  "text_lists": []
                 },
                 "strikethrough_color": null,
@@ -2718,7 +2650,7 @@
                 "right": 0.0,
                 "top": 0.0
                },
-               "rtf_data": "b'{\\\\rtf0\\\\ansi\\\\ansicpg1252{\\\\fonttbl\\\\f0\\\\fnil NanumGothicExtraBold;}{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}{\\\\*\\\\expandedcolortbl;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c0;}{\\\\*\\\\listtable}{\\\\*\\\\listoverridetable}\\\\uc1\\\\paperw12240\\\\margl0\\\\margr0\\\\margt0\\\\margb0\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl288\\\\slmult1\\\\slleading0\\\\f0\\\\b\\\\i0\\\\ul0\\\\strike0\\\\fs144\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-20328 ? \\\\u-14084 ?\\\\u-14336 ?\\\\u-10904 ? \\\\u-14906 ?\\\\u-14476 ? \\\\u-14476 ? \\\\u-19131 ? \\\\u-17377 ?\\\\u-14516 ?\\\\u-19516 ?\\\\par\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl288\\\\slmult1\\\\slleading0\\\\f0\\\\b\\\\i0\\\\ul0\\\\strike0\\\\fs144\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-20328 ?\\\\u-18052 ? \\\\u-16999 ?\\\\u-19236 ?\\\\u-15652 ?\\\\u-19820 ? \\\\u-10920 ?\\\\u-20328 ?\\\\u-19752 ? \\\\u-14528 ?\\\\u-10724 ?}'",
+               "rtf_data": "b'{\\\\rtf0\\\\ansi\\\\ansicpg1252{\\\\fonttbl\\\\f0\\\\fnil NanumGothicBold;}{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}{\\\\*\\\\expandedcolortbl;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c0;}{\\\\*\\\\listtable}{\\\\*\\\\listoverridetable}\\\\uc1\\\\paperw12240\\\\margl0\\\\margr0\\\\margt0\\\\margb0\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl288\\\\slmult1\\\\slleading0\\\\f0\\\\b\\\\i0\\\\ul0\\\\strike0\\\\fs144\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-20328 ? \\\\u-14084 ?\\\\u-14336 ?\\\\u-10904 ? \\\\u-14906 ?\\\\u-14476 ? \\\\u-21000 ? \\\\u-19131 ? \\\\u-17377 ?\\\\u-14516 ?\\\\u-19516 ?\\\\par\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\ql\\\\sb0\\\\sa0\\\\sl288\\\\slmult1\\\\slleading0\\\\f0\\\\b\\\\i0\\\\ul0\\\\strike0\\\\fs144\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-20328 ?\\\\u-18052 ? \\\\u-16999 ?\\\\u-19236 ?\\\\u-15652 ?\\\\u-19820 ? \\\\u-10920 ?\\\\u-20328 ?\\\\u-19752 ?\\\\u-14504 ? \\\\u-14528 ?\\\\u-10724 ?}'",
                "scale_behavior": 0,
                "shadow": {
                 "angle": 315.0,
