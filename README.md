@@ -33,11 +33,13 @@ ProPresenter 22는 자료를 데이터베이스 한 파일에 저장합니다. �
 ## 설치 (ProPresenter 22 PC)
 
 1. 이 가지를 `문서\pro-presenter-sync`에 받습니다.
-2. `scripts\pp22-setup.ps1` 실행 → Python 환경과 감시 작업 `PP22-Sync` 등록.
+2. `scripts\pp22-setup.ps1` 실행 → 동기화 전용 Python과 감시 작업 `PP22-Sync` 등록. Python은 PC에 깔린 것을 빌리지 않고 `%LOCALAPPDATA%\pp22-sync\python`에 따로 설치합니다(uv로 받은 3.13, PATH·레지스트리에 안 보임). 그래서 PC의 Python을 지우거나 바꿔도 동기화는 멈추지 않습니다.
 3. `%LOCALAPPDATA%\pp22-sync\config.json`에서 `"push"`(올리기)와 `"pull"`(받기)를 켜고 끕니다. 실패하면 다음 실행 때 다시 시도합니다.
 4. 두 번째 PC부터는 작업공간을 새로 가져오지 말고, 이미 쓰는 PC의 작업공간 폴더(`%APPDATA%\RenewedVision\ProPresenter\Workspaces\<번호>`)를 그대로 복사해 시작합니다. 새로 가져오면 내부 번호가 달라져 합칠 수 없습니다.
 
 로그: `%LOCALAPPDATA%\pp22-sync\logs\sync-날짜.log`
+
+동기화는 실행할 때마다 전용 Python이 정상인지 먼저 봅니다. PC 공용 Python을 쓰던 예전 설치는 스스로 전용으로 옮기고, 고장 나면 다시 만듭니다(30분에 한 번까지). 마지막 결과는 `%LOCALAPPDATA%\pp22-sync\status.json`에 남고, NAS가 10분마다 읽어 30분 넘게 실패하거나 멈춰 있으면 메일로 알립니다.
 
 감시(`pp22-watch.ps1`)는 프로그램을 닫는 즉시 올리고, 10초마다 깃허브 최신 번호만 확인해 다른 PC가 올리면 바로 받아 넣습니다 (보통 30초 안에 모든 PC에 반영). 감시 파일이 바뀌면 스스로 다시 시작합니다.
 
