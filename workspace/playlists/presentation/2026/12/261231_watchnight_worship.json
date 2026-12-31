@@ -2,8 +2,8 @@
  "children": [
   {
    "children": [],
-   "fractional_index": "80",
-   "id": "159@17194082114232545423",
+   "fractional_index": "817E80",
+   "id": "413@17194082114232545423",
    "index": 0,
    "meta": {
     "Kind": {
@@ -12,13 +12,11 @@
       "ItemType": {
        "__tag": "presentation",
        "presentation": {
-        "arrangement": "D81C90F7-8C22-4600-AC5F-984137AFEF12",
-        "arrangement_name": "",
         "document_path": {
          "RelativeFilePath": {
           "__tag": "local",
           "local": {
-           "path": "Libraries/예배/00-시작 전(주일예배).pro",
+           "path": "Libraries/예배/00-시작 전(송구영신예배).pro",
            "root": 10
           }
          },
@@ -33,8 +31,8 @@
       "is_hidden": false
      }
     },
-    "name": "00-시작 전(주일예배)",
-    "uuid": "B445B21B-238E-44FE-9EC9-05996DB27EED"
+    "name": "00-시작 전(송구영신예배)",
+    "uuid": "F43E27D4-9E7B-4F1E-9EA0-16C216C3BB88"
    },
    "parent": "150@17194082114232545423"
   },
@@ -296,81 +294,9 @@
   },
   {
    "children": [],
-   "fractional_index": "8780",
-   "id": "263@17194082114232545423",
-   "index": 8,
-   "meta": {
-    "Kind": {
-     "__tag": "item",
-     "item": {
-      "ItemType": {
-       "__tag": "presentation",
-       "presentation": {
-        "document_path": {
-         "RelativeFilePath": {
-          "__tag": "local",
-          "local": {
-           "path": "Libraries/뉴스/26.12.20(hcc-news).pro",
-           "root": 10
-          }
-         },
-         "Storage": {
-          "__tag": "absolute_string",
-          "absolute_string": ""
-         },
-         "platform": 2
-        }
-       }
-      },
-      "is_hidden": false
-     }
-    },
-    "name": "26.12.20(hcc-news)",
-    "uuid": "4D59E714-BFAB-4BDB-BD46-01454FD9CC52"
-   },
-   "parent": "150@17194082114232545423"
-  },
-  {
-   "children": [],
-   "fractional_index": "898180",
-   "id": "2976@4817567816591138596",
-   "index": 9,
-   "meta": {
-    "Kind": {
-     "__tag": "item",
-     "item": {
-      "ItemType": {
-       "__tag": "presentation",
-       "presentation": {
-        "document_path": {
-         "RelativeFilePath": {
-          "__tag": "local",
-          "local": {
-           "path": "Libraries/성가곡/소망의 길.pro",
-           "root": 10
-          }
-         },
-         "Storage": {
-          "__tag": "absolute_string",
-          "absolute_string": ""
-         },
-         "platform": 2
-        }
-       }
-      },
-      "is_hidden": false
-     }
-    },
-    "name": "소망의 길",
-    "uuid": "8BEED5D6-7FF9-48B3-B416-43AA0B283647"
-   },
-   "parent": "150@17194082114232545423"
-  },
-  {
-   "children": [],
    "fractional_index": "8A8180",
    "id": "367@17194082114232545423",
-   "index": 10,
+   "index": 8,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -404,47 +330,9 @@
   },
   {
    "children": [],
-   "fractional_index": "8C80",
-   "id": "333@17194082114232545423",
-   "index": 11,
-   "meta": {
-    "Kind": {
-     "__tag": "item",
-     "item": {
-      "ItemType": {
-       "__tag": "presentation",
-       "presentation": {
-        "arrangement": "6392A91E-6567-4A6A-8DD7-0AAABBA29346",
-        "arrangement_name": "",
-        "document_path": {
-         "RelativeFilePath": {
-          "__tag": "local",
-          "local": {
-           "path": "Libraries/예배/새가족.pro",
-           "root": 10
-          }
-         },
-         "Storage": {
-          "__tag": "absolute_string",
-          "absolute_string": ""
-         },
-         "platform": 2
-        }
-       }
-      },
-      "is_hidden": false
-     }
-    },
-    "name": "새가족",
-    "uuid": "30BF5E7D-B677-47EB-8AE9-B35867B6AE5D"
-   },
-   "parent": "150@17194082114232545423"
-  },
-  {
-   "children": [],
    "fractional_index": "8D80",
    "id": "349@17194082114232545423",
-   "index": 12,
+   "index": 9,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -475,6 +363,42 @@
     },
     "name": "봉헌 기도 및 축도",
     "uuid": "91D08F87-19CE-4288-B761-554302710AEF"
+   },
+   "parent": "150@17194082114232545423"
+  },
+  {
+   "children": [],
+   "fractional_index": "8E80",
+   "id": "431@17194082114232545423",
+   "index": 10,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "presentation",
+       "presentation": {
+        "document_path": {
+         "RelativeFilePath": {
+          "__tag": "local",
+          "local": {
+           "path": "Libraries/뉴스/26.12.31(hcc-bic).pro",
+           "root": 10
+          }
+         },
+         "Storage": {
+          "__tag": "absolute_string",
+          "absolute_string": ""
+         },
+         "platform": 2
+        }
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "name": "26.12.31(hcc-bic)",
+    "uuid": "04C788C8-48AE-46C8-A61F-84C996E84E40"
    },
    "parent": "150@17194082114232545423"
   }
