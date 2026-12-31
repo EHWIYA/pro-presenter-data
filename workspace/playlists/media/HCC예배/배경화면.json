@@ -555,9 +555,235 @@
   },
   {
    "children": [],
+   "fractional_index": "838180",
+   "id": "306@17194082114232545423",
+   "index": 4,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {}
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "right": 0.0
+                },
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 2160.0,
+                 "width": 3840.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": null
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/배경이미지/송구영신예배.png",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\배경이미지\\송구영신예배.png"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               }
+              }
+             },
+             "asset_id": "0302CA57-798B-431A-81F9-1EA8415DAC1E",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "683B2935-8CFE-45AB-B7C2-FB9FA0308729"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "2C0E163A-9A52-4D20-8C71-6398AF173BBD"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 0,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "송구영신예배",
+        "uuid": "CF99A605-CF04-471C-B128-87D1CA757AC5"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "CF99A605-CF04-471C-B128-87D1CA757AC5"
+   },
+   "parent": "13622@1"
+  },
+  {
+   "children": [],
+   "fractional_index": "838280",
+   "id": "507@17194082114232545423",
+   "index": 5,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {}
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "right": 0.0
+                },
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 2160.0,
+                 "width": 3840.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": null
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/배경이미지/신념감사예배.png",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\LEEHWI-DSEK\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\배경이미지\\신념감사예배.png"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               }
+              }
+             },
+             "asset_id": "6D32D8F2-B729-481C-9290-0E4E937E8334",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "2346354B-A008-4226-996C-5F06046DAC1E"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "DFE80B80-6268-4C0C-9665-67CDC1F084C1"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 0,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "신념감사예배",
+        "uuid": "A5423530-166E-49FC-81F7-5C940512F734"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "A5423530-166E-49FC-81F7-5C940512F734"
+   },
+   "parent": "13622@1"
+  },
+  {
+   "children": [],
    "fractional_index": "8480",
    "id": "2243@2682314406056917407",
-   "index": 4,
+   "index": 6,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -811,7 +1037,7 @@
  ],
  "fractional_index": "8180",
  "id": "13622@1",
- "index": 1,
+ "index": 2,
  "meta": {
   "Kind": {
    "__tag": "playlist",

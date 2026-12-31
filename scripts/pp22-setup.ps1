@@ -1,16 +1,11 @@
 ﻿# One-time setup on a Windows PC running ProPresenter 22.
-# Creates the Python environment and registers the watcher task (runs at logon).
+# Creates the sync-only Python environment and registers the watcher task (runs at logon).
 $ErrorActionPreference = 'Stop'
 $state = Join-Path $env:LOCALAPPDATA 'pp22-sync'
 New-Item -ItemType Directory -Force $state | Out-Null
-$venv = Join-Path $state 'venv'
-if (-not (Test-Path (Join-Path $venv 'Scripts\python.exe'))) {
-    $base = Get-Command python -ErrorAction SilentlyContinue | Where-Object { $_.Source -notlike '*WindowsApps*' } | Select-Object -First 1
-    if ($base) { & $base.Source -m venv $venv }
-    elseif (Get-Command py -ErrorAction SilentlyContinue) { & py -3 -m venv $venv }
-    else { throw 'Python 3가 없습니다. python.org에서 설치 후 다시 실행하세요.' }
-}
-& (Join-Path $venv 'Scripts\python.exe') -m pip install -q --disable-pip-version-check loro
+# Sync-only Python (never the PC's shared Python; see pp22-python.ps1).
+. (Join-Path $PSScriptRoot 'pp22-python.ps1')
+if (-not (Ensure-SyncPython $state -Force)) { throw "동기화용 파이썬을 준비하지 못했습니다 ($script:SyncPyProblem)" }
 $cfg = Join-Path $state 'config.json'
 if (-not (Test-Path $cfg)) { '{ "push": false, "pull": false }' | Set-Content $cfg -Encoding UTF8 }
 
