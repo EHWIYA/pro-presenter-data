@@ -138,9 +138,122 @@
   },
   {
    "children": [],
+   "fractional_index": "817F80",
+   "id": "4644@2682314406056917407",
+   "index": 1,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {}
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "image",
+              "image": {
+               "drawing": {
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "right": 0.0
+                },
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 2160.0,
+                 "width": 3840.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": null
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/배경이미지/성찬식.png",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\봉담중앙 방송실\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\배경이미지\\성찬식.png"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               }
+              }
+             },
+             "asset_id": "07D2A6EA-1AAE-41F3-BC1D-A9CAFAC60408",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "384145EB-98E9-4916-B954-611EC82D245B"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "80F557F1-291F-4FD9-8DA6-8F5E38C541C4"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 0,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "성찬식",
+        "uuid": "33663CB5-0372-4308-AE6A-8B0610CA69B6"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "33663CB5-0372-4308-AE6A-8B0610CA69B6"
+   },
+   "parent": "13622@1"
+  },
+  {
+   "children": [],
    "fractional_index": "8180",
    "id": "13711@1",
-   "index": 1,
+   "index": 2,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -292,7 +405,7 @@
    "children": [],
    "fractional_index": "8280",
    "id": "13792@1",
-   "index": 2,
+   "index": 3,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -444,7 +557,7 @@
    "children": [],
    "fractional_index": "8380",
    "id": "2049@2682314406056917407",
-   "index": 3,
+   "index": 4,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -557,7 +670,7 @@
    "children": [],
    "fractional_index": "838180",
    "id": "306@17194082114232545423",
-   "index": 4,
+   "index": 5,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -670,7 +783,7 @@
    "children": [],
    "fractional_index": "838280",
    "id": "507@17194082114232545423",
-   "index": 5,
+   "index": 6,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -783,7 +896,7 @@
    "children": [],
    "fractional_index": "8480",
    "id": "2243@2682314406056917407",
-   "index": 6,
+   "index": 7,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -973,8 +1086,8 @@
                 "alpha_type": 1,
                 "crop_enable": false,
                 "crop_insets": {
-                 "bottom": 0.0,
-                 "right": 0.0
+                 "bottom": 1080.0,
+                 "right": 1920.0
                 },
                 "effects": [],
                 "flipped_horizontally": false,
@@ -982,8 +1095,8 @@
                 "is_blurred": false,
                 "native_rotation": 0,
                 "natural_size": {
-                 "height": 0.0,
-                 "width": 0.0
+                 "height": 1080.0,
+                 "width": 1920.0
                 },
                 "scale_alignment": 0,
                 "scale_behavior": 0,
