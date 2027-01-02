@@ -9031,9 +9031,147 @@
   },
   {
    "children": [],
+   "fractional_index": "B68180",
+   "id": "5593@2682314406056917407",
+   "index": 55,
+   "meta": {
+    "Kind": {
+     "__tag": "item",
+     "item": {
+      "ItemType": {
+       "__tag": "cue",
+       "cue": {
+        "actions": [
+         {
+          "ActionTypeData": {
+           "__tag": "media",
+           "media": {
+            "MediaType": {
+             "__tag": "audio",
+             "audio": {}
+            },
+            "element": {
+             "TypeProperties": {
+              "__tag": "video",
+              "video": {
+               "audio": {
+                "audio_channels": [],
+                "volume": 1.0
+               },
+               "drawing": {
+                "alpha_type": 1,
+                "crop_enable": false,
+                "crop_insets": {
+                 "bottom": 0.0,
+                 "right": 0.0
+                },
+                "effects": [],
+                "flipped_horizontally": false,
+                "flipped_vertically": false,
+                "is_blurred": false,
+                "native_rotation": 0,
+                "natural_size": {
+                 "height": 720.0,
+                 "width": 1280.0
+                },
+                "scale_alignment": 0,
+                "scale_behavior": 0,
+                "selected_effect_preset_uuid": null
+               },
+               "file": {
+                "remote_properties": {
+                 "procontent": {}
+                }
+               },
+               "source": {
+                "SourceType": {
+                 "__tag": "file",
+                 "file": {
+                  "url": {
+                   "RelativeFilePath": {
+                    "__tag": "local",
+                    "local": {
+                     "path": "Media/Assets/배경영상/GoldGlimmer.mp4",
+                     "root": 10
+                    }
+                   },
+                   "Storage": {
+                    "__tag": "absolute_string",
+                    "absolute_string": "C:\\Users\\봉담중앙 방송실\\AppData\\Roaming\\RenewedVision\\ProPresenter\\Workspaces\\315a671f-65bf-430d-9d4a-a3f3f8a5ab43\\Media\\Assets\\배경영상\\GoldGlimmer.mp4"
+                   },
+                   "platform": 2
+                  }
+                 }
+                }
+               },
+               "transport": {
+                "end_point": 30.0,
+                "fade_in_duration": 0.0,
+                "fade_out_duration": 0.0,
+                "in_point": 0.0,
+                "loop_time": 0.0,
+                "out_point": 30.0,
+                "play_rate": 1.0,
+                "playback_behavior": 1,
+                "retrigger": 3,
+                "times_to_loop": 1
+               },
+               "video": {
+                "end_behavior": 0,
+                "field_type": 0,
+                "frame_rate": 30.0,
+                "hardware_decoding": 0,
+                "soft_loop": false,
+                "soft_loop_duration": 0.0,
+                "thumbnail_position": -1.0
+               }
+              }
+             },
+             "asset_id": "A8DACFB8-43D2-440A-AD85-E75EB7C4FDEA",
+             "identity_schema_version": "1",
+             "metadata": {},
+             "uuid": "5A668C34-E90B-4C33-AE5F-F5CBAA9D78A8"
+            },
+            "layer_type": 0,
+            "markers": []
+           }
+          },
+          "delay_time": 0.0,
+          "duration": 0.0,
+          "isEnabled": true,
+          "label": {
+           "color": null,
+           "text": ""
+          },
+          "type": 2,
+          "uuid": "DFB518C8-09FF-4303-99FF-CBCF9810D70A"
+         }
+        ],
+        "completion_action_type": 0,
+        "completion_action_uuid": null,
+        "completion_target_type": 0,
+        "completion_target_uuid": null,
+        "completion_time": 0.0,
+        "hot_key": {
+         "code": 0
+        },
+        "isEnabled": true,
+        "name": "GoldGlimmer",
+        "uuid": "2A0C7FE7-C5C5-40E9-B918-00069B7EAEBB"
+       }
+      },
+      "is_hidden": false
+     }
+    },
+    "uuid": "2A0C7FE7-C5C5-40E9-B918-00069B7EAEBB"
+   },
+   "parent": "20664@1"
+  },
+  {
+   "children": [],
    "fractional_index": "B780",
    "id": "26408@1",
-   "index": 55,
+   "index": 56,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -9195,7 +9333,7 @@
    "children": [],
    "fractional_index": "B880",
    "id": "26512@1",
-   "index": 56,
+   "index": 57,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -9357,7 +9495,7 @@
    "children": [],
    "fractional_index": "B980",
    "id": "26616@1",
-   "index": 57,
+   "index": 58,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -9535,7 +9673,7 @@
    "children": [],
    "fractional_index": "BA80",
    "id": "26720@1",
-   "index": 58,
+   "index": 59,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -9697,7 +9835,7 @@
    "children": [],
    "fractional_index": "BB80",
    "id": "26824@1",
-   "index": 59,
+   "index": 60,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -9859,7 +9997,7 @@
    "children": [],
    "fractional_index": "BC80",
    "id": "26928@1",
-   "index": 60,
+   "index": 61,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -10021,7 +10159,7 @@
    "children": [],
    "fractional_index": "BD80",
    "id": "27032@1",
-   "index": 61,
+   "index": 62,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -10183,7 +10321,7 @@
    "children": [],
    "fractional_index": "BE80",
    "id": "27136@1",
-   "index": 62,
+   "index": 63,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -10345,7 +10483,7 @@
    "children": [],
    "fractional_index": "BF80",
    "id": "27240@1",
-   "index": 63,
+   "index": 64,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -10523,7 +10661,7 @@
    "children": [],
    "fractional_index": "C080",
    "id": "27344@1",
-   "index": 64,
+   "index": 65,
    "meta": {
     "Kind": {
      "__tag": "item",
@@ -10685,7 +10823,7 @@
    "children": [],
    "fractional_index": "C180",
    "id": "27448@1",
-   "index": 65,
+   "index": 66,
    "meta": {
     "Kind": {
      "__tag": "item",

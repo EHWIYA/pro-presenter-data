@@ -252,20 +252,6 @@
        "uuid": "1A21E863-C160-47E0-BBC6-AC46EE4E1BE0"
       },
       "parent": "69@4817567816591138596"
-     },
-     {
-      "children": [],
-      "fractional_index": "8480",
-      "id": "4759@4817567816591138596",
-      "index": 4,
-      "meta": {
-       "Kind": {
-        "__tag": "cue",
-        "cue": {}
-       },
-       "uuid": "978326D9-F739-4554-9F24-370F7865B434"
-      },
-      "parent": "69@4817567816591138596"
      }
     ],
     "fractional_index": "8180",
@@ -297,6 +283,47 @@
      {
       "children": [],
       "fractional_index": "80",
+      "id": "4759@4817567816591138596",
+      "index": 0,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "978326D9-F739-4554-9F24-370F7865B434"
+      },
+      "parent": "0@2682314406056917407"
+     }
+    ],
+    "fractional_index": "818180",
+    "id": "0@2682314406056917407",
+    "index": 3,
+    "meta": {
+     "Kind": {
+      "__tag": "group",
+      "group": {
+       "application_group_identifier": "986CF3D8-8110-4FA7-B7AB-05EE9323FA9F",
+       "color": {
+        "alpha": 1.0,
+        "blue": 0.2980392277240753,
+        "green": 0.7019608020782471,
+        "red": 0.1411764770746231
+       },
+       "hot_key": {
+        "code": 0
+       },
+       "name": "E"
+      }
+     },
+     "uuid": "C495326E-626E-4678-BA08-F0CFEA7FD55E"
+    },
+    "parent": null
+   },
+   {
+    "children": [
+     {
+      "children": [],
+      "fractional_index": "80",
       "id": "121@4817567816591138596",
       "index": 0,
       "meta": {
@@ -311,7 +338,7 @@
     ],
     "fractional_index": "8280",
     "id": "107@4817567816591138596",
-    "index": 3,
+    "index": 4,
     "meta": {
      "Kind": {
       "__tag": "group",
@@ -3950,12 +3977,7 @@
               "text": {
                "alternate_texts": {},
                "attributes": {
-                "background_color": {
-                 "alpha": 0.0,
-                 "blue": 1.0,
-                 "green": 1.0,
-                 "red": 1.0
-                },
+                "background_color": null,
                 "capitalization": 0,
                 "custom_attributes": [
                  {
@@ -4027,7 +4049,7 @@
                 "right": 0.0,
                 "top": 0.0
                },
-               "rtf_data": "b'{\\\\rtf0\\\\ansi\\\\ansicpg1252{\\\\fonttbl\\\\f0\\\\fnil BMJUA;}{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}{\\\\*\\\\expandedcolortbl;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c0;}{\\\\*\\\\listtable}{\\\\*\\\\listoverridetable}\\\\uc1\\\\paperw12240\\\\margl0\\\\margr0\\\\margt0\\\\margb0\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\qc\\\\sb0\\\\sa0\\\\sl300\\\\slmult1\\\\slleading0\\\\f0\\\\b0\\\\i0\\\\ul0\\\\strike0\\\\fs200\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-17752 ?\\\\u-19376 ? \\\\u-19740 ? \\\\u-14084 ? \\\\u-15010 ?\\\\u-14896 ? \\\\u-20328 ?\\\\u-15036 ?\\\\u-21504 ?\\\\par\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\qc\\\\sb0\\\\sa0\\\\sl300\\\\slmult1\\\\slleading0\\\\f0\\\\b0\\\\i0\\\\ul0\\\\strike0\\\\fs200\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-17751 ?\\\\u-15988 ?\\\\u-18004 ? \\\\u-20078 ?\\\\u-14868 ? \\\\u-14084 ?\\\\u-18052 ? \\\\u-13268 ?\\\\u-14959 ?\\\\u-10892 ?}'",
+               "rtf_data": "b'{\\\\rtf0\\\\ansi\\\\ansicpg1252{\\\\fonttbl\\\\f0\\\\fnil BMJUA;}{\\\\colortbl;\\\\red255\\\\green255\\\\blue255;\\\\red255\\\\green255\\\\blue255;}{\\\\*\\\\expandedcolortbl;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c100000;\\\\csgenericrgb\\\\c100000\\\\c100000\\\\c100000\\\\c0;}{\\\\*\\\\listtable}{\\\\*\\\\listoverridetable}\\\\uc1\\\\paperw12240\\\\margl0\\\\margr0\\\\margt0\\\\margb0\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\qc\\\\sb0\\\\sa0\\\\sl300\\\\slmult1\\\\slleading0\\\\f0\\\\b0\\\\i0\\\\ul0\\\\strike0\\\\fs200\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-17752 ?\\\\u-19376 ? \\\\u-19740 ? \\\\u-21000 ? \\\\u-15010 ?\\\\u-14896 ? \\\\u-20328 ?\\\\u-15036 ?\\\\u-21504 ?\\\\par\\\\pard\\\\li0\\\\fi0\\\\ri0\\\\qc\\\\sb0\\\\sa0\\\\sl300\\\\slmult1\\\\slleading0\\\\f0\\\\b0\\\\i0\\\\ul0\\\\strike0\\\\fs200\\\\expnd0\\\\expndtw0\\\\CocoaLigature1\\\\cf1\\\\strokewidth0\\\\strokec1\\\\nosupersub\\\\ulc0\\\\highlight2\\\\cb2\\\\u-17751 ?\\\\u-15988 ?\\\\u-18004 ? \\\\u-20078 ?\\\\u-14868 ? \\\\u-14084 ?\\\\u-18052 ? \\\\u-13268 ?\\\\u-14959 ?\\\\u-10892 ?}'",
                "scale_behavior": 0,
                "shadow": {
                 "angle": 315.0,

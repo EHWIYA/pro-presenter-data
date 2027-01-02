@@ -155,20 +155,6 @@
        "uuid": "0D6A4C8E-50F1-4F35-A802-2CCF9ED010F1"
       },
       "parent": "1779@1"
-     },
-     {
-      "children": [],
-      "fractional_index": "8180",
-      "id": "1794@1",
-      "index": 1,
-      "meta": {
-       "Kind": {
-        "__tag": "cue",
-        "cue": {}
-       },
-       "uuid": "4EF7161E-9A8A-47A2-9C3E-3017387E3734"
-      },
-      "parent": "1779@1"
      }
     ],
     "fractional_index": "8280",
@@ -192,6 +178,47 @@
       }
      },
      "uuid": "52B4A9E3-4149-45AC-94E0-B6C4EFC08C4A"
+    },
+    "parent": null
+   },
+   {
+    "children": [
+     {
+      "children": [],
+      "fractional_index": "80",
+      "id": "1794@1",
+      "index": 0,
+      "meta": {
+       "Kind": {
+        "__tag": "cue",
+        "cue": {}
+       },
+       "uuid": "4EF7161E-9A8A-47A2-9C3E-3017387E3734"
+      },
+      "parent": "4034@2682314406056917407"
+     }
+    ],
+    "fractional_index": "828180",
+    "id": "4034@2682314406056917407",
+    "index": 3,
+    "meta": {
+     "Kind": {
+      "__tag": "group",
+      "group": {
+       "application_group_identifier": "986CF3D8-8110-4FA7-B7AB-05EE9323FA9F",
+       "color": {
+        "alpha": 1.0,
+        "blue": 0.2980392277240753,
+        "green": 0.7019608020782471,
+        "red": 0.1411764770746231
+       },
+       "hot_key": {
+        "code": 0
+       },
+       "name": "E"
+      }
+     },
+     "uuid": "BDA5126B-18EC-421A-8ABA-D435B16C064B"
     },
     "parent": null
    },
@@ -228,7 +255,7 @@
     ],
     "fractional_index": "8380",
     "id": "1799@1",
-    "index": 3,
+    "index": 4,
     "meta": {
      "Kind": {
       "__tag": "group",
@@ -3332,7 +3359,7 @@
   },
   "name": "믿음 따라",
   "notes": "A(Mic 2)-einter- A- B- A- B- inter(E.G 수찬 solo)- C-D-D",
-  "selected_arrangement": "F955DF41-ACEF-437E-B5A5-44863A62C08B",
+  "selected_arrangement": null,
   "timeline": {
    "cues_v2": [],
    "duration": 300.0,
